@@ -64,14 +64,8 @@
     .social-link { display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.75rem; border: 1px solid #E5E7EB; border-radius: 9999px; font-size: 0.75rem; font-weight: 500; color: #374151; transition: border-color .15s, color .15s; }
     .social-link:hover { border-color: #FBCFE8; color: #DB2777; }
     .social-link svg { width: 1rem; height: 1rem; color: var(--icon); flex-shrink: 0; }
-    /* hololive talent cards (COVER usage rules): whole art, never cropped, stretched or recoloured; bottom-aligned
-       above the caption at relative heights (Ollie 162 cm, Zeta 155 cm); "© COVER" on every use */
-    .talent-frame { position: relative; display: block; flex: 1 0 auto; aspect-ratio: 1 / 1; background: #22346A; }
-    .guest-card .talent-frame img { position: absolute; z-index: 1; left: 50%; bottom: 3.2rem; width: auto; max-width: none; object-fit: contain; background: none; transform: translateX(-50%); transform-origin: center bottom; }
-    .guest-card:hover .talent-frame img { transform: translateX(-50%) scale(1.04); }
-    .talent-162 img { height: calc(100% - 3.6rem); }
-    .talent-155 img { height: calc((100% - 3.6rem) * 155 / 162); }
-    .talent-copy { position: absolute; z-index: 2; right: .45rem; top: .35rem; font-size: .55rem; line-height: 1; color: rgba(232, 234, 243, .8); }
+    /* hololive talent cards: "© COVER" on every use of talent art (COVER usage guidelines) */
+    .guest-card .talent-copy { order: -2; font-size: .55rem; line-height: 1; letter-spacing: .04em; color: rgba(232, 234, 243, .8); }
     .hololive-meet { display: flex; align-items: center; gap: .6rem; padding-top: .5rem; font-size: .75rem; }
     .hololive-meet img { height: 2.25rem; width: auto; }
     .talent-credit { font-size: .7rem; opacity: .75; }
@@ -459,8 +453,8 @@
           </article>
           <article class="guest flex flex-col" data-video="2ZqtRc3fa_s" data-video-title="JOLLIE JOLLIE (Prod. KOTONOHOUSE)">
             <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
-              <span class="talent-frame talent-162"><img src="images/guests/2027/kureiji-ollie.webp" alt="Kureiji Ollie" loading="lazy" width="550" height="800" data-fit="contain"><span class="talent-copy">&copy; COVER</span></span>
-              <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Kureiji Ollie</span><span class="guest-role block text-xs text-gray-500">VTuber &middot; hololive Indonesia <span role="img" aria-label="Indonesia" title="Indonesia">🇮🇩</span></span></span>
+              <img src="images/guests/2027/kureiji-ollie.webp" alt="Kureiji Ollie" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
+              <span class="jh-caption"><span class="talent-copy">&copy; COVER</span><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Kureiji Ollie</span><span class="guest-role block text-xs text-gray-500">VTuber &middot; hololive Indonesia <span role="img" aria-label="Indonesia" title="Indonesia">🇮🇩</span></span></span>
               <span class="card-tags"><span>hololive Indonesia</span><span>holoro</span><span>Zombie idol</span></span>
             </button>
             <div class="guest-bio hidden">
@@ -470,8 +464,8 @@
           </article>
           <article class="guest flex flex-col" data-video="q4CY4XY-06Q" data-video-title="Break It Down (MV)">
             <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
-              <span class="talent-frame talent-155"><img src="images/guests/2027/vestia-zeta.webp" alt="Vestia Zeta" loading="lazy" width="500" height="800" data-fit="contain"><span class="talent-copy">&copy; COVER</span></span>
-              <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Vestia Zeta</span><span class="guest-role block text-xs text-gray-500">VTuber &middot; hololive Indonesia <span role="img" aria-label="Indonesia" title="Indonesia">🇮🇩</span></span></span>
+              <img src="images/guests/2027/vestia-zeta.webp" alt="Vestia Zeta" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
+              <span class="jh-caption"><span class="talent-copy">&copy; COVER</span><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Vestia Zeta</span><span class="guest-role block text-xs text-gray-500">VTuber &middot; hololive Indonesia <span role="img" aria-label="Indonesia" title="Indonesia">🇮🇩</span></span></span>
               <span class="card-tags"><span>hololive Indonesia</span><span>holoh3ro</span><span>Secret agent</span></span>
             </button>
             <div class="guest-bio hidden">
@@ -1815,9 +1809,6 @@
         const photo = card.querySelector('img');
         img.src = photo.src;
         img.alt = photo.alt;
-        // Talent art with usage rules is shown whole, never cropped
-        img.style.objectFit = photo.dataset.fit || '';
-        img.style.objectPosition = photo.dataset.fit ? 'center bottom' : '';
         nameEl.textContent = card.querySelector('.guest-name').textContent;
         roleEl.innerHTML = card.querySelector('.guest-role').innerHTML;
         body.innerHTML = guest.querySelector('.guest-bio').innerHTML;
