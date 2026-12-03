@@ -36,8 +36,9 @@
     }
 
     /* Entries marked data-local-only are hidden on the live site and only shown when previewing locally */
-    [data-local-only] { display: none !important; }
-    html.is-local [data-local-only] { display: flex !important; }
+    /* ?show=all reveals hidden guests and ?sponsor=all reveals hidden sponsors on the live site */
+    html:not(.is-local):not(.show-guests) .guest[data-local-only],
+    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors [data-local-only] { display: none !important; }
 
     /* Artist Alley names: wrap to at most two lines instead of truncating to one */
     .aa-name {
@@ -71,11 +72,14 @@
     .talent-credit { font-size: .7rem; opacity: .75; }
   </style>
   <script>
-    // Local previews, or ?show=all on the live site, show guest cards that are otherwise hidden on the live site
-    if (location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname)
-        || new URLSearchParams(location.search).get('show') === 'all') {
+    if (location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname)) {
       document.documentElement.classList.add('is-local');
     }
+    (function () {
+      const q = new URLSearchParams(location.search);
+      if (q.get('show') === 'all') document.documentElement.classList.add('show-guests');
+      if (q.get('sponsor') === 'all') document.documentElement.classList.add('show-sponsors');
+    })();
   </script>
 </head>
 <body class="jh-body min-h-screen flex flex-col antialiased">
@@ -900,6 +904,26 @@
 
       <div class="space-y-12 text-center">
 
+        <!-- Title Sponsor -->
+        <div data-local-only>
+          <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">Title Sponsor</p>
+          <div class="flex items-center justify-center max-w-3xl mx-auto">
+            <a href="https://www.toyota.com/" target="_blank" class="p-2 flex items-center justify-center h-28 group" style="width:10rem" title="Toyota">
+              <img src="images/sponsors/2027/toyota.webp" alt="Toyota Logo" class="max-h-20 max-w-full object-contain">
+            </a>
+          </div>
+        </div>
+
+        <!-- Habba Live Title Sponsor -->
+        <div data-local-only>
+          <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">Habba Live Title Sponsor</p>
+          <div class="flex items-center justify-center max-w-3xl mx-auto">
+            <a href="https://www.instax.com/" target="_blank" class="p-2 flex items-center justify-center h-28 group" style="width:13rem" title="instax by Fujifilm">
+              <img src="images/sponsors/2027/instax.webp" alt="instax Fujifilm Logo" class="max-h-20 max-w-full object-contain">
+            </a>
+          </div>
+        </div>
+
         <!-- Premium Sponsors -->
         <div>
           <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">Premium Sponsors</p>
@@ -926,9 +950,12 @@
         <!-- IP Partner -->
         <div>
           <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">IP Partner</p>
-          <div class="flex items-center justify-center max-w-3xl mx-auto">
+          <div class="flex flex-wrap items-center justify-center gap-6 max-w-3xl mx-auto">
             <a href="https://www.e-muse.com.tw/en/" target="_blank" class="p-2 flex items-center justify-center h-28 group" style="width:10rem" title="Muse Communication">
               <img src="images/sponsors/muse.webp" alt="Muse Communication Logo" class="max-h-24 max-w-full object-contain">
+            </a>
+            <a href="https://www.kodansha.co.jp/" target="_blank" data-local-only class="p-2 flex items-center justify-center h-28 group" style="width:13rem" title="Kodansha">
+              <img src="images/sponsors/2027/kodansha.svg" alt="Kodansha Logo" class="max-h-10 max-w-full object-contain">
             </a>
           </div>
         </div>
@@ -936,6 +963,12 @@
         <!-- The Versus Festival -->
         <div>
           <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">The Versus Festival</p>
+          <div data-local-only class="mb-6">
+            <a href="https://www.playstation.com/" target="_blank" class="mx-auto p-2 flex flex-col items-center justify-center gap-2 h-28 group" style="width:14rem" title="PlayStation">
+              <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/playstation.svg" alt="PlayStation Logo" class="max-h-12 max-w-full object-contain"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">Title Sponsor</span>
+            </a>
+          </div>
           <div class="grid grid-cols-2 gap-6 items-center justify-items-center max-w-xl mx-auto">
             <a href="https://www.capcom.com/" target="_blank" class="p-4 w-full flex items-center justify-center h-24 group" title="Capcom">
               <img src="images/sponsors/2027/capcom.webp" alt="Capcom Logo" class="max-h-10 max-w-full object-contain">
@@ -976,6 +1009,9 @@
             </a>
             <a href="https://www.ttipl.co.in/" target="_blank" class="p-4 w-full flex items-center justify-center h-20 group" title="Toyota Tsusho India Private Limited">
               <img src="images/sponsors/2027/toyota-tsusho-india.webp" alt="Toyota Tsusho India Logo" class="max-h-8 max-w-full object-contain">
+            </a>
+            <a href="https://daiichikoutsu.in/" target="_blank" class="p-4 w-full flex items-center justify-center h-20 group" title="Daiichi Koutsu India Pvt Ltd">
+              <img src="images/sponsors/2027/daiichi-koutsu.webp" alt="Daiichi Koutsu India Logo" class="max-h-10 max-w-full object-contain">
             </a>
             <a href="https://www.denso.com/in/en/about-us/company-information/dnki/" target="_blank" class="p-4 w-full flex items-center justify-center h-20 group" title="Denso Kirloskar Industries Pvt Ltd">
               <img src="images/sponsors/2027/denso-kirloskar.svg" alt="Denso Kirloskar Industries Logo" class="max-h-9 max-w-full object-contain">
