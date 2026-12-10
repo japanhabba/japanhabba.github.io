@@ -77,6 +77,10 @@
     footer .clu-presents { font-size: .95rem; }
     @media (max-width: 639px) { .jh-nav .clu-lead { height: 2.5rem !important; } .jh-nav .clu-presents { font-size: .55rem; } html.toyota .jh-nav .clu-lead + img { height: 1.9rem; } html.toyota .jh-nav > a { gap: .5rem; } }
     html.toyota #confirmed-sponsors .title-tier[data-local-only] { display: block !important; }
+    html.toyota .guest.toyota-show[data-local-only] { display: flex !important; }
+    html.toyota .guest.toyota-show .card-tags > span:first-child { display: none; }
+    .guest-card .card-tags > .tab-toyota { justify-content: center; align-items: center; background: none !important; padding: 0 !important; border-radius: 0 !important; }
+    .guest-card .card-tags > .tab-toyota img { height: 1.5rem !important; width: auto; flex: none; background: none; object-fit: contain; transform: none !important; }
     .title-tier .ts-one { display: none; }
     html.toyota:not(.is-local):not(.show-sponsors) .title-tier .ts-one { display: inline; }
     html.toyota:not(.is-local):not(.show-sponsors) .title-tier .ts-many,
@@ -174,7 +178,7 @@
         </div>
         <img class="jh-layer jh-hero-kanna" src="images/punch/kanna.webp" alt="" width="973" height="1681" style="left:13.414%; top:0.786%; width:66.155%" fetchpriority="high">
         <img class="jh-layer jh-hero-front" src="images/punch/hero-logo.webp" alt="" width="1030" height="358" style="left:5.862%; top:37.092%; width:88.793%">
-        <svg class="jh-layer toyota-only" viewBox="0 0 120 92" role="img" aria-label="Toyota presents" style="z-index:2; pointer-events:none; left:36%; top:25.6%; width:28%">
+        <svg class="jh-layer toyota-only" viewBox="0 0 120 74" role="img" aria-label="Toyota presents" style="z-index:2; pointer-events:none; left:36%; top:29.5%; width:28%">
           <defs>
             <filter id="clu-outline" x="-15%" y="-15%" width="135%" height="135%">
               <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="thick"/>
@@ -185,7 +189,7 @@
           </defs>
           <g filter="url(#clu-outline)">
             <image href="images/sponsors/2027/toyota-white.webp" x="26" y="4" width="68" height="49"/>
-            <text x="60" y="80" text-anchor="middle" fill="#fff" font-family="Poppins, Inter, sans-serif" font-weight="500" font-style="italic" font-size="21">Presents</text>
+            <text x="60" y="67" text-anchor="middle" fill="#fff" font-family="Poppins, Inter, sans-serif" font-weight="500" font-style="italic" font-size="13">Presents</text>
           </g>
         </svg>
         <svg class="jh-layer jh-hero-arc" viewBox="8 88 580 674" aria-hidden="true" focusable="false">
@@ -478,11 +482,11 @@
               <p>Shiden-ryu is a samurai performance troupe from Japan, bringing live sword choreography to the Japan Habba stage.</p><p class="guest-links"><a href="https://x.com/shidenryu_edge" target="_blank" rel="noopener" class="social-link" style="--icon:#1DA1F2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg><span>Twitter</span></a><a href="https://www.instagram.com/shidenryu.edge/" target="_blank" rel="noopener" class="social-link" style="--icon:#E4405F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a></p>
             </div>
           </article>
-          <article class="guest flex flex-col" data-local-only data-video="cB6xyfBOz3Q" data-video-title="DRUM TAO North American Tour 2026">
+          <article class="guest toyota-show flex flex-col" data-local-only data-video="cB6xyfBOz3Q" data-video-title="DRUM TAO North American Tour 2026">
             <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
               <img src="images/guests/2027/drum-tao.webp" alt="DRUM TAO" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
               <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">DRUM TAO</span><span class="guest-role block text-xs text-gray-500">Taiko performance troupe <span role="img" aria-label="Japan" title="Japan">🇯🇵</span></span></span>
-              <span class="card-tags"><span>Taiko</span><span>Live performance</span></span>
+              <span class="card-tags"><span>Taiko</span><span>Live performance</span><span class="toyota-only tab-toyota"><img src="images/sponsors/2027/toyota-black.webp" alt="Toyota" width="555" height="400"></span></span>
             </button>
             <div class="guest-bio hidden">
               <div class="flex flex-wrap gap-1.5"><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Taiko drums</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Live performance</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">World tours</span></div>
