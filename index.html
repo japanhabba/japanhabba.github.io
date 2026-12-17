@@ -79,6 +79,11 @@
     html.toyota #confirmed-sponsors .title-tier[data-local-only] { display: block !important; }
     html.toyota .guest.toyota-show[data-local-only] { display: flex !important; }
     html.toyota .guest.toyota-show .card-tags > span:first-child { display: none; }
+    /* Card tabs with several series/tags cycle through them */
+    .guest .guest-card .card-tags.cycling > span { display: none !important; background: none; padding: 0; border-radius: 0; color: var(--ink); font-family: var(--font-display); font-weight: 700; font-size: .68rem; letter-spacing: .01em; }
+    .guest .guest-card .card-tags.cycling > span.is-on { display: inline !important; animation: tag-in .45s ease; }
+    @keyframes tag-in { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .guest .guest-card .card-tags.cycling > span.is-on { animation: none; } }
     .guest-card .card-tags > .tab-toyota, .guest-card .card-tags > .tab-logo { display: flex !important; justify-content: center; align-items: center; background: none !important; padding: 0 !important; border-radius: 0 !important; }
     .guest-card .card-tags > .tab-toyota img, .guest-card .card-tags > .tab-logo img { height: 1.5rem !important; width: auto; flex: none; background: none; object-fit: contain; transform: none !important; }
     .title-tier .ts-one { display: none; }
@@ -2132,6 +2137,26 @@
       window.addEventListener('load', fit);
       let t;
       window.addEventListener('resize', () => { clearTimeout(t); t = setTimeout(fit, 150); });
+    })();
+  </script>
+  <script>
+    // Cycle each guest card's tab through its series/tags (logo tabs stay put)
+    (() => {
+      const tabs = [...document.querySelectorAll('.guest-card .card-tags')].filter(t => {
+        const k = [...t.children];
+        return k.length > 1 && !k[0].matches('.tab-logo, .tab-toyota');
+      });
+      tabs.forEach(t => { t.classList.add('cycling'); t.children[0].classList.add('is-on'); });
+      let i = 0;
+      setInterval(() => {
+        i++;
+        tabs.forEach(t => {
+          const k = t.children;
+          if (t.closest('.guest').getClientRects().length === 0) return;
+          t.querySelector('.is-on')?.classList.remove('is-on');
+          k[i % k.length].classList.add('is-on');
+        });
+      }, 2800);
     })();
   </script>
 </body>
