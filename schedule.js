@@ -105,7 +105,7 @@
   place(); window.addEventListener('resize', place);
 
   function card(e, stageName) {
-    var open = !!e.desc;
+    var open = !!(e.desc || e.full);
     var wrap = el(open ? 'details' : 'div', 'sch-card');
     var head = el(open ? 'summary' : 'div', open ? null : 'sch-row');
     var text = el('div', 'sch-text');
@@ -127,10 +127,15 @@
       head.appendChild(th);
     }
     if (open) head.appendChild(svgChevron());
+    else if (imgs.length) head.appendChild(el('span', 'sch-chev')); // keeps thumbnails aligned with expandable cards
     wrap.appendChild(head);
     if (open) {
       var body = el('div', 'sch-desc');
-      e.desc.split(/\n+/).forEach(function (line) {
+      if (e.full) {
+        var fi = el('img', 'sch-full'); fi.src = e.full; fi.alt = e.title; fi.loading = 'lazy'; fi.decoding = 'async';
+        body.appendChild(fi);
+      }
+      (e.desc || '').split(/\n+/).forEach(function (line) {
         line = line.trim();
         if (!line) return;
         var sub = /^\[(.+)\]$/.exec(line);

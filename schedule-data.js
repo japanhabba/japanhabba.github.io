@@ -7,7 +7,9 @@ window.JH_SCHEDULE = [
   "end": "10:45",
   "title": "Wadaiko (Japanese Drums)",
   "who": "Tanaka san and group",
-  "desc": "“Wadaiko” refers to the art of traditional Japanese drumming. These drums have been an integral part of Japanese culture for centuries, used in everything from local festivals to spiritual ceremonies. Today, Wadaiko is famous worldwide for its thunderous beats and the dynamic choreography of the drummers."
+  "desc": "“Wadaiko” refers to the art of traditional Japanese drumming. These drums have been an integral part of Japanese culture for centuries, used in everything from local festivals to spiritual ceremonies. Today, Wadaiko is famous worldwide for its thunderous beats and the dynamic choreography of the drummers.",
+  "img": "images/schedule/wadaiko-t.webp",
+  "full": "images/schedule/wadaiko.webp"
  },
  {
   "day": "sat",
@@ -42,7 +44,9 @@ window.JH_SCHEDULE = [
   "end": "12:25",
   "title": "Kagami no Melody",
   "who": "Clover (Eldora Mochari) & Memphis",
-  "desc": "Konichiwaa, Minna-san. We are twin cosplayers, Memphis and Clover. We love Japanese culture and anime such as Vocaloid. We have come to bring Kagamine Rin and Len to live on Japan Habba stage. Enjoy the show!!"
+  "desc": "Konichiwaa, Minna-san. We are twin cosplayers, Memphis and Clover. We love Japanese culture and anime such as Vocaloid. We have come to bring Kagamine Rin and Len to live on Japan Habba stage. Enjoy the show!!",
+  "img": "images/schedule/kagami-no-melody-t.webp",
+  "full": "images/schedule/kagami-no-melody.webp"
  },
  {
   "day": "sat",
@@ -51,7 +55,9 @@ window.JH_SCHEDULE = [
   "end": "12:45",
   "title": "Song and Sword: A Japanese Duet",
   "who": "Toyoda san and Akiko san",
-  "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship."
+  "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship.",
+  "img": "images/schedule/song-and-sword-t.webp",
+  "full": "images/schedule/song-and-sword.webp"
  },
  {
   "day": "sat",
@@ -60,7 +66,9 @@ window.JH_SCHEDULE = [
   "end": "12:55",
   "title": "Catch the Wave, Sought the Dreams",
   "who": "Sonali Singh",
-  "desc": "Vocaloid is a part of my childhood, and even if I have graduated from highschool I still wanna embrace this side of mine, my vocaloid part isn't just a phrase it's a Part of me! \nAnd I wanna show my love for Vocaloid through this handmade costume and A small performance."
+  "desc": "Vocaloid is a part of my childhood, and even if I have graduated from highschool I still wanna embrace this side of mine, my vocaloid part isn't just a phrase it's a Part of me! \nAnd I wanna show my love for Vocaloid through this handmade costume and A small performance.",
+  "img": "images/schedule/catch-the-wave-t.webp",
+  "full": "images/schedule/catch-the-wave.webp"
  },
  {
   "day": "sat",
@@ -119,7 +127,9 @@ window.JH_SCHEDULE = [
   "end": "16:10",
   "title": "Kyokushin Karate",
   "who": "Ueda san and 23 children",
-  "desc": "And now, the moment you have all been waiting for — a spectacular Kyokushin Karate demonstration!\n\nToday, 22 children from Japan and India will perform for you. All of them are beginners who started training just four months ago in September. But there is no limit to what children can achieve!\n\nPlease witness their remarkable progress and hard work.\n\nTo commemorate the 75th Anniversary of Diplomatic Relations between Japan and India, our children have joined hands to present this special performance.\n\nLet's give them a big round of applause and cheer them on!"
+  "desc": "And now, the moment you have all been waiting for — a spectacular Kyokushin Karate demonstration!\n\nToday, 22 children from Japan and India will perform for you. All of them are beginners who started training just four months ago in September. But there is no limit to what children can achieve!\n\nPlease witness their remarkable progress and hard work.\n\nTo commemorate the 75th Anniversary of Diplomatic Relations between Japan and India, our children have joined hands to present this special performance.\n\nLet's give them a big round of applause and cheer them on!",
+  "img": "images/schedule/kyokushin-karate-t.webp",
+  "full": "images/schedule/kyokushin-karate.webp"
  },
  {
   "day": "sat",
@@ -136,7 +146,9 @@ window.JH_SCHEDULE = [
   "end": "17:00",
   "title": "Bangalore Kei-on Bu (Light Music Club)",
   "who": "Takehara san and group",
-  "desc": "​We are Bangalore Kei On Club, a passionate music group of local Japanese residents! Playing across all genres from pop to rock, we perform live at various venues and events throughout Bangalore. We are bringing our full energy to Japan Habba 2027! Get ready for beloved Japanese anime songs and iconic J-Pop hits that everyone in Japan knows by heart. We are giving it our all to light up the stage and make this festival the most exciting one yet! Come sing, cheer, and celebrate the music with us! Are you ready to make some noise? Let's rock!"
+  "desc": "​We are Bangalore Kei On Club, a passionate music group of local Japanese residents! Playing across all genres from pop to rock, we perform live at various venues and events throughout Bangalore. We are bringing our full energy to Japan Habba 2027! Get ready for beloved Japanese anime songs and iconic J-Pop hits that everyone in Japan knows by heart. We are giving it our all to light up the stage and make this festival the most exciting one yet! Come sing, cheer, and celebrate the music with us! Are you ready to make some noise? Let's rock!",
+  "img": "images/schedule/bangalore-kei-on-bu-t.webp",
+  "full": "images/schedule/bangalore-kei-on-bu.webp"
  },
  {
   "day": "sat",
@@ -145,7 +157,9 @@ window.JH_SCHEDULE = [
   "end": "17:25",
   "title": "Harima Duo and their friends",
   "who": "Yasuhito Kosugi, Erika Tsujimoto, Eriko Suzuki",
-  "desc": "We are Harima duo. Let’s enjoy the music!"
+  "desc": "We are Harima duo. Let’s enjoy the music!",
+  "img": "images/schedule/harima-duo-t.webp",
+  "full": "images/schedule/harima-duo.webp"
  },
  {
   "day": "sat",
@@ -154,7 +168,9 @@ window.JH_SCHEDULE = [
   "end": "18:00",
   "title": "Kyoukai No Shometsu",
   "who": "Harrison Joseph & band",
-  "desc": "Newly-formed Bangalore-based Visual Kei band makes an explosive entrance at Japan Habba 2027! Our show, titled Kyoukai No Shometsu, means the death of boundaries - and is here to go above and beyond to bring you some of the best J-music you can think of."
+  "desc": "Newly-formed Bangalore-based Visual Kei band makes an explosive entrance at Japan Habba 2027! Our show, titled Kyoukai No Shometsu, means the death of boundaries - and is here to go above and beyond to bring you some of the best J-music you can think of.",
+  "img": "images/schedule/kyoukai-no-shometsu-t.webp",
+  "full": "images/schedule/kyoukai-no-shometsu.webp"
  },
  {
   "day": "sat",
@@ -163,7 +179,9 @@ window.JH_SCHEDULE = [
   "end": "18:30",
   "title": "J-Pop Unplugged",
   "who": "Neerajakshi S & Jayashree",
-  "desc": "A vocalist and guitarist duo performing together over the years. They cover old, nostalgic Japanese songs they've enjoyed listening to since they were schoolmates."
+  "desc": "A vocalist and guitarist duo performing together over the years. They cover old, nostalgic Japanese songs they've enjoyed listening to since they were schoolmates.",
+  "img": "images/schedule/j-pop-unplugged-t.webp",
+  "full": "images/schedule/j-pop-unplugged.webp"
  },
  {
   "day": "sat",
@@ -173,7 +191,9 @@ window.JH_SCHEDULE = [
   "title": "Japanizic Boy",
   "badge": "Habba Specials",
   "who": "Simran Singh",
-  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes."
+  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes.",
+  "img": "images/schedule/japanizic-boy-t.webp",
+  "full": "images/schedule/japanizic-boy.webp"
  },
  {
   "day": "sat",
@@ -203,7 +223,9 @@ window.JH_SCHEDULE = [
   "end": "10:45",
   "title": "Wadaiko (Japanese Drums)",
   "who": "Tanaka san and group",
-  "desc": "“Wadaiko” refers to the art of traditional Japanese drumming. These drums have been an integral part of Japanese culture for centuries, used in everything from local festivals to spiritual ceremonies. Today, Wadaiko is famous worldwide for its thunderous beats and the dynamic choreography of the drummers."
+  "desc": "“Wadaiko” refers to the art of traditional Japanese drumming. These drums have been an integral part of Japanese culture for centuries, used in everything from local festivals to spiritual ceremonies. Today, Wadaiko is famous worldwide for its thunderous beats and the dynamic choreography of the drummers.",
+  "img": "images/schedule/wadaiko-t.webp",
+  "full": "images/schedule/wadaiko.webp"
  },
  {
   "day": "sun",
@@ -222,7 +244,9 @@ window.JH_SCHEDULE = [
   "title": "Japanizic Boy",
   "badge": "Habba Specials",
   "who": "Simran Singh",
-  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes."
+  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes.",
+  "img": "images/schedule/japanizic-boy-t.webp",
+  "full": "images/schedule/japanizic-boy.webp"
  },
  {
   "day": "sun",
@@ -243,7 +267,9 @@ window.JH_SCHEDULE = [
   "end": "12:40",
   "title": "Kyokushin Karate",
   "who": "Ueda san and 23 children",
-  "desc": "And now, the moment you have all been waiting for — a spectacular Kyokushin Karate demonstration!\n\nToday, 22 children from Japan and India will perform for you. All of them are beginners who started training just four months ago in September. But there is no limit to what children can achieve!\n\nPlease witness their remarkable progress and hard work.\n\nTo commemorate the 75th Anniversary of Diplomatic Relations between Japan and India, our children have joined hands to present this special performance.\n\nLet's give them a big round of applause and cheer them on!"
+  "desc": "And now, the moment you have all been waiting for — a spectacular Kyokushin Karate demonstration!\n\nToday, 22 children from Japan and India will perform for you. All of them are beginners who started training just four months ago in September. But there is no limit to what children can achieve!\n\nPlease witness their remarkable progress and hard work.\n\nTo commemorate the 75th Anniversary of Diplomatic Relations between Japan and India, our children have joined hands to present this special performance.\n\nLet's give them a big round of applause and cheer them on!",
+  "img": "images/schedule/kyokushin-karate-t.webp",
+  "full": "images/schedule/kyokushin-karate.webp"
  },
  {
   "day": "sun",
@@ -252,7 +278,9 @@ window.JH_SCHEDULE = [
   "end": "13:10",
   "title": "Qubila",
   "who": "Qubila",
-  "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!"
+  "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!",
+  "img": "images/schedule/qubila-t.webp",
+  "full": "images/schedule/qubila.webp"
  },
  {
   "day": "sun",
@@ -261,7 +289,9 @@ window.JH_SCHEDULE = [
   "end": "13:35",
   "title": "Bangalore Kei-on Bu (Light Music Club)",
   "who": "Takehara san and group",
-  "desc": "​We are Bangalore Kei On Club, a passionate music group of local Japanese residents! Playing across all genres from pop to rock, we perform live at various venues and events throughout Bangalore. We are bringing our full energy to Japan Habba 2027! Get ready for beloved Japanese anime songs and iconic J-Pop hits that everyone in Japan knows by heart. We are giving it our all to light up the stage and make this festival the most exciting one yet! Come sing, cheer, and celebrate the music with us! Are you ready to make some noise? Let's rock!"
+  "desc": "​We are Bangalore Kei On Club, a passionate music group of local Japanese residents! Playing across all genres from pop to rock, we perform live at various venues and events throughout Bangalore. We are bringing our full energy to Japan Habba 2027! Get ready for beloved Japanese anime songs and iconic J-Pop hits that everyone in Japan knows by heart. We are giving it our all to light up the stage and make this festival the most exciting one yet! Come sing, cheer, and celebrate the music with us! Are you ready to make some noise? Let's rock!",
+  "img": "images/schedule/bangalore-kei-on-bu-t.webp",
+  "full": "images/schedule/bangalore-kei-on-bu.webp"
  },
  {
   "day": "sun",
@@ -287,7 +317,9 @@ window.JH_SCHEDULE = [
   "start": "14:25",
   "end": "14:40",
   "title": "Song and Sword: A Japanese Duet",
-  "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship."
+  "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship.",
+  "img": "images/schedule/song-and-sword-t.webp",
+  "full": "images/schedule/song-and-sword.webp"
  },
  {
   "day": "sun",
@@ -327,7 +359,9 @@ window.JH_SCHEDULE = [
   "end": "17:05",
   "title": "J-Pop Unplugged",
   "who": "Neerajakshi S & Jayashree",
-  "desc": "A vocalist and guitarist duo performing together over the years. They cover old, nostalgic Japanese songs they've enjoyed listening to since they were schoolmates."
+  "desc": "A vocalist and guitarist duo performing together over the years. They cover old, nostalgic Japanese songs they've enjoyed listening to since they were schoolmates.",
+  "img": "images/schedule/j-pop-unplugged-t.webp",
+  "full": "images/schedule/j-pop-unplugged.webp"
  },
  {
   "day": "sun",
@@ -336,7 +370,9 @@ window.JH_SCHEDULE = [
   "end": "17:25",
   "title": "Yuusha Mixed Nuts",
   "who": "Ito san and daughter",
-  "desc": "We will play \"Mixed Nuts,\" the theme song of the anime Spy x Family. We will also play \"Lupin the Third\" in our set."
+  "desc": "We will play \"Mixed Nuts,\" the theme song of the anime Spy x Family. We will also play \"Lupin the Third\" in our set.",
+  "img": "images/schedule/yuusha-mixed-nuts-t.webp",
+  "full": "images/schedule/yuusha-mixed-nuts.webp"
  },
  {
   "day": "sun",
@@ -345,7 +381,9 @@ window.JH_SCHEDULE = [
   "end": "17:50",
   "title": "Royal Echo Mixed Choir",
   "who": "Sasaki san and 20 singers",
-  "desc": "\"We are Royal Echo, a four-part mixed choir that is probably familiar to many people here in Bangalore!\n\nWe have a long history, celebrating our 28th anniversary this year.\n\nOur repertoire covers a wide range of musical genres, from classical music to pop songs.\n\nSince we are performing on an outdoor stage today, we've chosen mainly upbeat and energetic songs to share with you.\n\nWe hope you enjoy our performance!\""
+  "desc": "\"We are Royal Echo, a four-part mixed choir that is probably familiar to many people here in Bangalore!\n\nWe have a long history, celebrating our 28th anniversary this year.\n\nOur repertoire covers a wide range of musical genres, from classical music to pop songs.\n\nSince we are performing on an outdoor stage today, we've chosen mainly upbeat and energetic songs to share with you.\n\nWe hope you enjoy our performance!\"",
+  "img": "images/schedule/royal-echo-t.webp",
+  "full": "images/schedule/royal-echo.webp"
  },
  {
   "day": "sun",
@@ -354,7 +392,9 @@ window.JH_SCHEDULE = [
   "end": "18:25",
   "title": "Kyoukai No Shometsu",
   "who": "Harrison Joseph & band",
-  "desc": "Newly-formed Bangalore-based Visual Kei band makes an explosive entrance at Japan Habba 2027! Our show, titled Kyoukai No Shometsu, means the death of boundaries - and is here to go above and beyond to bring you some of the best J-music you can think of."
+  "desc": "Newly-formed Bangalore-based Visual Kei band makes an explosive entrance at Japan Habba 2027! Our show, titled Kyoukai No Shometsu, means the death of boundaries - and is here to go above and beyond to bring you some of the best J-music you can think of.",
+  "img": "images/schedule/kyoukai-no-shometsu-t.webp",
+  "full": "images/schedule/kyoukai-no-shometsu.webp"
  },
  {
   "day": "sun",
@@ -363,7 +403,9 @@ window.JH_SCHEDULE = [
   "end": "18:45",
   "title": "Kyokushinkan Karate Demonstration: Kata and Tameshwari",
   "who": "Vinayak Shetty",
-  "desc": "Kyokushin is a full contact style of karate developed by legendary martial artist Sosai Mas Oyama. \n\nKarate do is a way to synchronize mind, body and spirit and can be understood as a moving ‘zen’ art.\n\nThe performer is a fourth Dan black belt and heads the kyokushinkan bangalore branch and will be performing kata and breaking demonstration."
+  "desc": "Kyokushin is a full contact style of karate developed by legendary martial artist Sosai Mas Oyama. \n\nKarate do is a way to synchronize mind, body and spirit and can be understood as a moving ‘zen’ art.\n\nThe performer is a fourth Dan black belt and heads the kyokushinkan bangalore branch and will be performing kata and breaking demonstration.",
+  "img": "images/schedule/kyokushinkan-karate-t.webp",
+  "full": "images/schedule/kyokushinkan-karate.webp"
  },
  {
   "day": "sun",
@@ -372,7 +414,9 @@ window.JH_SCHEDULE = [
   "end": "19:10",
   "title": "“AROMATICA” Guitar & Vocal Jazz Duo",
   "who": "Chikako Sakakida & Shoichiro Mizusawa",
-  "desc": "Unit Name: AROMATICA\nChikako Sakakida ….vocal\nShoichiro Mizusawa…guitar\nBased on Jazz and Pops, AROMATICA creates own original music ,and has been performing at various places and musical events in Japan. Chikako is also a herb specialist and consultant, and Shoichiro is an educator through guitar, bass, and ukulele as well. For JH, AROMATICA will perform familiar jazz songs both in Japanese and English!"
+  "desc": "Unit Name: AROMATICA\nChikako Sakakida ….vocal\nShoichiro Mizusawa…guitar\nBased on Jazz and Pops, AROMATICA creates own original music ,and has been performing at various places and musical events in Japan. Chikako is also a herb specialist and consultant, and Shoichiro is an educator through guitar, bass, and ukulele as well. For JH, AROMATICA will perform familiar jazz songs both in Japanese and English!",
+  "img": "images/schedule/aromatica-t.webp",
+  "full": "images/schedule/aromatica.webp"
  },
  {
   "day": "sun",
@@ -381,7 +425,9 @@ window.JH_SCHEDULE = [
   "end": "19:25",
   "title": "Coconut Comets",
   "who": "Yashwitha Shetty & team",
-  "desc": "Get ready for a theatrical journey where music, dance, and storytelling collide!\n\nFeaturing our performers, this original dance-drama brings colorful characters, unexpected twists, dramatic confrontations, and captivating choreography to life through a vibrant mix of Japanese songs and creative remixes.\n\nA celebration of imagination, teamwork, and the power of music to bring stories to life!"
+  "desc": "Get ready for a theatrical journey where music, dance, and storytelling collide!\n\nFeaturing our performers, this original dance-drama brings colorful characters, unexpected twists, dramatic confrontations, and captivating choreography to life through a vibrant mix of Japanese songs and creative remixes.\n\nA celebration of imagination, teamwork, and the power of music to bring stories to life!",
+  "img": "images/schedule/coconut-comets-t.webp",
+  "full": "images/schedule/coconut-comets.webp"
  },
  {
   "day": "sun",
@@ -663,7 +709,9 @@ window.JH_SCHEDULE = [
   "end": "13:30",
   "title": "Okinawa Traditional Kobudo Demonstration by 2024 World Champion",
   "who": "Yuki Okajima and students",
-  "desc": "Yuki Okajima is the 2024 World Champion of Okinawa Traditional Kobudo Tournament, in the category of the Sai weapon. Simply put, traditional Okinawan Kobudo is \"Karate with weapons,\" and neither Karate nor Kobudo can be complete without the other.\nKobudo is a martial art for peace, developed for the purpose of self-defence. Its goal is to inflict enough damage to subdue an opponent for the purpose of safety and peace. Causing severe injury to others is not our purpose.\nThrough our daily controlled training, we learn to control both our techniques and our minds to achieve this. \nFirstly, Yuki Okajima will demonstrate a Kata with Sai weapon. Then her pupils will demonstrate a kata with Bo weapon."
+  "desc": "Yuki Okajima is the 2024 World Champion of Okinawa Traditional Kobudo Tournament, in the category of the Sai weapon. Simply put, traditional Okinawan Kobudo is \"Karate with weapons,\" and neither Karate nor Kobudo can be complete without the other.\nKobudo is a martial art for peace, developed for the purpose of self-defence. Its goal is to inflict enough damage to subdue an opponent for the purpose of safety and peace. Causing severe injury to others is not our purpose.\nThrough our daily controlled training, we learn to control both our techniques and our minds to achieve this. \nFirstly, Yuki Okajima will demonstrate a Kata with Sai weapon. Then her pupils will demonstrate a kata with Bo weapon.",
+  "img": "images/schedule/okinawa-kobudo-t.webp",
+  "full": "images/schedule/okinawa-kobudo.webp"
  },
  {
   "day": "sat",
@@ -671,7 +719,9 @@ window.JH_SCHEDULE = [
   "start": "13:40",
   "end": "14:40",
   "title": "Vinayak",
-  "desc": "The Pinan Kata are a series of five foundational empty hand forms in karate - Pinan Shodan (1st), Nidan (2nd), Sandan (3rd), Yondan (4th) and Godan (5th) - created by Okinawan master Ankou Itosu, in the late 19th to early 20th century. The name translates to \"peaceful mind\". During this workshop, we will explore martial concepts, memorize kata patterns and learn basic 'bunkai' or practical application of the kata in a safe and fun learning environment, while staying true to the Japanese tradition."
+  "desc": "The Pinan Kata are a series of five foundational empty hand forms in karate - Pinan Shodan (1st), Nidan (2nd), Sandan (3rd), Yondan (4th) and Godan (5th) - created by Okinawan master Ankou Itosu, in the late 19th to early 20th century. The name translates to \"peaceful mind\". During this workshop, we will explore martial concepts, memorize kata patterns and learn basic 'bunkai' or practical application of the kata in a safe and fun learning environment, while staying true to the Japanese tradition.",
+  "img": "images/schedule/pinan-kata-t.webp",
+  "full": "images/schedule/pinan-kata.webp"
  },
  {
   "day": "sat",
@@ -680,7 +730,9 @@ window.JH_SCHEDULE = [
   "end": "15:35",
   "title": "Ikebana: Ohara School",
   "who": "Mallika & Veena Madhusudhan",
-  "desc": "The Bangalore Chapter of the Ohara School of Ikebana\nBeginning in July 1986 as a study group by Ms. Shyamala Ganesh, the Banaglore Chapter was formed by the then headmaster, Mr. Houn Ohara. Ms. Shyamala Ganesh was appointed as the Founder President. The Chapter is a non-profit registered trust.\nOver the years, the mebers of the Chapter have held exhibitions, workshops and demonstrations with active participation of visiting Japanese professors from Japan. The Chapter also raises funds for worthy causes through its Ikebana-related activities. The Chapter is run by a committee led by the Ohara Headquarters on a bi-annual basis.\n\nWhat is Ikebana?\n\nIkebana is one the traditional Japanese arts practiced for more than 600 years. It developed from the Buddhist ritual of offering flowers to the spirits of the dead.\nBy the mid-15th century, Ikebana achieved the status of an art form, independent of its religious origins. The first teachers and students were priests and mebers of the nobility, but as time passed, many schools emerged and styles changed. Unshin Ohara founded the Ohara School in the late 19th century. He created the Moribana arrangement. What distinguishes Ikebana from the other decorative approaches is its Japanese aesthetic of asymmetry and the use of empty space as essential features of the composition."
+  "desc": "The Bangalore Chapter of the Ohara School of Ikebana\nBeginning in July 1986 as a study group by Ms. Shyamala Ganesh, the Banaglore Chapter was formed by the then headmaster, Mr. Houn Ohara. Ms. Shyamala Ganesh was appointed as the Founder President. The Chapter is a non-profit registered trust.\nOver the years, the mebers of the Chapter have held exhibitions, workshops and demonstrations with active participation of visiting Japanese professors from Japan. The Chapter also raises funds for worthy causes through its Ikebana-related activities. The Chapter is run by a committee led by the Ohara Headquarters on a bi-annual basis.\n\nWhat is Ikebana?\n\nIkebana is one the traditional Japanese arts practiced for more than 600 years. It developed from the Buddhist ritual of offering flowers to the spirits of the dead.\nBy the mid-15th century, Ikebana achieved the status of an art form, independent of its religious origins. The first teachers and students were priests and mebers of the nobility, but as time passed, many schools emerged and styles changed. Unshin Ohara founded the Ohara School in the late 19th century. He created the Moribana arrangement. What distinguishes Ikebana from the other decorative approaches is its Japanese aesthetic of asymmetry and the use of empty space as essential features of the composition.",
+  "img": "images/schedule/ikebana-ohara-t.webp",
+  "full": "images/schedule/ikebana-ohara.webp"
  },
  {
   "day": "sat",
@@ -689,7 +741,9 @@ window.JH_SCHEDULE = [
   "end": "16:10",
   "title": "Kamishibai",
   "who": "Ramya Srinidhi",
-  "desc": "Ramya Srinidhi is an acclaimed performance storyteller, actor, and educator. Founder of the Indian Kamishibai Association and Co-founder of Katha Corner, she transitioned from a 15-year HR career to master and coach this ancient form. She showcased her expressive visual style at the 19th Annual Kamishibai Conference in Takarazuka Osaka Japan in 2025. Holding a master’s in psychology, Ramya seamlessly blends theatrical narration, puppetry, and voice acting to bring stories to life. Through her performances and workshops, she remains instrumental in popularizing Kamishibai across India and training the next generation of storytellers."
+  "desc": "Ramya Srinidhi is an acclaimed performance storyteller, actor, and educator. Founder of the Indian Kamishibai Association and Co-founder of Katha Corner, she transitioned from a 15-year HR career to master and coach this ancient form. She showcased her expressive visual style at the 19th Annual Kamishibai Conference in Takarazuka Osaka Japan in 2025. Holding a master’s in psychology, Ramya seamlessly blends theatrical narration, puppetry, and voice acting to bring stories to life. Through her performances and workshops, she remains instrumental in popularizing Kamishibai across India and training the next generation of storytellers.",
+  "img": "images/schedule/kamishibai-t.webp",
+  "full": "images/schedule/kamishibai.webp"
  },
  {
   "day": "sat",
@@ -710,7 +764,9 @@ window.JH_SCHEDULE = [
   "end": "18:40",
   "title": "Special FX Makeup for Cosplay",
   "who": "Serena Varshini",
-  "desc": "Unleash your inner creature or battle-scarred anime hero! Join us for an interactive, hands-on Special Effects (SFX) Makeup workshop designed specifically for cosplayers. Learn how to create realistic wounds, scars, skin textures, and anime-style gore using safe, budget-friendly materials like liquid latex, scar wax, and fake blood. Whether you are prepping for your next convention or looking to level up your character design, this session will give you practical, step-by-step techniques to bring high-impact dramatic effects to life on skin!"
+  "desc": "Unleash your inner creature or battle-scarred anime hero! Join us for an interactive, hands-on Special Effects (SFX) Makeup workshop designed specifically for cosplayers. Learn how to create realistic wounds, scars, skin textures, and anime-style gore using safe, budget-friendly materials like liquid latex, scar wax, and fake blood. Whether you are prepping for your next convention or looking to level up your character design, this session will give you practical, step-by-step techniques to bring high-impact dramatic effects to life on skin!",
+  "img": "images/schedule/special-fx-makeup-t.webp",
+  "full": "images/schedule/special-fx-makeup.webp"
  },
  {
   "day": "sat",
@@ -756,7 +812,9 @@ window.JH_SCHEDULE = [
   "end": "16:50",
   "title": "Ikebana: Sogetsu School",
   "who": "Lakshmi Srikanth (Sogetsu School of Ikebana, Bengaluru)",
-  "desc": "The word Ikebana means \" living flowers\". Suggesting that while the flowers have been cut and are no longer growing, they are being given a new life in Ikebana arrangements. \nSougetsu School of Ikebana was established in 1927 by founder Sofu Teshigahara and is approaching its centennial anniversary. Now, the present headmaster is Akane Teshigahara.\nThe founder of the Sougetsu School of Ikebana Bangalore CHapter was Mrs. Priya Ranganathan. I am Lakshmi Srikanth, Director of Sougetsu School of Ikebana, Bangaluru and one of its founding members. I have completed the Teachers Grade in Sougetsu Ikebana and am a certified teacher. I have been actively associated with the school and am passionate about promoting and sharing the beautiful art of Japanese flower arrangement, Ikebana."
+  "desc": "The word Ikebana means \" living flowers\". Suggesting that while the flowers have been cut and are no longer growing, they are being given a new life in Ikebana arrangements. \nSougetsu School of Ikebana was established in 1927 by founder Sofu Teshigahara and is approaching its centennial anniversary. Now, the present headmaster is Akane Teshigahara.\nThe founder of the Sougetsu School of Ikebana Bangalore CHapter was Mrs. Priya Ranganathan. I am Lakshmi Srikanth, Director of Sougetsu School of Ikebana, Bangaluru and one of its founding members. I have completed the Teachers Grade in Sougetsu Ikebana and am a certified teacher. I have been actively associated with the school and am passionate about promoting and sharing the beautiful art of Japanese flower arrangement, Ikebana.",
+  "img": "images/schedule/ikebana-sogetsu-t.webp",
+  "full": "images/schedule/ikebana-sogetsu.webp"
  },
  {
   "day": "sun",
@@ -789,7 +847,9 @@ window.JH_SCHEDULE = [
   "end": "11:15",
   "title": "Shinto and the Japanese New Year: Traditions and Food Culture",
   "who": "Aoki Sayaka (The Japan Foundation, New Delhi)",
-  "desc": "What do Japanese people believe in? Shinto is like a quiet river flowing through their hearts. Join us to explore how this ancient spirit shapes the way Japan welcomes the New Year, from sacred rituals to lucky dishes and the wishes behind them. Find out what families do, like visiting shrines and listening to temple bells, and discover why they eat osechi, the traditional New Year dishes. You don’t need to know anything about Japan! You can have fun learning through lots of quizzes, photos, and videos."
+  "desc": "What do Japanese people believe in? Shinto is like a quiet river flowing through their hearts. Join us to explore how this ancient spirit shapes the way Japan welcomes the New Year, from sacred rituals to lucky dishes and the wishes behind them. Find out what families do, like visiting shrines and listening to temple bells, and discover why they eat osechi, the traditional New Year dishes. You don’t need to know anything about Japan! You can have fun learning through lots of quizzes, photos, and videos.",
+  "img": "images/schedule/shinto-new-year-t.webp",
+  "full": "images/schedule/shinto-new-year.webp"
  },
  {
   "day": "sat",
@@ -799,7 +859,9 @@ window.JH_SCHEDULE = [
   "title": "Justice Radhabinod Pal: The Lone Voice of Legal Conscience at the Tokyo War Crime Trials – A Historical & Juridical Perspective",
   "badge": "Habba Specials",
   "who": "Dr Madhumita Pal Roy",
-  "desc": "My talk will focus on the life of Justice Radhabinod Pal, including the hardship he faced and his achievements. It will include the scenario of Bengal during his childhood days and how he overcame the hurdles one by one. Justice Pal’s legacy is intimately associated with the history of the second war due to his dissentient judgement at the Tokyo trials."
+  "desc": "My talk will focus on the life of Justice Radhabinod Pal, including the hardship he faced and his achievements. It will include the scenario of Bengal during his childhood days and how he overcame the hurdles one by one. Justice Pal’s legacy is intimately associated with the history of the second war due to his dissentient judgement at the Tokyo trials.",
+  "img": "images/schedule/justice-pal-t.webp",
+  "full": "images/schedule/justice-pal.webp"
  },
  {
   "day": "sat",
@@ -808,7 +870,9 @@ window.JH_SCHEDULE = [
   "end": "13:10",
   "title": "Japan: Your Next Work Destination",
   "who": "JETRO Bengaluru",
-  "desc": "This seminar will provide an introduction to Japan's employment landscape, workplace culture, and opportunities for international professionals. Hear directly from JETRO representatives and professionals with experience in Japan as they share insights, career pathways, and practical advice. Gain a clearer understanding of how Japan can become your next work destination.\nTarget Audience: Students, graduates, and professionals interested in exploring career opportunities in Japan and gaining a better understanding of Japan's job market, workplace culture, and employment pathways for international talent."
+  "desc": "This seminar will provide an introduction to Japan's employment landscape, workplace culture, and opportunities for international professionals. Hear directly from JETRO representatives and professionals with experience in Japan as they share insights, career pathways, and practical advice. Gain a clearer understanding of how Japan can become your next work destination.\nTarget Audience: Students, graduates, and professionals interested in exploring career opportunities in Japan and gaining a better understanding of Japan's job market, workplace culture, and employment pathways for international talent.",
+  "img": "images/schedule/next-work-destination-t.webp",
+  "full": "images/schedule/next-work-destination.webp"
  },
  {
   "day": "sat",
@@ -818,7 +882,9 @@ window.JH_SCHEDULE = [
   "title": "Why is King Arthur a Waifu?",
   "badge": "Fan Panel",
   "who": "Katniss Mae Lynn, Ruchir Badgujar",
-  "desc": "Welcome to Fate! We got anime girl King Arthur, mommy Leonardo da Vinci, furry Edison, daddy Sherlock Holmes, twink Moriarty, and more!"
+  "desc": "Welcome to Fate! We got anime girl King Arthur, mommy Leonardo da Vinci, furry Edison, daddy Sherlock Holmes, twink Moriarty, and more!",
+  "img": "images/schedule/king-arthur-waifu-t.webp",
+  "full": "images/schedule/king-arthur-waifu.webp"
  },
  {
   "day": "sat",
@@ -828,7 +894,9 @@ window.JH_SCHEDULE = [
   "title": "Position zero; an intro to Japan’s all-women theatre troupe",
   "badge": "Fan Panel",
   "who": "Saee Sule",
-  "desc": "It's curtain up for the Takarazuka revue, as we’ll dive deep into the history of one of the most famous theatre troupes in Japan to see just how it has managed to capture the hearts of women from all over for the past 113 years"
+  "desc": "It's curtain up for the Takarazuka revue, as we’ll dive deep into the history of one of the most famous theatre troupes in Japan to see just how it has managed to capture the hearts of women from all over for the past 113 years",
+  "img": "images/schedule/position-zero-t.webp",
+  "full": "images/schedule/position-zero.webp"
  },
  {
   "day": "sat",
@@ -838,7 +906,9 @@ window.JH_SCHEDULE = [
   "title": "In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History",
   "badge": "Fan Panel",
   "who": "Manas B Sharma, Ila Ramachandran",
-  "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way."
+  "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way.",
+  "img": "images/schedule/in-betweening-t.webp",
+  "full": "images/schedule/in-betweening.webp"
  },
  {
   "day": "sat",
@@ -848,7 +918,9 @@ window.JH_SCHEDULE = [
   "title": "The Song God Only Knows",
   "badge": "Fan Panel",
   "who": "Anshul Singh",
-  "desc": "What’s Up, People?! I slept to Zelda’s Lullaby but upon waking up from perfect slumbers to world.execute(me), the Bios showed a Dark Crow and INTERNET YAMERO!?!?!?!? It's Going Down Now, I must not Fall in the Dark, Help me, ERINNNNNN!! This first death must be the work of a Sweet Devil but my Persecution Complex Cellphone Girl should not WIN. While I would like it to be a FANTASTIC ILLUSION, this is My Nonfiction, so I Believe in Myself and fight My War with Brave Shine. I departure! to my SELF PRODUCER for I am a Go-Getters. During my Tabibito no Uta, I Realize that beyond the Barricades my SymphonicSuite[AoT]Part2-5th:Apple Seed grew into Amazing Trees. The Wonky Monkey Happy Bite the Bad Apple. I was too distracted by the Tower of Flower to notice The Rumbling in my stomach Deep down. I Stay Alive to cross the Pre-Parade and Honey Sweet Tea Timed Sweets Parade to grab Marshmallow Justice and AI♡SCREAM I couldn’t believe my IRIS OUT when I crossed Unknown Mother Goose next to Rivers In the Desert. I Recollect that Luka Luka ☆ Night Fever when I saw Ten Thousand Stars in Flowering Night hit me. That Unmei? day when I was Crossing Field felt like a Mousou Express of MY SADISTIC ADOLESCENCE♡. But now, only Two-Faced Lovers and Guilty Eyes Fever. The Internet Brain Rot is feeding you White Lies. I STAND PROUD from my Dream Lantern so that I Don't Lose Your Way. I reached my Destin Histoire, paused the Lavender Town Theme and KICK BACKed off my Super Driver to unravel My Secret. At Apple Dot Com, the ＋♂️ Hacking to the Gate which finally M@GICAL CURE! LOVE SHOT! My Dearest from its Oddloop. Now I am Viva Happy and returned to my Platinum Disco to celebrate Happy Halloween.\n\nAre your Days of Dash Utopia or Dystopia? We Call your name for the J-music quiz panel at JH 2027!"
+  "desc": "What’s Up, People?! I slept to Zelda’s Lullaby but upon waking up from perfect slumbers to world.execute(me), the Bios showed a Dark Crow and INTERNET YAMERO!?!?!?!? It's Going Down Now, I must not Fall in the Dark, Help me, ERINNNNNN!! This first death must be the work of a Sweet Devil but my Persecution Complex Cellphone Girl should not WIN. While I would like it to be a FANTASTIC ILLUSION, this is My Nonfiction, so I Believe in Myself and fight My War with Brave Shine. I departure! to my SELF PRODUCER for I am a Go-Getters. During my Tabibito no Uta, I Realize that beyond the Barricades my SymphonicSuite[AoT]Part2-5th:Apple Seed grew into Amazing Trees. The Wonky Monkey Happy Bite the Bad Apple. I was too distracted by the Tower of Flower to notice The Rumbling in my stomach Deep down. I Stay Alive to cross the Pre-Parade and Honey Sweet Tea Timed Sweets Parade to grab Marshmallow Justice and AI♡SCREAM I couldn’t believe my IRIS OUT when I crossed Unknown Mother Goose next to Rivers In the Desert. I Recollect that Luka Luka ☆ Night Fever when I saw Ten Thousand Stars in Flowering Night hit me. That Unmei? day when I was Crossing Field felt like a Mousou Express of MY SADISTIC ADOLESCENCE♡. But now, only Two-Faced Lovers and Guilty Eyes Fever. The Internet Brain Rot is feeding you White Lies. I STAND PROUD from my Dream Lantern so that I Don't Lose Your Way. I reached my Destin Histoire, paused the Lavender Town Theme and KICK BACKed off my Super Driver to unravel My Secret. At Apple Dot Com, the ＋♂️ Hacking to the Gate which finally M@GICAL CURE! LOVE SHOT! My Dearest from its Oddloop. Now I am Viva Happy and returned to my Platinum Disco to celebrate Happy Halloween.\n\nAre your Days of Dash Utopia or Dystopia? We Call your name for the J-music quiz panel at JH 2027!",
+  "img": "images/schedule/song-god-only-knows-t.webp",
+  "full": "images/schedule/song-god-only-knows.webp"
  },
  {
   "day": "sat",
@@ -858,7 +930,9 @@ window.JH_SCHEDULE = [
   "title": "The Anime Matchmaker: A Self-Proclaimed Expert's Guide to Personalised Watchlists",
   "badge": "Fan Panel",
   "who": "Siddhant Gupta",
-  "desc": "Think anime isn't for you? Or maybe you've watched some, but can't find your next watch?\n\nTurns out, recommending anime is a little more complicated than handing someone a top 10 MAL list.\n\nYour favourite films, sports, series, the hobbies you dabble in, or the stories and characters you gravitate towards, there's usually an anime to match that.\n\nJoin us as in the art of personalised anime recommendations, from building cross-interest watchlists to understanding someone's tastes beyond the obvious.\n\nBecause the goal isn't to convince everyone to watch anime. It's to find the one that makes them want to."
+  "desc": "Think anime isn't for you? Or maybe you've watched some, but can't find your next watch?\n\nTurns out, recommending anime is a little more complicated than handing someone a top 10 MAL list.\n\nYour favourite films, sports, series, the hobbies you dabble in, or the stories and characters you gravitate towards, there's usually an anime to match that.\n\nJoin us as in the art of personalised anime recommendations, from building cross-interest watchlists to understanding someone's tastes beyond the obvious.\n\nBecause the goal isn't to convince everyone to watch anime. It's to find the one that makes them want to.",
+  "img": "images/schedule/anime-matchmaker-t.webp",
+  "full": "images/schedule/anime-matchmaker.webp"
  },
  {
   "day": "sat",
@@ -877,7 +951,9 @@ window.JH_SCHEDULE = [
   "title": "India Card Show – Celebrating the TCG & Collectibles Community in India",
   "badge": "Fan Panel",
   "who": "Bangalore Card Show (Ryan & Sagar)",
-  "desc": "The Evolution of India’s Collectibles & TCG Community\nA discussion exploring the rapidly growing trading card and collectibles culture in India, bringing together key voices from across the industry. The panel will cover the evolution of Pokémon and other trading card games, collecting and investing, grading, trading communities, and the opportunities shaping India's collectibles market. Discover how collectors, businesses, and community builders are contributing to a growing ecosystem and what the future holds for India's next generation of collectors"
+  "desc": "The Evolution of India’s Collectibles & TCG Community\nA discussion exploring the rapidly growing trading card and collectibles culture in India, bringing together key voices from across the industry. The panel will cover the evolution of Pokémon and other trading card games, collecting and investing, grading, trading communities, and the opportunities shaping India's collectibles market. Discover how collectors, businesses, and community builders are contributing to a growing ecosystem and what the future holds for India's next generation of collectors",
+  "img": "images/schedule/india-card-show-t.webp",
+  "full": "images/schedule/india-card-show.webp"
  },
  {
   "day": "sat",
@@ -896,7 +972,9 @@ window.JH_SCHEDULE = [
   "end": "11:15",
   "title": "Speak Japanese! Your First Steps into the Japanese Language",
   "who": "Aoki Sayaka (The Japan Foundation, New Delhi)",
-  "desc": "Ever wanted to speak Japanese? Here’s your chance! Join us for a fun and interactive introduction to the Japanese language. Learn simple greetings and everyday expressions and try speaking Japanese yourself. Discover what makes Japanese unique, from its fascinating writing systems, including kanji, to the sounds and rhythms of the language. Through easy examples, you’ll get a taste of Japanese and discover that learning a new language can be exciting and enjoyable. No prior knowledge of Japanese is needed—just bring your curiosity and be ready to say your first words in Japanese!"
+  "desc": "Ever wanted to speak Japanese? Here’s your chance! Join us for a fun and interactive introduction to the Japanese language. Learn simple greetings and everyday expressions and try speaking Japanese yourself. Discover what makes Japanese unique, from its fascinating writing systems, including kanji, to the sounds and rhythms of the language. Through easy examples, you’ll get a taste of Japanese and discover that learning a new language can be exciting and enjoyable. No prior knowledge of Japanese is needed—just bring your curiosity and be ready to say your first words in Japanese!",
+  "img": "images/schedule/speak-japanese-t.webp",
+  "full": "images/schedule/speak-japanese.webp"
  },
  {
   "day": "sun",
@@ -906,7 +984,9 @@ window.JH_SCHEDULE = [
   "title": "My wallet can't be this empty - your ultimate guide to buying anime figures",
   "badge": "Fan Panel",
   "who": "Debarka Chakrabarti, Asmit Baral",
-  "desc": "Ever watched an anime so goated that you wished you had a figure to tribute its legacy, but as you search, you find yourself in this ocean of options and end up getting overwhelmed? Don't worry, we gotchu! Come join this panel as we guide you through this journey to your dream anime figure, from avoiding bootlegs and picking the right kind to importing it from Japan to India navigating shipping and customs."
+  "desc": "Ever watched an anime so goated that you wished you had a figure to tribute its legacy, but as you search, you find yourself in this ocean of options and end up getting overwhelmed? Don't worry, we gotchu! Come join this panel as we guide you through this journey to your dream anime figure, from avoiding bootlegs and picking the right kind to importing it from Japan to India navigating shipping and customs.",
+  "img": "images/schedule/figures-guide-t.webp",
+  "full": "images/schedule/figures-guide.webp"
  },
  {
   "day": "sun",
@@ -915,7 +995,9 @@ window.JH_SCHEDULE = [
   "end": "13:10",
   "title": "The Job-Hunting Pathway in Japan",
   "who": "JETRO Bengaluru",
-  "desc": "This session focuses on the practical aspects of finding and securing a job in Japan. Learn about job-search strategies, recruitment processes, and what Japanese employers look for in candidates. Through expert guidance and real-world experiences, attendees will gain valuable tips to help navigate their job-hunting journey with confidence.\nTarget Audience: Students, recent graduates, and early career professionals interested in pursuing employment opportunities in Japan and seeking practical guidance on the Japanese job-search and recruitment process."
+  "desc": "This session focuses on the practical aspects of finding and securing a job in Japan. Learn about job-search strategies, recruitment processes, and what Japanese employers look for in candidates. Through expert guidance and real-world experiences, attendees will gain valuable tips to help navigate their job-hunting journey with confidence.\nTarget Audience: Students, recent graduates, and early career professionals interested in pursuing employment opportunities in Japan and seeking practical guidance on the Japanese job-search and recruitment process.",
+  "img": "images/schedule/job-hunting-t.webp",
+  "full": "images/schedule/job-hunting.webp"
  },
  {
   "day": "sun",
@@ -924,7 +1006,9 @@ window.JH_SCHEDULE = [
   "end": "13:30",
   "title": "Plamo India Builders Cup: Winner Announcement",
   "who": "Plamo India Community (Aryan S. Prasad, Tanishq Tanwar, Ishan Ahlawat, Keenan Quadros, Ayush \"Juice\" Upadhyay)",
-  "desc": "The Plamo India Builders Cup finale is here. Over the past months, builders from across India entered a nationwide plastic model competition, and the top 10 in each category have been on display at Japan Habba, voted on by you, both here and online. Join us on stage as we announce the winners of all three categories: Origin Spec (straight builds), Kaizo (custom builds) and Moe (the cutest builds). Come cheer for the builders, see the winning models up close, and celebrate the talent of India's growing plamo community."
+  "desc": "The Plamo India Builders Cup finale is here. Over the past months, builders from across India entered a nationwide plastic model competition, and the top 10 in each category have been on display at Japan Habba, voted on by you, both here and online. Join us on stage as we announce the winners of all three categories: Origin Spec (straight builds), Kaizo (custom builds) and Moe (the cutest builds). Come cheer for the builders, see the winning models up close, and celebrate the talent of India's growing plamo community.",
+  "img": "images/schedule/plamo-winner-t.webp",
+  "full": "images/schedule/plamo-winner.webp"
  },
  {
   "day": "sun",
@@ -932,7 +1016,9 @@ window.JH_SCHEDULE = [
   "start": "13:35",
   "end": "14:50",
   "title": "Otaku Mantra Anime Awards",
-  "who": "Anurag Dwivedi (Otaku Mantra)"
+  "who": "Anurag Dwivedi (Otaku Mantra)",
+  "img": "images/schedule/otaku-mantra-awards-t.webp",
+  "full": "images/schedule/otaku-mantra-awards.webp"
  },
  {
   "day": "sun",
@@ -942,7 +1028,9 @@ window.JH_SCHEDULE = [
   "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
   "badge": "Fan Panel",
   "who": "Manas B Sharma",
-  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why."
+  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.",
+  "img": "images/schedule/gion-bells-t.webp",
+  "full": "images/schedule/gion-bells.webp"
  },
  {
   "day": "sun",
@@ -952,7 +1040,9 @@ window.JH_SCHEDULE = [
   "title": "BL, GL, and Beyond: The Gay & Slay in AniManga",
   "badge": "Fan Panel",
   "who": "Katniss Mae Lynn",
-  "desc": "Come with us on a journey to explore BL, GL and beyond this genre of manga, animes, webtoons and more. Discuss your experience in this niche, play games with us to win prizes and geek about you ships. We're on a mission to paint the geek world in rainbows, so come abroad!"
+  "desc": "Come with us on a journey to explore BL, GL and beyond this genre of manga, animes, webtoons and more. Discuss your experience in this niche, play games with us to win prizes and geek about you ships. We're on a mission to paint the geek world in rainbows, so come abroad!",
+  "img": "images/schedule/bl-gl-beyond-t.webp",
+  "full": "images/schedule/bl-gl-beyond.webp"
  },
  {
   "day": "sun",
@@ -961,7 +1051,9 @@ window.JH_SCHEDULE = [
   "end": "18:10",
   "title": "Japan Travel 101",
   "who": "Achintya Gupta, Praneeth Mettukuru Reddy, Tanishk Sharma",
-  "desc": "From complete beginners to experienced veterans, Japan always holds something new. Presented by Ache, who walked 3500km on foot across Japan, learn the deep, hidden places and secret tips for travel in Japan."
+  "desc": "From complete beginners to experienced veterans, Japan always holds something new. Presented by Ache, who walked 3500km on foot across Japan, learn the deep, hidden places and secret tips for travel in Japan.",
+  "img": "images/schedule/japan-travel-101-t.webp",
+  "full": "images/schedule/japan-travel-101.webp"
  },
  {
   "day": "sun",
@@ -971,7 +1063,9 @@ window.JH_SCHEDULE = [
   "title": "Plamo India: Build Your First Gunpla",
   "badge": "Fan Panel",
   "who": "Plamo India Community (Mihir \"BobPiglet\" Jani, Tejas \"Altairis\" Satam, David \"Barney\" Barnes, Nadeem \"Toji\" Bhati)",
-  "desc": "Ever wanted to build your own Gundam? Join Plamo India for a fun, interactive introduction to Gunpla! Watch as we invite an audience member on stage to build their very first Gundam model kit, guiding them through the process one piece at a time. Discover how easy and rewarding this hobby can be, learn the basics of model building, and find out how you can get started yourself. No prior experience required - just bring your curiosity and love for anime!"
+  "desc": "Ever wanted to build your own Gundam? Join Plamo India for a fun, interactive introduction to Gunpla! Watch as we invite an audience member on stage to build their very first Gundam model kit, guiding them through the process one piece at a time. Discover how easy and rewarding this hobby can be, learn the basics of model building, and find out how you can get started yourself. No prior experience required - just bring your curiosity and love for anime!",
+  "img": "images/schedule/gunpla-t.webp",
+  "full": "images/schedule/gunpla.webp"
  },
  {
   "day": "sun",

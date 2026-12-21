@@ -81,6 +81,7 @@
 .sch-chev { flex: none; width: 1.1rem; height: 1.1rem; color: var(--brick); transition: transform .2s; }
 .sch-card[open] .sch-chev { transform: rotate(180deg); }
 .sch-desc { font-size: .85rem; line-height: 1.6; color: #3A4466; border-top: 1px dashed #E5D8BD; margin: 0 .85rem; padding: .75rem 0 .9rem; }
+.sch-full { display: block; width: 100%; max-height: 24rem; object-fit: contain; border-radius: .6rem; background: #F4E7CF; margin-bottom: .8rem; }
 .sch-desc p + p { margin-top: .6rem; }
 .sch-desc p.sub { font-weight: 700; color: var(--ink); margin-top: .8rem; }
 .sch-desc p.sub:first-child { margin-top: 0; }

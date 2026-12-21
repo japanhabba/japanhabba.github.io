@@ -9,9 +9,9 @@ Tabs used: Butai, Habba Live, Dojo, Panel, Meet & Greet. (The Experiences tab is
 part of the stage schedule.)
 
 Images: performers who have a tile in images/guests/2027/ get it automatically (see
-GUEST_TILES). The per-session thumbnails linked in the sheet's Image column live in
-a private Drive folder, so they cannot be fetched here: drop them into images/schedule/
-and add them to THUMBS below (key: sheet title + day + start time).
+GUEST_TILES). Everything else uses the per-session pictures from the Drive folders, which
+tools/import_schedule_images.py converts into images/schedule/ (with a map.json that says
+which session uses which picture). Run that script first when pictures change.
 """
 import json, re, sys, urllib.request, zipfile
 import xml.etree.ElementTree as ET
@@ -66,8 +66,7 @@ BADGES = [
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
 
-# Per-session thumbnails once downloaded to images/schedule/: {"<day> <HH:MM> <stage>": "file.webp"}
-THUMBS = {}
+IMAGES = Path(__file__).resolve().parent.parent / "images" / "schedule"
 
 M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
@@ -115,6 +114,8 @@ def main():
     wb = ET.fromstring(z.read("xl/workbook.xml"))
     tab_order = [s.get("name") for s in wb.iter(M + "sheet")]
 
+    pics = json.loads((IMAGES / "map.json").read_text(encoding="utf-8")) if (IMAGES / "map.json").exists() else {}
+    used = set()
     out, warnings = [], []
     for tab, sid, _ in STAGES:
         for r in read_rows(z, tab_order.index(tab) + 1, shared):
@@ -146,11 +147,18 @@ def main():
             if badge: ev["badge"] = badge
             if who: ev["who"] = who
             if desc: ev["desc"] = desc
-            thumb = THUMBS.get(f"{day} {start} {sid}")
-            if thumb: ev["img"] = f"images/schedule/{thumb}"
-            elif imgs: ev["img"] = [f"images/guests/2027/{i}.webp" for i in imgs]
+            slug = pics.get(f"{day}|{sid}|{title}")
+            if slug: used.add(f"{day}|{sid}|{title}")
+            if imgs:  # a performer tile always wins (it is the artist's own photo)
+                ev["img"] = [f"images/guests/2027/{i}.webp" for i in imgs]
+            elif slug:
+                ev["img"] = f"images/schedule/{slug}-t.webp"
+                ev["full"] = f"images/schedule/{slug}.webp"
             if hide: ev["hide"] = hide
             out.append(ev)
+
+    for k in sorted(set(pics) - used):
+        warnings.append(f"images/schedule/map.json: no session matches '{k}' (title changed in the sheet? re-run import_schedule_images.py)")
 
     body = json.dumps(out, ensure_ascii=False, indent=1)
     OUT.write_text(
