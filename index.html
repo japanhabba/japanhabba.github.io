@@ -76,7 +76,6 @@
     .clu-presents { font-family: 'Poppins', 'Inter', sans-serif; font-weight: 400; font-style: italic; font-size: .68rem; letter-spacing: .02em; color: #fff; line-height: 1; }
     footer .clu-presents { font-size: .95rem; }
     @media (max-width: 639px) { .jh-nav .clu-lead { height: 2.5rem !important; } .jh-nav .clu-presents { font-size: .55rem; } html.toyota .jh-nav .clu-lead + img { height: 1.9rem; } html.toyota .jh-nav > a { gap: .5rem; } }
-    html.toyota #confirmed-sponsors .title-tier[data-local-only] { display: block !important; }
     html.toyota .guest.toyota-show[data-local-only] { display: flex !important; }
     /* Unlisted review link: ?review=<token> reveals only the entry marked data-review */
     html.review-drumtao .guest[data-local-only][data-review="drumtao"] { display: flex !important; }
@@ -89,13 +88,13 @@
     .guest-card .card-tags > .tab-toyota, .guest-card .card-tags > .tab-logo { display: flex !important; justify-content: center; align-items: center; background: none !important; padding: 0 !important; border-radius: 0 !important; }
     .guest-card .card-tags > .tab-toyota img, .guest-card .card-tags > .tab-logo img { height: 1.5rem !important; width: auto; flex: none; background: none; object-fit: contain; transform: none !important; }
     .title-tier .ts-one { display: none; }
-    html.toyota:not(.is-local):not(.show-sponsors) .title-tier .ts-one { display: inline; }
-    html.toyota:not(.is-local):not(.show-sponsors) .title-tier .ts-many,
-    html.toyota:not(.is-local):not(.show-sponsors) .title-tier .ts-caption { display: none; }
-    html.toyota:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier .grid { grid-template-columns: minmax(0, 20rem); justify-content: center; }
-    html.toyota:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a { height: auto; }
-    html.toyota:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a > div { height: 8.5rem; }
-    html.toyota:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a img { max-height: 8.5rem; }
+    html:not(.is-local):not(.show-sponsors) .title-tier .ts-one { display: inline; }
+    html:not(.is-local):not(.show-sponsors) .title-tier .ts-many,
+    html:not(.is-local):not(.show-sponsors) .title-tier .ts-caption { display: none; }
+    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier .grid { grid-template-columns: minmax(0, 20rem); justify-content: center; }
+    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a { height: auto; }
+    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a > div { height: 8.5rem; }
+    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a img { max-height: 8.5rem; }
     .hololive-meet { display: flex; align-items: center; gap: .6rem; padding-top: .5rem; font-size: .75rem; }
     .hololive-meet img { height: 2.25rem; width: auto; }
     .talent-credit { font-size: .7rem; opacity: .75; }
@@ -949,8 +948,8 @@
 
       <div class="space-y-12 text-center">
 
-        <!-- Title Sponsors (Toyota also shows with ?toyota=on) -->
-        <div class="title-tier" data-local-only>
+        <!-- Title Sponsors (only Toyota is public; the rest show locally / with ?sponsor=all) -->
+        <div class="title-tier">
           <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5"><span class="ts-many">Title Sponsors</span><span class="ts-one">Title Sponsor</span></p>
           <div class="grid grid-cols-3 gap-6 items-center justify-items-center max-w-3xl mx-auto">
             <a href="https://www.toyota.com/" target="_blank" class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="Toyota">
