@@ -58,7 +58,7 @@ GUEST_TILES = [
 ]
 # Rows hidden on the live site, same rule as the guest cards (data-local-only):
 # shown on localhost / ?show=all, or alone with the unlisted review link.
-HIDDEN = [(r"drum tao", "drumtao")]
+HIDDEN = []
 
 # Title prefixes shown as a small label instead of part of the title.
 BADGES = [

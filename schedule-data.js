@@ -89,8 +89,7 @@ window.JH_SCHEDULE = [
   "desc": "DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.\nFrom their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”\nOn stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the shino-bue (Japanese flute), koto (Japanese harp) and shamisen (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.\nThis year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.\nIt is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.",
   "img": [
    "images/guests/2027/drum-tao.webp"
-  ],
-  "hide": "drumtao"
+  ]
  },
  {
   "day": "sat",
@@ -249,8 +248,7 @@ window.JH_SCHEDULE = [
   "desc": "DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.\nFrom their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”\nOn stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the shino-bue (Japanese flute), koto (Japanese harp) and shamisen (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.\nThis year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.\nIt is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.",
   "img": [
    "images/guests/2027/drum-tao.webp"
-  ],
-  "hide": "drumtao"
+  ]
  },
  {
   "day": "sun",
@@ -378,8 +376,7 @@ window.JH_SCHEDULE = [
   "desc": "DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.\nFrom their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”\nOn stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the shino-bue (Japanese flute), koto (Japanese harp) and shamisen (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.\nThis year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.\nIt is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.",
   "img": [
    "images/guests/2027/drum-tao.webp"
-  ],
-  "hide": "drumtao"
+  ]
  },
  {
   "day": "sun",
@@ -522,8 +519,7 @@ window.JH_SCHEDULE = [
   "desc": "DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.\nFrom their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”\nOn stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the shino-bue (Japanese flute), koto (Japanese harp) and shamisen (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.\nThis year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.\nIt is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.",
   "img": [
    "images/guests/2027/drum-tao.webp"
-  ],
-  "hide": "drumtao"
+  ]
  },
  {
   "day": "sat",

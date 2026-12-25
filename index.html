@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="scroll-smooth">
+<html lang="en" class="scroll-smooth toyota">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -68,7 +68,7 @@
     .social-link svg { width: 1rem; height: 1rem; color: var(--icon); flex-shrink: 0; }
     /* hololive talent cards: "© COVER" on every use of talent art (COVER usage guidelines) */
     .guest-card .talent-copy { order: -2; font-size: .55rem; line-height: 1; letter-spacing: .04em; color: rgba(232, 234, 243, .8); }
-    /* ?toyota=on: Toyota / Japan Habba / NVG lockup in place of every Japan Habba logo, and Toyota shown as title sponsor */
+    /* html.toyota (now the default): Toyota / Japan Habba / NVG lockup in place of every Japan Habba logo, and Toyota shown as title sponsor */
     .toyota-only { display: none !important; }
     html.toyota .toyota-only { display: flex !important; }
     html.toyota .toyota-off { display: none !important; }
@@ -94,14 +94,10 @@
     @media (prefers-reduced-motion: reduce) { .guest .guest-card .card-tags.cycling > span.is-on { animation: none; } }
     .guest-card .card-tags > .tab-toyota, .guest-card .card-tags > .tab-logo { display: flex !important; justify-content: center; align-items: center; background: none !important; padding: 0 !important; border-radius: 0 !important; }
     .guest-card .card-tags > .tab-toyota img, .guest-card .card-tags > .tab-logo img { height: 1.5rem !important; width: auto; flex: none; background: none; object-fit: contain; transform: none !important; }
-    .title-tier .ts-one { display: none; }
-    html:not(.is-local):not(.show-sponsors) .title-tier .ts-one { display: inline; }
-    html:not(.is-local):not(.show-sponsors) .title-tier .ts-many,
-    html:not(.is-local):not(.show-sponsors) .title-tier .ts-caption { display: none; }
-    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier .grid { grid-template-columns: minmax(0, 20rem); justify-content: center; }
-    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a { height: auto; }
-    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a > div { height: 8.5rem; }
-    html:not(.is-local):not(.show-sponsors) #confirmed-sponsors .title-tier a img { max-height: 8.5rem; }
+    /* Presenting Sponsors: Toyota and NVG side by side */
+    .presenting { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; max-width: 32rem; margin: 0 auto; }
+    .presenting > * { display: flex; flex-direction: column; align-items: center; gap: .9rem; }
+    .presenting img { height: clamp(6.5rem, 24vw, 8.5rem); width: 100%; object-fit: contain; }
     .hololive-meet { display: flex; align-items: center; gap: .6rem; padding-top: .5rem; font-size: .75rem; }
     .hololive-meet img { height: 2.25rem; width: auto; }
     .talent-credit { font-size: .7rem; opacity: .75; }
@@ -114,7 +110,6 @@
       const q = new URLSearchParams(location.search);
       if (q.get('show') === 'all') document.documentElement.classList.add('show-guests');
       if (q.get('sponsor') === 'all') document.documentElement.classList.add('show-sponsors');
-      if (q.get('toyota') === 'on') document.documentElement.classList.add('toyota');
       if (q.get('review') === 'drumtao-33136a19') document.documentElement.classList.add('review-drumtao');
     })();
   </script>
@@ -213,7 +208,7 @@
         <p class="jh-venue text-sm sm:text-base">Chamara Vajra, Bengaluru &middot; January 9&ndash;10, 2027</p>
         <h1 class="mt-3 text-5xl sm:text-6xl">
           <span class="toyota-off">Japan Habba 2027</span>
-          <!-- ?toyota=on: horizontal lockup (Toyota / Japan Habba / NVG), reversed to white for the dark hero -->
+          <!-- horizontal lockup (Toyota / Japan Habba / NVG), reversed to white for the dark hero -->
           <span class="toyota-only hero-clu"><img src="images/punch/clu-toyota-nvg-wide.webp" alt="Toyota presents Japan Habba, co-powered by NVG" width="1600" height="347"><span class="sr-only">2027</span></span>
         </h1>
         <p class="lede mt-4 text-lg max-w-md mx-auto lg:mx-0">India's biggest celebration of Japanese culture, back for its 21st edition.</p>
@@ -452,7 +447,7 @@
         <h3 class="text-base font-semibold text-gray-900">Habba Specials</h3>
         <p class="text-xs text-gray-500 mt-0.5">Included with every Japan Habba ticket</p>
         <div class="mt-5 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-4 gap-y-6">
-          <article class="guest jh-feature flex flex-col" data-local-only data-review="drumtao" data-video="w7ktnYi_4EM" data-video-title="DRUM TAO – THE HUMAN 2 (60 sec)">
+          <article class="guest jh-feature flex flex-col" data-review="drumtao" data-video="w7ktnYi_4EM" data-video-title="DRUM TAO – THE HUMAN 2 (60 sec)">
             <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
               <img src="images/guests/2027/drum-tao.webp" alt="DRUM TAO" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
               <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">DRUM TAO</span><span class="guest-role block text-xs text-gray-500">Taiko performance troupe <span role="img" aria-label="Japan" title="Japan">🇯🇵</span></span></span>
@@ -897,18 +892,25 @@
 
       <div class="space-y-12 text-center">
 
-        <!-- Title Sponsors (only Toyota is public; the rest show locally / with ?sponsor=all) -->
-        <div class="title-tier">
-          <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5"><span class="ts-many">Title Sponsors</span><span class="ts-one">Title Sponsor</span></p>
-          <div class="grid grid-cols-3 gap-6 items-center justify-items-center max-w-3xl mx-auto">
-            <a href="https://www.toyotabharat.com/" target="_blank" class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="Toyota">
-              <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/toyota-black.webp" alt="Toyota Logo" width="555" height="400" class="max-h-16 max-w-full object-contain"></div>
-              <span class="ts-caption text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">Japan Habba</span>
+        <!-- Presenting Sponsors -->
+        <div>
+          <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">Presenting Sponsors</p>
+          <div class="presenting">
+            <a href="https://www.toyotabharat.com/" target="_blank" title="Toyota">
+              <img src="images/sponsors/2027/toyota-black.webp" alt="Toyota Logo" width="555" height="400">
+              <span class="text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">Title Sponsor</span>
             </a>
-            <a href="https://www.instax.com/" target="_blank" data-local-only class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="instax by Fujifilm">
-              <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/instax.webp" alt="instax Fujifilm Logo" class="max-h-14 max-w-full object-contain"></div>
-              <span class="text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">Habba Live</span>
-            </a>
+            <div title="NVG">
+              <img src="images/sponsors/2027/nvg.webp" alt="NVG Logo" width="480" height="597">
+              <span class="text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">Co-powered by</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Not public yet: shows locally / with ?sponsor=all -->
+        <div data-local-only>
+          <p class="jh-tier text-xs font-semibold uppercase tracking-wide text-gray-400 mb-5">Title Sponsors</p>
+          <div class="grid grid-cols-1 gap-6 items-center justify-items-center max-w-3xl mx-auto">
             <a href="https://www.playstation.com/" target="_blank" data-local-only class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="PlayStation">
               <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/playstation.svg" alt="PlayStation Logo" class="max-h-10 max-w-full object-contain"></div>
               <span class="text-xs font-semibold uppercase tracking-widest" style="color:#B8860B">The Versus Festival</span>
@@ -934,6 +936,10 @@
             </a>
             <a href="https://rmkv.com" target="_blank" class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="RmKV Wedding Silks">
               <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/rmkv.webp" alt="RmKV Logo" class="max-h-16 max-w-full object-contain"></div>
+              <span class="text-xs font-semibold uppercase tracking-widest" style="color:#8A8D93">Silver</span>
+            </a>
+            <a href="https://www.instax.com/" target="_blank" data-local-only class="p-2 w-full flex flex-col items-center justify-center gap-2 h-28 group" title="instax by Fujifilm">
+              <div class="h-16 w-full flex items-center justify-center"><img src="images/sponsors/2027/instax.webp" alt="instax Fujifilm Logo" class="max-h-14 max-w-full object-contain"></div>
               <span class="text-xs font-semibold uppercase tracking-widest" style="color:#8A8D93">Silver</span>
             </a>
           </div>
@@ -2120,7 +2126,7 @@
       }, 2800);
     })();
   </script>
-  <script src="./schedule-data.js?v=5"></script>
+  <script src="./schedule-data.js?v=6"></script>
   <script src="./schedule.js?v=12"></script>
 </body>
 </html>
