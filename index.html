@@ -21,6 +21,7 @@
 
   <!-- Flyer theme (colours, hero, guest tiles); see the notes at the top of the file -->
   <link rel="stylesheet" href="./punch.css?v=16">
+  <link rel="stylesheet" href="./schedule.css?v=3">
   <link rel="preload" as="image" href="images/punch/kanna.webp">
   <link rel="preload" as="image" href="images/punch/hero-waves.webp">
 
@@ -128,6 +129,7 @@
         <a href="#video" class="jh-navlink">Video</a>
         <a href="#habba-live" class="jh-navlink">Habba Live</a>
         <a href="#guests" class="jh-navlink">Guests</a>
+        <a href="#schedule" class="jh-navlink">Schedule</a>
         <a href="#faq" class="jh-navlink">FAQ</a>
         <a href="#gallery" class="jh-navlink">Gallery</a>
         <a href="#sponsorship" class="jh-navlink">Sponsorship</a>
@@ -153,6 +155,7 @@
       <a href="#video" class="block text-sm transition">Video</a>
       <a href="#habba-live" class="block text-sm transition">Habba Live</a>
       <a href="#guests" class="block text-sm transition">Guests</a>
+      <a href="#schedule" class="block text-sm transition">Schedule</a>
       <a href="#faq" class="block text-sm transition">FAQ</a>
       <a href="#gallery" class="block text-sm transition">Gallery</a>
       <a href="#sponsorship" class="block text-sm transition">Sponsorship</a>
@@ -737,6 +740,16 @@
           </article>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- Stage schedule: data from the organisers' sheet via tools/build_schedule.py -> schedule-data.js -->
+  <section id="schedule" class="jh-dark px-6 py-16">
+    <div class="sch">
+      <h2 class="jh-title text-center mb-2">Schedule</h2>
+      <p class="sch-lede">Pick a day and a stage. Tap a session to read more about it.</p>
+      <div id="schedule-app"></div>
+      <noscript><p class="sch-lede" style="margin-top:1.5rem">The schedule needs JavaScript. Please enable it to view the stage timings.</p></noscript>
     </div>
   </section>
 
@@ -1770,6 +1783,7 @@
           <h4 class="text-xs font-semibold tracking-wide text-gray-400 uppercase mb-3">Navigation</h4>
           <div class="grid grid-cols-2 gap-2 text-sm text-gray-400">
             <a href="#video" class="hover:text-white transition">Video</a>
+            <a href="#schedule" class="hover:text-white transition">Schedule</a>
             <a href="#gallery" class="hover:text-white transition">Gallery</a>
             <a href="#sponsorship" class="hover:text-white transition">Sponsorship</a>
             <a href="#supporters" class="hover:text-white transition">Supporters</a>
@@ -2170,5 +2184,7 @@
       }, 2800);
     })();
   </script>
+  <script src="./schedule-data.js?v=3"></script>
+  <script src="./schedule.js?v=5"></script>
 </body>
 </html>
