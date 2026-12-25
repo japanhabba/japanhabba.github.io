@@ -20,8 +20,8 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap">
 
   <!-- Flyer theme (colours, hero, guest tiles); see the notes at the top of the file -->
-  <link rel="stylesheet" href="./punch.css?v=16">
-  <link rel="stylesheet" href="./schedule.css?v=3">
+  <link rel="stylesheet" href="./punch.css?v=17">
+  <link rel="stylesheet" href="./schedule.css?v=9">
   <link rel="preload" as="image" href="images/punch/kanna.webp">
   <link rel="preload" as="image" href="images/punch/hero-waves.webp">
 
@@ -68,15 +68,21 @@
     .social-link svg { width: 1rem; height: 1rem; color: var(--icon); flex-shrink: 0; }
     /* hololive talent cards: "© COVER" on every use of talent art (COVER usage guidelines) */
     .guest-card .talent-copy { order: -2; font-size: .55rem; line-height: 1; letter-spacing: .04em; color: rgba(232, 234, 243, .8); }
-    /* ?toyota=on: "TOYOTA presents" lockup on every Japan Habba logo, and Toyota shown as title sponsor */
+    /* ?toyota=on: Toyota / Japan Habba / NVG lockup in place of every Japan Habba logo, and Toyota shown as title sponsor */
     .toyota-only { display: none !important; }
     html.toyota .toyota-only { display: flex !important; }
-    html.toyota svg.toyota-only { display: block !important; }
-    html.toyota .clu-lead { flex-direction: column; align-items: center; justify-content: center; gap: .12rem; }
-    .clu-lead img { height: 68%; width: auto; }
-    .clu-presents { font-family: 'Poppins', 'Inter', sans-serif; font-weight: 400; font-style: italic; font-size: .68rem; letter-spacing: .02em; color: #fff; line-height: 1; }
-    footer .clu-presents { font-size: .95rem; }
-    @media (max-width: 639px) { .jh-nav .clu-lead { height: 2.5rem !important; } .jh-nav .clu-presents { font-size: .55rem; } html.toyota .jh-nav .clu-lead + img { height: 1.9rem; } html.toyota .jh-nav > a { gap: .5rem; } }
+    html.toyota .toyota-off { display: none !important; }
+    /* Hero lockup, then the venue line; centred as one column */
+    html.toyota .jh-hero-copy { display: flex; flex-direction: column; text-align: center; }
+    html.toyota .jh-hero-copy h1 { order: -1; margin: 0 0 1rem; line-height: 1; }
+    html.toyota .jh-hero-copy .lede { margin: .6rem auto 0; }
+    html.toyota .jh-hero-copy > div { justify-content: center; margin-top: 1.25rem; }
+    .hero-clu { justify-content: center; }
+    .hero-clu img { width: 100%; max-width: 36rem; height: auto; }
+    /* Same lockup in the header and footer */
+    .clu-bar img { height: 3rem; width: auto; max-width: none; }
+    footer .clu-bar img { width: 100%; max-width: 20rem; height: auto; }
+    @media (max-width: 639px) { .jh-nav .clu-bar img { height: 2.1rem; } html.toyota .jh-nav { gap: .75rem; } }
     html.toyota .guest.toyota-show[data-local-only] { display: flex !important; }
     /* Unlisted review link: ?review=<token> reveals only the entry marked data-review */
     html.review-drumtao .guest[data-local-only][data-review="drumtao"] { display: flex !important; }
@@ -119,23 +125,18 @@
   <header class="jh-header sticky top-0 z-50">
     <nav class="jh-nav flex items-center justify-between gap-6 max-w-6xl mx-auto px-5 py-3">
       <a href="#" class="flex items-center gap-3 shrink-0 focus:outline-none">
-        <span class="toyota-only clu-lead" style="height:2.9rem"><img src="images/sponsors/2027/toyota-white.webp" alt="Toyota" width="416" height="300"><span class="clu-presents">Presents</span></span>
-        <img class="h-9 w-auto" src="images/punch/logo.webp" alt="Japan Habba Logo" width="300" height="104">
+        <span class="toyota-only clu-bar"><img src="images/punch/clu-toyota-nvg-wide.webp" alt="Toyota presents Japan Habba, co-powered by NVG" width="1600" height="347"></span>
+        <img class="h-9 w-auto toyota-off" src="images/punch/logo.webp" alt="Japan Habba Logo" width="300" height="104">
         <span class="sr-only">Japan Habba 2027</span>
       </a>
 
       <!-- Desktop Links -->
       <div class="hidden lg:flex items-center gap-5 xl:gap-6 text-sm">
-        <a href="#video" class="jh-navlink">Video</a>
-        <a href="#habba-live" class="jh-navlink">Habba Live</a>
+        <a href="#stages" class="jh-navlink">Schedule</a>
         <a href="#guests" class="jh-navlink">Guests</a>
-        <a href="#schedule" class="jh-navlink">Schedule</a>
         <a href="#faq" class="jh-navlink">FAQ</a>
         <a href="#gallery" class="jh-navlink">Gallery</a>
-        <a href="#sponsorship" class="jh-navlink">Sponsorship</a>
-        <a href="#supporters" class="jh-navlink">Supporters</a>
         <a href="#confirmed-sponsors" class="jh-navlink">Sponsors</a>
-        <a href="#committee" class="jh-navlink">Staff</a>
       </div>
 
       <div class="flex items-center gap-3">
@@ -152,16 +153,11 @@
     <!-- Mobile Dropdown Menu -->
     <div id="mobile-menu" class="hidden lg:hidden px-6 py-4 space-y-3">
       <a href="https://konfhub.com/japan-habba-2027" target="_blank" rel="noopener" class="block text-sm transition">Tickets</a>
-      <a href="#video" class="block text-sm transition">Video</a>
-      <a href="#habba-live" class="block text-sm transition">Habba Live</a>
+      <a href="#stages" class="block text-sm transition">Schedule</a>
       <a href="#guests" class="block text-sm transition">Guests</a>
-      <a href="#schedule" class="block text-sm transition">Schedule</a>
       <a href="#faq" class="block text-sm transition">FAQ</a>
       <a href="#gallery" class="block text-sm transition">Gallery</a>
-      <a href="#sponsorship" class="block text-sm transition">Sponsorship</a>
-      <a href="#supporters" class="block text-sm transition">Supporters</a>
       <a href="#confirmed-sponsors" class="block text-sm transition">Sponsors</a>
-      <a href="#committee" class="block text-sm transition">Staff</a>
     </div>
   </header>
 
@@ -187,21 +183,7 @@
           <img class="jh-win-frame" src="images/punch/hero-frame.webp" alt="" width="1090" height="1087">
         </div>
         <img class="jh-layer jh-hero-kanna" src="images/punch/kanna.webp" alt="" width="973" height="1681" style="left:13.414%; top:0.786%; width:66.155%" fetchpriority="high">
-        <img class="jh-layer jh-hero-front" src="images/punch/hero-logo.webp" alt="" width="1030" height="358" style="left:5.862%; top:37.092%; width:88.793%">
-        <svg class="jh-layer toyota-only" viewBox="0 0 120 74" role="img" aria-label="Toyota presents" style="z-index:2; pointer-events:none; left:36%; top:29.5%; width:28%">
-          <defs>
-            <filter id="clu-outline" x="-15%" y="-15%" width="135%" height="135%">
-              <feMorphology in="SourceAlpha" operator="dilate" radius="2" result="thick"/>
-              <feFlood flood-color="#5A1A0A"/><feComposite in2="thick" operator="in" result="edge"/>
-              <feOffset in="edge" dx="2" dy="3" result="drop"/>
-              <feMerge><feMergeNode in="drop"/><feMergeNode in="edge"/><feMergeNode in="SourceGraphic"/></feMerge>
-            </filter>
-          </defs>
-          <g filter="url(#clu-outline)">
-            <image href="images/sponsors/2027/toyota-white.webp" x="26" y="4" width="68" height="49"/>
-            <text x="60" y="67" text-anchor="middle" fill="#fff" font-family="Poppins, Inter, sans-serif" font-weight="500" font-style="italic" font-size="13">Presents</text>
-          </g>
-        </svg>
+        <img class="jh-layer jh-hero-front toyota-off" src="images/punch/hero-logo.webp" alt="" width="1030" height="358" style="left:5.862%; top:37.092%; width:88.793%">
         <svg class="jh-layer jh-hero-arc" viewBox="8 88 580 674" aria-hidden="true" focusable="false">
           <defs>
             <!-- Bottom half of the ring, left to right: the tagline sits just outside it -->
@@ -227,9 +209,13 @@
         </svg>
       </div>
 
-      <div class="text-center lg:text-left pb-4">
+      <div class="jh-hero-copy text-center lg:text-left pb-4">
         <p class="jh-venue text-sm sm:text-base">Chamara Vajra, Bengaluru &middot; January 9&ndash;10, 2027</p>
-        <h1 class="mt-3 text-5xl sm:text-6xl">Japan Habba 2027</h1>
+        <h1 class="mt-3 text-5xl sm:text-6xl">
+          <span class="toyota-off">Japan Habba 2027</span>
+          <!-- ?toyota=on: horizontal lockup (Toyota / Japan Habba / NVG), reversed to white for the dark hero -->
+          <span class="toyota-only hero-clu"><img src="images/punch/clu-toyota-nvg-wide.webp" alt="Toyota presents Japan Habba, co-powered by NVG" width="1600" height="347"><span class="sr-only">2027</span></span>
+        </h1>
         <p class="lede mt-4 text-lg max-w-md mx-auto lg:mx-0">India's biggest celebration of Japanese culture, back for its 21st edition.</p>
 
         <div class="mt-8 flex flex-col sm:flex-row sm:flex-wrap items-center justify-center lg:justify-start gap-3">
@@ -326,31 +312,15 @@
     </div>
   </section>
 
-  <!-- Habba Specials & Habba Live (from KonfHub) -->
-  <section id="habba-live" class="jh-dark jh-blue px-6 py-16">
-    <div class="max-w-3xl mx-auto">
-      <h2 class="jh-title text-center mb-6">Habba Specials &amp; Habba Live</h2>
-      <h3 class="jh-eyebrow">What are Habba Specials?</h3>
-      <p class="mt-2 text-gray-600 leading-relaxed">
-        Unique guests from Japan, integrated right into the main Japan Habba programming! No additional purchase necessary.
-      </p>
-      <h3 class="mt-6 jh-eyebrow">What is Habba Live?</h3>
-      <p class="mt-2 text-gray-600 leading-relaxed">
-        A brand new project, Habba Live is a flagship concert event from 6 PM &ndash; 10 PM, held at the same venue as Japan Habba. The line-up of Habba Live includes professional voice actors (seiyuu), anime song singers, idols, VSynth performers, game musicians, and more! Access to Habba Live requires the new &ldquo;Japan Habba + Habba Live&rdquo; ticket, which includes access to Japan Habba on the same day for free.
-      </p>
-      <h3 class="mt-6 jh-eyebrow">Meet &amp; Greet</h3>
-      <p class="mt-2 text-gray-600 leading-relaxed">
-        Meet some of our guests up close. Meet &amp; Greet passes are sold separately and aren't on sale yet.
-      </p>
-    </div>
-    <div class="max-w-5xl mx-auto mt-8">
-      <div class="poster-row flex gap-4 overflow-x-auto pb-4">
-          <img src="images/konfhub/about-06.webp" alt="Habba Specials: samurai, voice actors, anime studios, VTubers and more" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
-          <img src="images/konfhub/about-07.webp" alt="Habba Live Saturday line-up (6-10 PM)" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
-          <img src="images/konfhub/about-08.webp" alt="Habba Live Sunday line-up (6-10 PM)" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
-          <img src="images/konfhub/about-09.webp" alt="Habba Live seating layout and prices" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
-          <img src="images/konfhub/about-10.webp" alt="Meet and Greet guests" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
-      </div>
+  <!-- Stage schedule: data from the organisers' sheet via tools/build_schedule.py -> schedule-data.js -->
+  <section id="stages" data-stage="butai" class="jh-dark px-6 py-16">
+    <span id="schedule"></span><!-- old #schedule links; printed QR codes use #stages, so keep both ids -->
+    <span id="habba-live"></span><!-- old links to the removed Habba Live section land here -->
+    <div class="sch">
+      <h2 class="jh-title text-center mb-2">Schedule</h2>
+      <p class="sch-lede">Pick a day and a stage. Tap a session to read more about it.</p>
+      <div id="schedule-app"></div>
+      <noscript><p class="sch-lede" style="margin-top:1.5rem">The schedule needs JavaScript. Please enable it to view the stage timings.</p></noscript>
     </div>
   </section>
 
@@ -482,17 +452,7 @@
         <h3 class="text-base font-semibold text-gray-900">Habba Specials</h3>
         <p class="text-xs text-gray-500 mt-0.5">Included with every Japan Habba ticket</p>
         <div class="mt-5 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 gap-x-4 gap-y-6">
-          <article class="guest flex flex-col" data-video="I_u8fS55ytQ" data-video-title="Sakura no Inochi">
-            <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
-              <img src="images/guests/2027/shiden-ryu.webp" alt="Shiden-ryu" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
-              <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Shiden-ryu</span><span class="guest-role block text-xs text-gray-500">Samurai troupe <span role="img" aria-label="Japan" title="Japan">🇯🇵</span></span></span>
-            </button>
-            <div class="guest-bio hidden">
-              <div class="flex flex-wrap gap-1.5"><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Samurai performance</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Swordsmanship</span></div>
-              <p>Shiden-ryu is a samurai performance troupe from Japan, bringing live sword choreography to the Japan Habba stage.</p><p class="guest-links"><a href="https://x.com/shidenryu_edge" target="_blank" rel="noopener" class="social-link" style="--icon:#1DA1F2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg><span>Twitter</span></a><a href="https://www.instagram.com/shidenryu.edge/" target="_blank" rel="noopener" class="social-link" style="--icon:#E4405F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a></p>
-            </div>
-          </article>
-          <article class="guest flex flex-col" data-local-only data-review="drumtao" data-video="w7ktnYi_4EM" data-video-title="DRUM TAO – THE HUMAN 2 (60 sec)">
+          <article class="guest jh-feature flex flex-col" data-local-only data-review="drumtao" data-video="w7ktnYi_4EM" data-video-title="DRUM TAO – THE HUMAN 2 (60 sec)">
             <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
               <img src="images/guests/2027/drum-tao.webp" alt="DRUM TAO" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
               <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">DRUM TAO</span><span class="guest-role block text-xs text-gray-500">Taiko performance troupe <span role="img" aria-label="Japan" title="Japan">🇯🇵</span></span></span>
@@ -501,6 +461,16 @@
             <div class="guest-bio hidden">
               <div class="flex flex-wrap gap-1.5"><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Taiko drums</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Live performance</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">India Tour 2026–27</span></div>
               <p>DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.</p><p>From their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”</p><p>On stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the <em>shino-bue</em> (Japanese flute), <em>koto</em> (Japanese harp) and <em>shamisen</em> (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.</p><p>This year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.</p><p>It is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.</p><p class="guest-links"><a href="https://drum-tao.com/en/" target="_blank" rel="noopener" class="social-link" style="--icon:#6B7280"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg><span>Website</span></a><a href="https://x.com/drum_tao" target="_blank" rel="noopener" class="social-link" style="--icon:#1DA1F2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg><span>Twitter</span></a><a href="https://www.instagram.com/drum.tao_official/" target="_blank" rel="noopener" class="social-link" style="--icon:#E4405F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a><a href="https://www.toyotabharat.com/drumtao/" target="_blank" rel="noopener" class="social-link" style="--icon:#EB0A1E"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>India Tour</span></a></p>
+            </div>
+          </article>
+          <article class="guest flex flex-col" data-video="I_u8fS55ytQ" data-video-title="Sakura no Inochi">
+            <button type="button" class="guest-card group text-left focus:outline-none" aria-haspopup="dialog">
+              <img src="images/guests/2027/shiden-ryu.webp" alt="Shiden-ryu" loading="lazy" width="600" height="600" class="aspect-square w-full rounded-xl object-cover bg-brand-pink-50 ring-1 ring-gray-100 group-hover:ring-2 group-hover:ring-brand-pink-300 group-focus-visible:ring-2 group-focus-visible:ring-brand-pink-500 transition">
+              <span class="jh-caption"><span class="guest-name mt-2 block text-sm font-semibold text-gray-900 group-hover:text-brand-pink-600 transition">Shiden-ryu</span><span class="guest-role block text-xs text-gray-500">Samurai troupe <span role="img" aria-label="Japan" title="Japan">🇯🇵</span></span></span>
+            </button>
+            <div class="guest-bio hidden">
+              <div class="flex flex-wrap gap-1.5"><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Samurai performance</span><span class="inline-block rounded-full bg-brand-pink-50 text-brand-pink-700 text-xs px-2.5 py-1">Swordsmanship</span></div>
+              <p>Shiden-ryu is a samurai performance troupe from Japan, bringing live sword choreography to the Japan Habba stage.</p><p class="guest-links"><a href="https://x.com/shidenryu_edge" target="_blank" rel="noopener" class="social-link" style="--icon:#1DA1F2"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/></svg><span>Twitter</span></a><a href="https://www.instagram.com/shidenryu.edge/" target="_blank" rel="noopener" class="social-link" style="--icon:#E4405F"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg><span>Instagram</span></a></p>
             </div>
           </article>
           <article class="guest flex flex-col" data-video="2ZqtRc3fa_s" data-video-title="JOLLIE JOLLIE (Prod. KOTONOHOUSE)">
@@ -743,16 +713,6 @@
     </div>
   </section>
 
-  <!-- Stage schedule: data from the organisers' sheet via tools/build_schedule.py -> schedule-data.js -->
-  <section id="schedule" class="jh-dark px-6 py-16">
-    <div class="sch">
-      <h2 class="jh-title text-center mb-2">Schedule</h2>
-      <p class="sch-lede">Pick a day and a stage. Tap a session to read more about it.</p>
-      <div id="schedule-app"></div>
-      <noscript><p class="sch-lede" style="margin-top:1.5rem">The schedule needs JavaScript. Please enable it to view the stage timings.</p></noscript>
-    </div>
-  </section>
-
   <!-- Tickets & FAQ (from KonfHub) -->
   <section id="tickets" class="jh-dark jh-rose px-6 py-16">
     <div class="max-w-3xl mx-auto">
@@ -799,51 +759,27 @@
       <h2 id="faq" class="mt-16 jh-title text-center mb-6">Frequently Asked Questions</h2>
       <div class="faq divide-y border-t border-b text-left">
         <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Is there an age limit?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Japan Habba is open to all ages.</p>
+          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Can I upgrade my ticket after buying it?</summary>
+          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Yes. If you bought your ticket on <a href="https://konfhub.com/japan-habba-2027" target="_blank" rel="noopener" class="text-brand-pink-600 hover:underline">KonfHub</a>, you can upgrade it there by selecting the appropriate add-ons.</p>
+        </details>
+        <details class="py-4">
+          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Which ticket should I buy?</summary>
+          <p class="mt-2 text-sm text-gray-600 leading-relaxed">The Japan Habba ticket covers the exhibition. The Japan Habba + Habba Live ticket adds the concert; there's no concert-only ticket. You can buy either day on its own, or a Both Days pass for the price of two single days.</p>
         </details>
         <details class="py-4">
           <summary class="cursor-pointer text-sm font-semibold text-gray-900">Do children need tickets?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Children ages 3&ndash;10 need a Rs. 50 exhibition ticket (covers both days). Children below 3 are free for the exhibition. Concert requires a full ticket regardless of age.</p>
+          <p class="mt-2 text-sm text-gray-600 leading-relaxed">All ages are welcome. For the exhibition, children under 3 are free and ages 3&ndash;10 need a Rs. 50 ticket that covers both days. The concert needs a full ticket at any age.</p>
         </details>
         <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Can I upgrade from an Exhibition ticket to a Concert ticket later?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">No. Tickets can't be exchanged or upgraded after purchase. Concert tickets already include exhibition access. If you want the concert experience, buy the concert ticket directly.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Can I attend only the concert without the exhibition?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">No. Concert tickets include exhibition access by default. There's no concert-only ticket.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Can I buy tickets for both days separately instead of the Both Days pass?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Yes. You can buy Day 1 and Day 2 individually. The Both Days pass is priced at exactly 2x the single-day price (no discount). It's a convenience option.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Is the ticket price inclusive of GST?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Yes. All listed prices are inclusive of GST. A platform processing fee of 4.5% + GST is added at checkout (e.g. ~Rs. 25 on a Rs. 499 ticket). The total payable amount is shown before payment confirmation.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">What is the refund policy?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">All ticket sales are final and non-refundable. Refunds will only be issued if the event is cancelled in full by the organizers. No refunds for partial cancellations, lineup changes, or schedule modifications.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">How can I make a group booking?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Email <a href="mailto:ticketing@japanhabba.org" class="text-brand-pink-600 hover:underline">ticketing@japanhabba.org</a> and our team will assist you.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">I pre-registered for Japan Habba. Do I still need a ticket?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Yes. Pre-registration was a survey to measure interest. It doesn't guarantee entry or reserve a ticket. You still need to purchase a ticket.</p>
-        </details>
-        <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">What languages are events in?</summary>
-          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Primarily English and Japanese. Some activities will be in Kannada or other Indian languages.</p>
+          <summary class="cursor-pointer text-sm font-semibold text-gray-900">Are there extra fees, and can I get a refund?</summary>
+          <p class="mt-2 text-sm text-gray-600 leading-relaxed">Prices include GST. KonfHub adds a 4.5% + GST processing fee, shown before you pay. Tickets are non-refundable unless the organizers cancel the whole event; lineup or schedule changes and partial cancellations don't qualify.</p>
         </details>
         <details class="py-4">
           <summary class="cursor-pointer text-sm font-semibold text-gray-900">Is parking available?</summary>
           <p class="mt-2 text-sm text-gray-600 leading-relaxed">Parking is limited and first-come, first-served. The organizers are not responsible for vehicle safety.</p>
         </details>
         <details class="py-4">
-          <summary class="cursor-pointer text-sm font-semibold text-gray-900">How do I contact you for ticketing issues?</summary>
+          <summary class="cursor-pointer text-sm font-semibold text-gray-900">How do I book for a group or get help with tickets?</summary>
           <p class="mt-2 text-sm text-gray-600 leading-relaxed">Email <a href="mailto:ticketing@japanhabba.org" class="text-brand-pink-600 hover:underline">ticketing@japanhabba.org</a>. We respond within 2 business days.</p>
         </details>
       </div>
@@ -1773,8 +1709,8 @@
         <!-- About Column -->
         <div>
           <div class="flex items-center gap-3">
-            <span class="toyota-only clu-lead" style="height:4.2rem"><img src="images/sponsors/2027/toyota-white.webp" alt="Toyota" width="416" height="300"><span class="clu-presents">Presents</span></span>
-            <img class="h-12 w-auto" src="images/punch/logo.webp" alt="Japan Habba Logo" width="300" height="104">
+            <span class="toyota-only clu-bar"><img src="images/punch/clu-toyota-nvg-wide.webp" alt="Toyota presents Japan Habba, co-powered by NVG" width="1600" height="347"></span>
+            <img class="h-12 w-auto toyota-off" src="images/punch/logo.webp" alt="Japan Habba Logo" width="300" height="104">
           </div>
         </div>
 
@@ -1783,7 +1719,7 @@
           <h4 class="text-xs font-semibold tracking-wide text-gray-400 uppercase mb-3">Navigation</h4>
           <div class="grid grid-cols-2 gap-2 text-sm text-gray-400">
             <a href="#video" class="hover:text-white transition">Video</a>
-            <a href="#schedule" class="hover:text-white transition">Schedule</a>
+            <a href="#stages" class="hover:text-white transition">Schedule</a>
             <a href="#gallery" class="hover:text-white transition">Gallery</a>
             <a href="#sponsorship" class="hover:text-white transition">Sponsorship</a>
             <a href="#supporters" class="hover:text-white transition">Supporters</a>
@@ -2184,7 +2120,7 @@
       }, 2800);
     })();
   </script>
-  <script src="./schedule-data.js?v=3"></script>
-  <script src="./schedule.js?v=5"></script>
+  <script src="./schedule-data.js?v=5"></script>
+  <script src="./schedule.js?v=12"></script>
 </body>
 </html>

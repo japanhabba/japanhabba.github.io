@@ -272,11 +272,9 @@ body.jh-body { background: var(--ink); color: var(--on-dark); }
 }
 
 /* Feature tiles (wider, flyer "Shiden-ryu" / "Studio Orange" style) */
-@media (min-width: 768px) {
-  .jh-guests .guest.jh-feature { grid-column: span 2; }
-  .jh-guests .guest.jh-feature .guest-card img { aspect-ratio: 2 / 1; object-position: center 30%; }
-  .jh-guests .guest.jh-feature .guest-name { font-size: 1.45rem; }
-}
+.jh-guests .guest.jh-feature { grid-column: span 2; }
+.jh-guests .guest.jh-feature .guest-card > img { aspect-ratio: 2 / 1; object-position: center 12%; }
+.jh-guests .guest.jh-feature .guest-name { font-size: 1.45rem; }
 
 /* ---------- Guest modal ---------- */
 #guest-modal { background: rgba(10, 16, 36, .75); }

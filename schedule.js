@@ -1,24 +1,23 @@
-/* Stage schedule (#schedule). Data comes from schedule-data.js (window.JH_SCHEDULE), built by tools/build_schedule.py. */
+/* Stage schedule (#stages). Data comes from schedule-data.js (window.JH_SCHEDULE), built by tools/build_schedule.py. */
 (function () {
   var root = document.getElementById('schedule-app');
   var data = window.JH_SCHEDULE;
   if (!root || !data) return;
 
+  // Banner (images/schedule/stages/), tagline, place and colours follow the Canva "JH Program Guide".
+  // The colours are the [data-stage] blocks in schedule.css.
   var STAGES = [
-    { id: 'butai', name: 'Butai' },
-    { id: 'live', name: 'Habba Live' },
-    { id: 'dojo', name: 'Dojo' },
-    { id: 'panel', name: 'Panel' },
-    { id: 'meet', name: 'Meet & Greet' }
+    { id: 'butai', name: 'Butai', w: 956, tag: 'The all day performance stage', place: 'Main stage, beside the food court' },
+    { id: 'live', name: 'Habba Live', w: 836, tag: 'Event Pro Concert & Morning Celebrity Talk Shows', place: 'Maanikya Hall' },
+    { id: 'dojo', name: 'Dojo', w: 632, tag: 'Hands-on Workshop Galore!', place: 'Exhibition hall' },
+    { id: 'panel', name: 'Panel', w: 942, tag: 'Presentations and Deep-dives' },
+    { id: 'meet', name: 'Meet & Greet', w: 924, place: 'VIP zone, on the way to Versus' }
   ];
+  var section = document.getElementById('stages');
   var DAYS = [
     { id: 'sat', short: 'Sat', date: '9 January', label: 'Saturday 9 January' },
     { id: 'sun', short: 'Sun', date: '10 January', label: 'Sunday 10 January' }
   ];
-  var NOTES = {
-    live: 'The Habba Live concerts need the \u201CJapan Habba + Habba Live\u201D ticket, which includes same-day access to Japan Habba.',
-    meet: 'Meet & Greet passes are sold separately.'
-  };
 
   // Rows tagged "hide" follow the same rule as the guest cards: shown locally, with ?show=all,
   // or alone through the unlisted review link. Hidden rows are never put in the page.
@@ -58,7 +57,7 @@
   // Defaults: Saturday, Butai; on the second day of the festival open Sunday.
   var now = new Date();
   var state = { day: (now.getFullYear() === 2027 && now.getMonth() === 0 && now.getDate() === 10) ? 'sun' : 'sat', stage: 'butai' };
-  var m = /^#schedule(?:-(sat|sun))?(?:-(butai|live|dojo|panel|meet))?$/.exec(location.hash);
+  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(butai|live|dojo|panel|meet))?$/.exec(location.hash);
   if (m) { if (m[1]) state.day = m[1]; if (m[2]) state.stage = m[2]; }
 
   function forView(day, stage) {
@@ -106,12 +105,16 @@
 
   function card(e, stageName) {
     var open = !!(e.desc || e.full);
-    var wrap = el(open ? 'details' : 'div', 'sch-card');
+    var concert = e.stage === 'live' && e.badge === 'Habba Live';
+    var wrap = el(open ? 'details' : 'div', 'sch-card' + (concert ? ' concert' : '') + (open && !e.desc ? ' photo-only' : ''));
     var head = el(open ? 'summary' : 'div', open ? null : 'sch-row');
     var text = el('div', 'sch-text');
     var tags = el('div', 'sch-tags');
     if (e.badge && e.badge !== stageName) tags.appendChild(el('span', 'sch-tag', e.badge));
-    var d = e.start && e.end ? dur(e) : '';
+    if (concert || e.ticket) tags.appendChild(el('span', 'sch-tag ticket', 'Habba Live ticket required'));
+    else if (e.stage === 'meet') tags.appendChild(el('span', 'sch-tag ticket', 'Meet & Greet ticket required'));
+    else tags.appendChild(el('span', 'sch-tag free', 'Free to attend'));
+    var d = e.start && e.end && !concert ? dur(e) : '';
     if (d) tags.appendChild(el('span', 'sch-tag dur', d));
     if (tags.childNodes.length) text.appendChild(tags);
     text.appendChild(el('div', 'sch-title', e.title));
@@ -119,9 +122,16 @@
     head.appendChild(text);
     var imgs = e.img ? [].concat(e.img) : [];
     if (imgs.length) {
+      head.classList.add('has-img');
       var th = el('span', 'sch-thumb' + (imgs.length > 1 ? ' two' : ''));
       imgs.slice(0, 2).forEach(function (src) {
         var im = el('img'); im.src = src; im.alt = ''; im.loading = 'lazy'; im.width = 120; im.height = 120; im.decoding = 'async';
+        if (e.full) { // phones show the whole photo across the card instead of the square thumbnail
+          var pic = el('picture'), so = el('source');
+          so.media = '(max-width: 639px)'; so.srcset = e.full;
+          if (e.size) { so.width = e.size[0]; so.height = e.size[1]; }
+          pic.appendChild(so); pic.appendChild(im); im = pic;
+        }
         th.appendChild(im);
       });
       head.appendChild(th);
@@ -146,27 +156,45 @@
     return wrap;
   }
 
+  // A line in the timeline that isn't a session (e.g. the stage closing)
+  function notice(e) {
+    var n = el('div', 'sch-notice');
+    n.appendChild(el('b', null, e.title));
+    if (e.desc) n.appendChild(el('span', null, e.desc));
+    return n;
+  }
+  function sessions(list) { return list.filter(function (e) { return !e.notice; }); }
+
   function render(fromUser) {
     DAYS.forEach(function (d, i) { dayBtns[i].setAttribute('aria-pressed', String(d.id === state.day)); });
     STAGES.forEach(function (s, i) {
       var sel = s.id === state.stage;
       tabBtns[i].setAttribute('aria-selected', String(sel));
       tabBtns[i].tabIndex = sel ? 0 : -1;
-      tabBtns[i].lastChild.textContent = forView(state.day, s.id).length;
+      tabBtns[i].lastChild.textContent = sessions(forView(state.day, s.id)).length;
     });
     var cur = tabBtns[STAGES.map(function (x) { return x.id; }).indexOf(state.stage)];
     tabs.scrollLeft = cur.offsetLeft - (tabs.clientWidth - cur.offsetWidth) / 2; // keep the chosen tab in view on narrow screens
     panel.setAttribute('aria-labelledby', 'sch-tab-' + state.stage);
     panel.textContent = '';
+    section.setAttribute('data-stage', state.stage);
 
     var list = forView(state.day, state.stage);
     var day = DAYS.filter(function (d) { return d.id === state.day; })[0];
     var stage = STAGES.filter(function (s) { return s.id === state.stage; })[0];
 
+    var banner = el('div', 'sch-banner');
+    var bi = el('img'); bi.src = 'images/schedule/stages/' + stage.id + '.webp'; bi.alt = ''; bi.width = stage.w; bi.height = 164; bi.decoding = 'async';
+    banner.appendChild(bi);
+    panel.appendChild(banner);
+    if (stage.tag) panel.appendChild(el('p', 'sch-tagline', stage.tag));
+    if (stage.place) panel.appendChild(el('p', 'sch-place', stage.place));
+
     var head = el('div', 'sch-head');
     head.appendChild(el('h3', null, stage.name + ' \u00B7 ' + day.label));
     var timed = list.filter(function (e) { return e.start && e.end; });
-    var meta = list.length + (list.length === 1 ? ' session' : ' sessions');
+    var count = sessions(list).length;
+    var meta = count + (count === 1 ? ' session' : ' sessions');
     if (timed.length) {
       var first = timed.reduce(function (a, e) { return mins(e.start) < mins(a) ? e.start : a; }, timed[0].start);
       var last = timed.reduce(function (a, e) { return mins(e.end) > mins(a) ? e.end : a; }, timed[0].end);
@@ -174,32 +202,51 @@
     }
     head.appendChild(el('span', 'sch-meta', meta));
     panel.appendChild(head);
-    if (NOTES[state.stage]) panel.appendChild(el('p', 'sch-note', NOTES[state.stage]));
 
     if (!list.length) {
       panel.appendChild(el('p', 'sch-empty', 'Nothing scheduled here on this day.'));
     } else {
       var ol = el('ol', 'sch-list');
-      list.forEach(function (e) {
+      list.forEach(function (e, i) {
         var li = el('li', 'sch-item');
         var t = el('div', 'sch-time');
-        if (e.start && e.end) {
+        var prev = list[i - 1];
+        if (e.badge === 'Habba Live' && prev && prev.badge === 'Habba Live') {
+          // same concert as the row above: the 6-10 PM slot is shown once, on the first act
+        } else if (e.notice) {
+          t.appendChild(el('b', null, fmt(e.start)));
+        } else if (e.start && e.end) {
           t.appendChild(el('b', null, fmt(e.start)));
           t.appendChild(el('span', null, 'to ' + fmt(e.end)));
         } else {
           t.className += ' tbc';
           t.appendChild(el('b', null, 'Time TBC'));
         }
-        li.appendChild(t); li.appendChild(card(e, stage.name));
+        li.appendChild(t); li.appendChild(e.notice ? notice(e) : card(e, stage.name));
         ol.appendChild(li);
       });
       panel.appendChild(ol);
     }
     panel.appendChild(el('p', 'sch-foot', 'Timings may change on the day. Check back here for the latest.'));
 
-    if (fromUser && history.replaceState) history.replaceState(null, '', '#schedule-' + state.day + '-' + state.stage);
+    if (fromUser && history.replaceState) history.replaceState(null, '', '#stages-' + state.day + '-' + state.stage);
   }
 
   render(false);
-  if (m) setTimeout(function () { document.getElementById('schedule').scrollIntoView(); }, 0);
+  // Shared links like #stages-sun-live (or the older #schedule-sun-live). Content above the schedule
+  // changes height while the page loads, so hold the position until it settles or the visitor takes over.
+  if (m) {
+    var checks = 0, held = true;
+    var release = function () { held = false; };
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (t) {
+      window.addEventListener(t, release, { passive: true, once: true });
+    });
+    var hold = function () {
+      if (!held) return;
+      var want = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+      if (Math.abs(section.getBoundingClientRect().top - want) > 2) section.scrollIntoView({ behavior: 'instant' });
+      if (document.readyState !== 'complete' || ++checks < 30) setTimeout(hold, 100);
+    };
+    hold();
+  }
 })();

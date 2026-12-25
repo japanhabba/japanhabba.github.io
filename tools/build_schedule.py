@@ -8,12 +8,17 @@ The sheet must be viewable by "anyone with the link". Standard library only.
 Tabs used: Butai, Habba Live, Dojo, Panel, Meet & Greet. (The Experiences tab is not
 part of the stage schedule.)
 
+Timings: tools/stage_timings.json (copied from the stage tantou sheet) overrides the master
+sheet's times. Edit or empty that file once the master sheet has caught up.
+
+Descriptions: guest sessions the sheet has no text for use the guest's bio from index.html.
+
 Images: performers who have a tile in images/guests/2027/ get it automatically (see
 GUEST_TILES). Everything else uses the per-session pictures from the Drive folders, which
 tools/import_schedule_images.py converts into images/schedule/ (with a map.json that says
 which session uses which picture). Run that script first when pictures change.
 """
-import json, re, sys, urllib.request, zipfile
+import html, json, re, sys, urllib.request, zipfile
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -66,7 +71,25 @@ BADGES = [
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
 
+CONCERT = ("18:00", "22:00")
+# Habba Live stage sessions, besides the concert, that need the Habba Live ticket.
+NEEDS_LIVE_TICKET = r"oshikatsu"
+
 IMAGES = Path(__file__).resolve().parent.parent / "images" / "schedule"
+
+
+def webp_size(path):
+    """[width, height] of a .webp, so the page can reserve space before the photo loads."""
+    b = path.read_bytes()[:30]
+    if b[12:16] == b"VP8X":
+        return [int.from_bytes(b[24:27], "little") + 1, int.from_bytes(b[27:30], "little") + 1]
+    if b[12:16] == b"VP8L":
+        n = int.from_bytes(b[21:25], "little")
+        return [(n & 0x3FFF) + 1, (n >> 14 & 0x3FFF) + 1]
+    return [int.from_bytes(b[26:28], "little") & 0x3FFF, int.from_bytes(b[28:30], "little") & 0x3FFF]
+
+
+TIMINGS = Path(__file__).resolve().parent / "stage_timings.json"
 
 M = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 
@@ -105,6 +128,44 @@ def clean(s):
     return re.sub(r"[ \t]+", " ", (s or "").replace("\r", "")).strip()
 
 
+def guest_bios():
+    """Guest tile name -> (guest name, bio text), read from the guest cards in index.html."""
+    page = (OUT.parent / "index.html").read_text(encoding="utf-8")
+    bios = {}
+    for card in re.findall(r'<article class="guest.*?</article>', page, re.S):
+        tile = re.search(r"images/guests/2027/([\w-]+)\.webp", card)
+        name = re.search(r'class="guest-name[^>]*>(.*?)</span>', card, re.S)
+        paras = re.findall(r"<p>(.*?)</p>", card, re.S)  # the links paragraph has a class, so it is skipped
+        if tile and name and paras:
+            text = lambda t: html.unescape(re.sub(r"<[^>]+>", "", t)).strip()
+            bios.setdefault(tile[1], (text(name[1]), "\n".join(map(text, paras))))
+    return bios
+
+
+def apply_timings(out, warnings):
+    """Put the tantou sheet's times on top of the master sheet's (see stage_timings.json)."""
+    if not TIMINGS.exists():
+        return out
+    t = json.loads(TIMINGS.read_text(encoding="utf-8"))
+    key = lambda e: f"{e['day']}|{e['stage']}|{e['title']}"
+    drop, times = set(t["drop"]), {f"{k}|{name}": (a, b) for k, rows in t["times"].items() for a, b, name in rows}
+    for k in sorted((drop | set(times)) - {key(e) for e in out}):
+        warnings.append(f"stage_timings.json: no session matches '{k}'")
+    out = [e for e in out if key(e) not in drop] + [dict(e) for e in t["add"]]
+    for e in out:
+        if key(e) in times:
+            e["start"], e["end"] = times[key(e)]
+    # Re-sort only the stages touched above; the others keep the sheet's order.
+    touched = set(t["times"]) | {f"{e['day']}|{e['stage']}" for e in t["add"]}
+    groups = {}
+    for e in out:
+        groups.setdefault(f"{e['stage']}|{e['day']}", []).append(e)
+    for g in groups.values():
+        if f"{g[0]['day']}|{g[0]['stage']}" in touched:
+            g.sort(key=lambda e: e["start"] or "99")
+    return [e for g in groups.values() for e in g]
+
+
 def main():
     z = zipfile.ZipFile(__import__("io").BytesIO(load_sheet(sys.argv[1] if len(sys.argv) > 1 else None)))
     shared = [
@@ -116,6 +177,7 @@ def main():
 
     pics = json.loads((IMAGES / "map.json").read_text(encoding="utf-8")) if (IMAGES / "map.json").exists() else {}
     used = set()
+    bios = guest_bios()
     out, warnings = [], []
     for tab, sid, _ in STAGES:
         for r in read_rows(z, tab_order.index(tab) + 1, shared):
@@ -129,6 +191,8 @@ def main():
                 warnings.append(f"{tab}: '{title}' has no valid date")
                 continue
             start, end = hhmm(r.get("B")), hhmm(r.get("C"))
+            if sid == "live" and title.startswith("Habba Live!:"):
+                start, end = CONCERT  # one slot for the whole concert: no per-artist times on the site
             if not start or not end:
                 warnings.append(f"{tab}: '{title}' ({day}) is missing a start/end time, shown as 'Time to be confirmed'")
             badge = None
@@ -140,8 +204,12 @@ def main():
             desc = clean(r.get("G"))
             if desc.upper() in ("N/A", "TBD", "-"):
                 desc = ""
+            desc = re.sub(r"^Public Description:\s*", "", desc)
             hay = f"{title} {who}".lower()
             imgs = next((t for p, t in GUEST_TILES if re.search(p, hay)), [])
+            if not desc:
+                found = [bios[i] for i in imgs if i in bios]
+                desc = found[0][1] if len(found) == 1 else "\n".join(f"[{n}]\n{b}" for n, b in found)
             hide = next((h for p, h in HIDDEN if re.search(p, hay)), None)
             ev = {"day": day, "stage": sid, "start": start, "end": end, "title": title}
             if badge: ev["badge"] = badge
@@ -154,12 +222,15 @@ def main():
             elif slug:
                 ev["img"] = f"images/schedule/{slug}-t.webp"
                 ev["full"] = f"images/schedule/{slug}.webp"
+                ev["size"] = webp_size(IMAGES / f"{slug}.webp")
             if hide: ev["hide"] = hide
+            if sid == "live" and re.search(NEEDS_LIVE_TICKET, title, re.I): ev["ticket"] = True
             out.append(ev)
 
     for k in sorted(set(pics) - used):
         warnings.append(f"images/schedule/map.json: no session matches '{k}' (title changed in the sheet? re-run import_schedule_images.py)")
 
+    out = apply_timings(out, warnings)
     body = json.dumps(out, ensure_ascii=False, indent=1)
     OUT.write_text(
         "/* Generated by tools/build_schedule.py from the organisers' Google Sheet. Do not edit by hand. */\n"

@@ -1,6 +1,23 @@
-/* Stage schedule (#schedule). Rendered by schedule.js from schedule-data.js. Uses the flyer palette from punch.css. */
+/* Stage schedule (#stages). Rendered by schedule.js from schedule-data.js. Uses the flyer palette from punch.css. */
 
-#schedule { background: var(--plum); }
+/* Each stage wears its page of the Canva "JH Program Guide": background, accent and banner. */
+#stages {
+  --sch-a: #3B579F; --sch-b: #724E69; --sch-c: #A54636; /* background, top to bottom */
+  --sch-bar: rgba(59, 80, 146, .95);                     /* sticky controls */
+  --sch-accent: #F6CB62; --sch-on: var(--ink);           /* accent, and text on it */
+  --sch-lines: #F6CB62;                                  /* lines beside the banner */
+  --on-dark-2: rgba(255, 255, 255, .94); --on-dark-3: rgba(255, 255, 255, .9);
+  background: linear-gradient(180deg, var(--sch-a) 0%, var(--sch-b) 50%, var(--sch-c) 100%);
+}
+#stages::before { opacity: .07; }
+#stages[data-stage="live"], #stages[data-stage="meet"] {
+  --sch-a: #E32B38; --sch-b: #D9143F; --sch-c: #C90444; --sch-bar: rgba(205, 30, 55, .96);
+  --sch-accent: #BEED01; --sch-on: #111; --sch-lines: #FFD9DE;
+}
+#stages[data-stage="panel"], #stages[data-stage="dojo"] {
+  --sch-a: #2F62EA; --sch-b: #2D5CDF; --sch-c: #2349B4; --sch-bar: rgba(40, 84, 208, .96);
+  --sch-accent: #FFE710; --sch-on: #111; --sch-lines: #DCE6FF;
+}
 .sch { max-width: 52rem; margin: 0 auto; }
 .sch-lede { text-align: center; color: var(--on-dark-2); max-width: 40rem; margin: 0 auto; }
 
@@ -8,19 +25,19 @@
 .sch-controls {
   position: sticky; top: var(--sch-top, 3.75rem); z-index: 20;
   margin: 1.75rem -1.5rem 0; padding: .75rem 1.5rem .85rem;
-  background: rgba(107, 85, 126, .94);
+  background: var(--sch-bar);
   -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-  border-bottom: 1px solid rgba(243, 201, 113, .22);
+  box-shadow: 0 0 0 100vmax var(--sch-bar); clip-path: inset(0 -100vmax); /* full-width band */
 }
 .sch-days { display: flex; justify-content: center; gap: .5rem; }
 .sch-day {
   font-family: var(--font-display); font-weight: 600; font-size: .85rem; line-height: 1.2;
   padding: .55rem 1.1rem; border-radius: 9999px; color: #fff; cursor: pointer;
-  border: 2px solid rgba(243, 201, 113, .55); background: transparent; transition: background .15s, color .15s;
+  border: 2px solid var(--sch-accent); background: transparent; transition: background .15s, color .15s;
 }
 .sch-day small { display: block; font-weight: 500; font-size: .7rem; opacity: .85; }
-.sch-day:hover { background: rgba(243, 201, 113, .14); }
-.sch-day[aria-pressed="true"] { background: var(--gold-light); color: var(--ink); border-color: var(--gold-light); }
+.sch-day:hover { background: rgba(255, 255, 255, .14); }
+.sch-day[aria-pressed="true"] { background: var(--sch-accent); color: var(--sch-on); border-color: var(--sch-accent); }
 .sch-stages {
   display: flex; gap: .4rem; margin-top: .7rem; overflow-x: auto; padding-bottom: 2px;
   scrollbar-width: none; -webkit-overflow-scrolling: touch;
@@ -32,28 +49,43 @@
   font-size: .8rem; font-weight: 600; padding: .45rem .8rem; border-radius: .6rem; color: var(--on-dark);
   background: rgba(22, 37, 74, .35); border: 1px solid rgba(232, 234, 243, .18); transition: background .15s, border-color .15s;
 }
-.sch-stage:hover { border-color: rgba(243, 201, 113, .6); }
-.sch-stage[aria-selected="true"] { background: var(--ink); border-color: var(--gold-light); color: #fff; }
+.sch-stage:hover { border-color: var(--sch-accent); }
+.sch-stage[aria-selected="true"] { background: var(--sch-accent); border-color: var(--sch-accent); color: var(--sch-on); }
 .sch-stage .n { font-size: .68rem; font-weight: 700; padding: .05rem .4rem; border-radius: 9999px; background: rgba(232, 234, 243, .16); }
-.sch-stage[aria-selected="true"] .n { background: var(--gold-light); color: var(--ink); }
-.sch-day:focus-visible, .sch-stage:focus-visible, .sch-card summary:focus-visible { outline: 3px solid var(--gold-light); outline-offset: 2px; }
+.sch-stage[aria-selected="true"] .n { background: var(--sch-on); color: #fff; }
+.sch-day:focus-visible, .sch-stage:focus-visible, .sch-card summary:focus-visible { outline: 3px solid var(--sch-accent); outline-offset: 2px; }
+
+/* Stage name banner with the three lines running out to each side */
+.sch-banner { display: flex; align-items: center; margin-top: 1.75rem; }
+.sch-banner::before, .sch-banner::after {
+  content: ''; flex: 1; height: 1.2rem; min-width: .75rem;
+  background:
+    linear-gradient(var(--sch-lines), var(--sch-lines)) var(--in, right) top / 88% 3px no-repeat,
+    linear-gradient(var(--sch-lines), var(--sch-lines)) center / 100% 3px no-repeat,
+    linear-gradient(var(--sch-lines), var(--sch-lines)) var(--in, right) bottom / 88% 3px no-repeat;
+}
+.sch-banner::after { --in: left; }
+.sch-banner img { display: block; height: clamp(3.1rem, 2.4rem + 3vw, 4.5rem); width: auto; }
+.sch-tagline, .sch-place { text-align: center; color: #fff; font-size: .95rem; margin-top: .6rem; }
+.sch-tagline::before, .sch-tagline::after { content: '\2726'; color: var(--sch-accent); margin: 0 .5rem; }
+.sch-place { font-size: .8rem; margin-top: .2rem; }
+.sch-banner + .sch-place { margin-top: .6rem; }
 
 .sch-head { margin: 1.5rem 0 .25rem; display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .25rem 1rem; }
 .sch-head h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: #fff; }
 .sch-meta { font-size: .8rem; color: var(--on-dark-3); }
-.sch-note { margin-top: .5rem; font-size: .8rem; line-height: 1.45; color: var(--on-dark-2); padding: .55rem .8rem; border-left: 3px solid var(--gold-light); background: rgba(22, 37, 74, .28); border-radius: 0 .5rem .5rem 0; }
 
 /* Timeline */
 .sch-list { list-style: none; margin: 1rem 0 0; padding: 0; position: relative; }
 .sch-item { display: grid; grid-template-columns: 4.6rem 1fr; gap: .25rem .9rem; padding-bottom: .7rem; position: relative; }
 @media (min-width: 640px) { .sch-item { grid-template-columns: 6rem 1fr; gap: .25rem 1.25rem; } }
 .sch-item::before { /* the line, centred in the gutter between time and card */
-  content: ''; position: absolute; left: calc(4.6rem + .45rem); top: .35rem; bottom: -.35rem; width: 2px; margin-left: -1px; background: rgba(243, 201, 113, .28);
+  content: ''; position: absolute; left: calc(4.6rem + .45rem); top: .35rem; bottom: -.35rem; width: 2px; margin-left: -1px; background: rgba(255, 255, 255, .4);
 }
 .sch-item:last-child::before { display: none; }
 .sch-item::after { /* the dot */
   content: ''; position: absolute; left: calc(4.6rem + .45rem); top: .6rem; width: .6rem; height: .6rem; margin-left: -.3rem; border-radius: 50%;
-  background: var(--gold-light); box-shadow: 0 0 0 3px var(--plum);
+  background: var(--sch-accent); box-shadow: 0 0 0 3px rgba(0, 0, 0, .28);
 }
 @media (min-width: 640px) {
   .sch-item::before, .sch-item::after { left: calc(6rem + .625rem); }
@@ -61,7 +93,7 @@
 .sch-time { text-align: right; padding-top: .3rem; line-height: 1.2; font-variant-numeric: tabular-nums; }
 .sch-time b { display: block; font-family: var(--font-display); font-weight: 700; font-size: .95rem; color: #fff; }
 .sch-time span { display: block; font-size: .72rem; color: var(--on-dark-3); margin-top: .1rem; }
-.sch-time.tbc b { color: var(--gold-light); font-size: .8rem; }
+.sch-time.tbc b { color: var(--sch-accent); font-size: .8rem; }
 
 .sch-card { background: #FFFDF8; color: #2A3354; border-radius: .85rem; box-shadow: 0 6px 18px -10px rgba(10, 18, 44, .55); overflow: hidden; }
 .sch-card summary, .sch-card .sch-row { display: flex; align-items: center; gap: .8rem; padding: .75rem .85rem; }
@@ -85,6 +117,25 @@
 .sch-desc p + p { margin-top: .6rem; }
 .sch-desc p.sub { font-weight: 700; color: var(--ink); margin-top: .8rem; }
 .sch-desc p.sub:first-child { margin-top: 0; }
+/* Phones: every stage tab visible (they wrap), and the photo spans the card above the title */
+@media (max-width: 639px) {
+  .sch-stages { flex-wrap: wrap; justify-content: center; overflow: visible; gap: .35rem; }
+  .sch-stage { padding: .4rem .65rem; }
+  .sch-card .has-img { flex-wrap: wrap; row-gap: .6rem; }
+  .has-img .sch-thumb { order: -1; width: calc(100% + 1.7rem); height: auto; margin: -.75rem -.85rem 0; border-radius: 0; box-shadow: none; } /* edge to edge */
+  .has-img .sch-thumb img { height: auto; }
+  .sch-full, .photo-only .sch-desc, .photo-only .sch-chev { display: none; } /* the photo is already shown whole */
+}
+.sch-thumb picture { display: block; width: 100%; height: 100%; }
+/* Habba Live concert acts: the lime card */
+.sch-card.concert { background: #A6F20A; color: #111; }
+.sch-card.concert .sch-title, .sch-card.concert .sch-who, .sch-card.concert .sch-tag.dur, .sch-card.concert .sch-desc, .sch-card.concert .sch-desc p.sub, .sch-card.concert .sch-chev { color: #111; }
+.sch-tag.ticket { background: #111; color: #fff; }
+.sch-tag.free { background: #DDF3E1; color: #14532D; }
+.sch-card.concert .sch-desc { border-top-color: rgba(0, 0, 0, .35); }
+.sch-notice { border: 2px dashed var(--sch-accent); border-radius: .85rem; padding: .7rem .85rem; background: rgba(0, 0, 0, .28); color: #fff; }
+.sch-notice b { display: block; font-family: var(--font-display); font-weight: 700; font-size: .98rem; color: var(--sch-accent); }
+.sch-notice span { display: block; margin-top: .15rem; font-size: .82rem; line-height: 1.4; }
 .sch-empty { text-align: center; color: var(--on-dark-2); padding: 2rem 0; }
 .sch-foot { margin-top: 1.25rem; text-align: center; font-size: .78rem; color: var(--on-dark-3); }
 

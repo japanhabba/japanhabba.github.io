@@ -1,0 +1,68 @@
+{
+ "_about": "Timings from the stage tantou sheet, applied by build_schedule.py on top of the master sheet. Only stages that differ from the master sheet are listed. Titles must match the site's titles. 'drop' removes a session, 'add' creates one the master sheet lacks.",
+ "times": {
+  "sat|butai": [
+   ["10:30", "10:45", "Wadaiko (Japanese Drums)"],
+   ["10:55", "11:15", "Kanapon"],
+   ["11:25", "12:05", "Japan Habba Inauguration"],
+   ["12:15", "12:25", "Kagami no Melody"],
+   ["12:45", "13:00", "J-Hind"],
+   ["13:05", "13:10", "Catch the Wave, Sought the Dreams"],
+   ["13:15", "13:35", "Cosplay Showcase"],
+   ["13:50", "14:20", "Drum Tao"],
+   ["14:30", "15:00", "Shidenryu"],
+   ["15:10", "15:20", "Para Para"],
+   ["15:25", "15:45", "Hitomi Aizawa"],
+   ["15:55", "16:25", "Kyokushin Karate"],
+   ["16:35", "16:45", "Song and Sword: A Japanese Duet"],
+   ["16:50", "17:05", "Bangalore Kei-on Bu (Light Music Club)"],
+   ["17:15", "17:30", "Harima Duo and their friends"],
+   ["17:45", "18:05", "Kyoukai No Shometsu"],
+   ["18:15", "18:30", "J-Pop Unplugged"],
+   ["18:40", "18:50", "SNRC Drama"],
+   ["18:55", "19:15", "Japanizic Boy"],
+   ["19:30", "19:45", "Drum Tao Finale"]
+  ],
+  "sun|butai": [
+   ["10:30", "10:45", "Wadaiko (Japanese Drums)"],
+   ["10:55", "11:05", "NO BORDERS"],
+   ["11:15", "11:35", "Japanizic Boy"],
+   ["11:40", "12:00", "Nanometer"],
+   ["12:10", "12:40", "Kyokushin Karate"],
+   ["12:50", "13:10", "Qubila"],
+   ["13:20", "13:35", "Bangalore Kei-on Bu (Light Music Club)"],
+   ["13:45", "14:05", "Hitomi Aizawa"],
+   ["14:25", "14:35", "Para Para"],
+   ["14:50", "15:20", "Drum Tao"],
+   ["15:35", "15:55", "Kyoukai No Shometsu"],
+   ["16:05", "16:35", "Shidenryu"],
+   ["16:45", "17:00", "J-Pop Unplugged"],
+   ["17:05", "17:15", "Kyokushinkan Karate Demonstration: Kata and Tameshwari"],
+   ["17:20", "17:35", "Coconut Comets"],
+   ["17:40", "18:00", "Cosplay Showcase"],
+   ["18:10", "18:20", "Yuusha Mixed Nuts"],
+   ["18:30", "18:45", "Royal Echo Mixed Choir"],
+   ["18:55", "19:15", "“AROMATICA” Guitar & Vocal Jazz Duo"],
+   ["19:45", "20:00", "Drum Tao Finale"]
+  ],
+  "sun|panel": [
+   ["13:15", "13:35", "Plamo India Builders Cup: Winner Announcement"],
+   ["13:40", "14:40", "Otaku Mantra Anime Awards"],
+   ["14:45", "15:30", "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture"],
+   ["15:35", "16:20", "BL, GL, and Beyond: The Gay & Slay in AniManga"],
+   ["16:25", "17:55", "Japan Travel 101"],
+   ["18:00", "18:45", "Plamo India: Build Your First Gunpla"],
+   ["18:50", "19:35", "Live Manga Challenge"]
+  ]
+ },
+ "drop": [
+  "sat|butai|The Versus Festival Inauguration",
+  "sun|butai|Song and Sword: A Japanese Duet",
+  "sun|live|Anime Screening: The Guy She was Interested in Wasn't a Guy at All"
+ ],
+ "add": [
+  {"day": "sun", "stage": "butai", "start": "19:20", "end": "19:30", "title": "Bangalore Kendo Club"},
+  {"day": "sat", "stage": "live", "start": "15:15", "end": null, "title": "Stage closes to non-ticket holders", "desc": "From 3:15 PM, only Habba Live ticket holders can be at this stage.", "notice": true},
+  {"day": "sun", "stage": "live", "start": "15:15", "end": null, "title": "Stage closes to non-ticket holders", "desc": "From 3:15 PM, only Habba Live ticket holders can be at this stage.", "notice": true}
+ ]
+}
