@@ -40,7 +40,7 @@ window.JH_SCHEDULE = [
   "start": "12:15",
   "end": "12:25",
   "title": "Kagami no Melody",
-  "who": "Clover (Eldora Mochari) & Memphis",
+  "who": "Clover & Memphis",
   "desc": "Konichiwaa, Minna-san. We are twin cosplayers, Memphis and Clover. We love Japanese culture and anime such as Vocaloid. We have come to bring Kagamine Rin and Len to live on Japan Habba stage. Enjoy the show!!",
   "img": "images/schedule/kagami-no-melody-t.webp",
   "full": "images/schedule/kagami-no-melody.webp",
