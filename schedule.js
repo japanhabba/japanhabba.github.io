@@ -71,7 +71,7 @@
     var b = el('button', 'sch-day'); b.type = 'button';
     b.appendChild(document.createTextNode(d.short + ' '));
     b.appendChild(el('small', null, d.date));
-    b.addEventListener('click', function () { state.day = d.id; render(true); });
+    b.addEventListener('click', function () { state.day = d.id; pick(); });
     days.appendChild(b);
     return b;
   });
@@ -82,7 +82,7 @@
     b.setAttribute('role', 'tab'); b.setAttribute('aria-controls', 'sch-panel');
     b.appendChild(el('span', null, s.name));
     b.appendChild(el('span', 'n'));
-    b.addEventListener('click', function () { state.stage = s.id; render(true); });
+    b.addEventListener('click', function () { state.stage = s.id; pick(); });
     b.addEventListener('keydown', function (ev) {
       var i = STAGES.indexOf(s), j = ev.key === 'ArrowRight' ? i + 1 : ev.key === 'ArrowLeft' ? i - 1 : -1;
       if (j < 0) return;
@@ -102,6 +102,14 @@
   var header = document.querySelector('.jh-header');
   function place() { if (header) root.style.setProperty('--sch-top', header.offsetHeight + 'px'); }
   place(); window.addEventListener('resize', place);
+
+  // After picking a day or stage, jump back to the start of the schedule if the visitor had scrolled down it
+  function pick() {
+    var y = window.scrollY + root.getBoundingClientRect().top - (header ? header.offsetHeight : 0);
+    var below = window.scrollY > y + 1;
+    render(true);
+    if (below) window.scrollTo({ top: y, behavior: 'instant' });
+  }
 
   function card(e, stageName) {
     var open = !!(e.desc || e.full);
