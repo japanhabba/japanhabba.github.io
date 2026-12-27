@@ -275,6 +275,7 @@ body.jh-body { background: var(--ink); color: var(--on-dark); }
 .jh-guests .guest.jh-feature { grid-column: span 2; }
 .jh-guests .guest.jh-feature .guest-card > img { aspect-ratio: 2 / 1; object-position: center 12%; }
 .jh-guests .guest.jh-feature .guest-name { font-size: 1.45rem; }
+.jh-guests .guest.jh-feature .guest-card::after { background: linear-gradient(to top, rgba(8, 5, 8, .9), rgba(8, 5, 8, .5) 20%, transparent 38%); } /* shorter fade: keeps the performers' faces clear */
 
 /* ---------- Guest modal ---------- */
 #guest-modal { background: rgba(10, 16, 36, .75); }
