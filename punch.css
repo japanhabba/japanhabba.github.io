@@ -120,6 +120,12 @@ body.jh-body { background: var(--ink); color: var(--on-dark); }
 .jh-banner-text .d { display: block; font-weight: 700; font-size: clamp(.95rem, 4.6cqi, 1.75rem); letter-spacing: .01em; }
 .jh-banner-text .d sup { font-size: .55em; }
 .jh-banner-text .s { display: block; margin-top: .2em; font-weight: 500; font-size: clamp(.7rem, 2.7cqi, 1.05rem); color: #E6E9F5; }
+/* Get Tickets: under the date banner on phones and tablets, beside the art on desktop */
+.jh-tickets-top { position: relative; z-index: 5; display: flex; justify-content: center; margin: .6rem 0 1.5rem; }
+.jh-tickets-top .jh-btn { min-width: 13rem; }
+@media (min-width: 640px) { .jh-tickets-top { margin-bottom: 3rem; } }
+@media (min-width: 1024px) { .jh-tickets-top { display: none; } }
+@media (max-width: 1023px) { .jh-hero .jh-tickets-side { display: none; } }
 .jh-hero-art { width: 100%; max-width: 560px; margin: 0 auto; filter: drop-shadow(0 24px 40px rgba(22, 37, 74, .45)); }
 /* Layered hero: window background, Kanna, then logo + tagline arc in front.
    Positions (inline styles) are percentages of the poster's artwork frame. */
