@@ -43,7 +43,7 @@ GUEST_TILES = [
     (r"kanapon", ["kanapon"]),
     (r"hitomi aizawa", ["hitomi-aizawa"]),
     (r"shiden", ["shiden-ryu"]),
-    (r"drum tao", ["drum-tao"]),
+    (r"drum tao", ["drum-tao-troupe"]),
     (r"kanna nakamura", ["kanna-nakamura"]),
     (r"kureiji ollie|\bollie\b", ["kureiji-ollie"]),
     (r"vestia zeta|\bzeta\b", ["vestia-zeta"]),
