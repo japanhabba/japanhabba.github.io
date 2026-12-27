@@ -3,6 +3,11 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Past edition: visitors arriving from outside (search results) go to the current site; links from within the site still open it. -->
+  <meta name="robots" content="noindex">
+  <script>
+    if (document.referrer.indexOf(location.origin + '/') !== 0) location.replace('/');
+  </script>
     <title>Japan Habba 2025 | About</title>
     <link href="css/bootstrap.min.css" rel="stylesheet">
     <link href="css/styles.css" rel="stylesheet">
