@@ -49,7 +49,7 @@ MAP = [
     ("Kamishibai", "kamishibai", [("sat", "dojo", "Kamishibai")], ""),
     ("Sougetsu Ikebana", "ikebana-sogetsu", [("sun", "dojo", "Ikebana: Sogetsu")], "contain"),
     # Panel
-    ("Shinto and the Japanese", "shinto-new-year", [("sat", "panel", "Shinto and the Japanese New Year")], ""),
+    ("Shinto and the Japanese", "shinto-aoki-sensei", [("sat", "panel", "Shinto and the Japanese New Year")], ""),
     ("Justice Radhabinod", "justice-pal", [("sat", "panel", "Justice Radhabinod")], ""),
     ("Japan - Your next work", "next-work-destination", [("sat", "panel", "Next Work Destination")], "contain"),
     ("King Arthur", "king-arthur-waifu", [("sat", "panel", "King Arthur")], ""),
@@ -58,7 +58,7 @@ MAP = [
     ("The Song God Only Knows", "song-god-only-knows", [("sat", "panel", "Song God Only Knows")], ""),
     ("Anime Matchmaker", "anime-matchmaker", [("sat", "panel", "Anime Matchmaker")], ""),
     ("India Card Show", "india-card-show", [("sat", "panel", "India Card Show")], ""),
-    ("Speak Japanese", "speak-japanese", [("sun", "panel", "Speak Japanese")], "contain"),
+    ("Speak Japanese", "speak-japanese-kana", [("sun", "panel", "Speak Japanese")], ""),
     ("My wallet", "figures-guide", [("sun", "panel", "My wallet")], ""),
     ("Job-Hunting", "job-hunting", [("sun", "panel", "Job-Hunting")], "contain"),
     ("BL, GL", "bl-gl-beyond", [("sun", "panel", "BL, GL")], "contain"),

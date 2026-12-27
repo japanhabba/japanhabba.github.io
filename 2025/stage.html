@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Search engines still list this page as "Stage": send visitors arriving from outside to the current
+       schedule. Links from within the 2025 archive still open it. -->
+  <meta name="robots" content="noindex">
+  <script>
+    if (document.referrer.indexOf(location.origin + '/') !== 0) location.replace('/#stages');
+  </script>
   <title>Japan Habba 2025</title>
   <meta name="description" content="Japan Habba is India's biggest celebration of Japanese culture! Japan Habba is set to be back in Bengaluru, India in early 2025!">
   <meta name="keywords" content="japan,habba,japanese,language,anime,manga,jpop,origami,bengaluru,bangalore,tokyo,nippon,nihon,cosplay,game,pokemon,smash,jinsei,dojo,minna,shuugou,event,sushi,ramen,onigiri,contest,startup,tickets,workshop,online,live,game,esports,quiz,stamp,rally,journey,japan,trip">
@@ -1153,4 +1159,4 @@
     </script>
 
 </body>
-</html>
+</html>
