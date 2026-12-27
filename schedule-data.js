@@ -1297,7 +1297,7 @@ window.JH_SCHEDULE = [
   "start": "15:00",
   "end": "16:00",
   "title": "hololive – Ollie",
-  "who": "Kureiji Ollie (Hololive)",
+  "who": "Kureiji Ollie (hololive)",
   "desc": "[About Kureiji Ollie]\nA zombie high school girl risen from her grave. She headed home, relying on memories retained from when she was still alive.\nUpon arriving, she discovered it had turned into a ramen shop! And so, in order to reclaim her house, she decided to become a VTuber.\nOllie has a very big tendency to scream. Always lower your volumes during her streams.",
   "img": [
    "images/guests/2027/kureiji-ollie.webp"
@@ -1309,7 +1309,7 @@ window.JH_SCHEDULE = [
   "start": "16:30",
   "end": "17:30",
   "title": "hololive – Zeta",
-  "who": "Vestia Zeta (Hololive)",
+  "who": "Vestia Zeta (hololive)",
   "desc": "[About Vestia Zeta]\nShe is the mysterious 7th recruit of The Secret Archive Unit that has a full license to collect virtual data.\nDespite her being a promising rookie, who is also known as codename V.7, she turns clumsy when things are not going exactly according to the manual.\nIt was initially a lonely mission to infiltrate the virtual world, but now she had found comfort here. Will this mission end up leading her to a new destiny instead...?",
   "img": [
    "images/guests/2027/vestia-zeta.webp"
