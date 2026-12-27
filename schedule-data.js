@@ -964,11 +964,11 @@ window.JH_SCHEDULE = [
   "title": "Shinto and the Japanese New Year: Traditions and Food Culture",
   "who": "Aoki Sayaka (The Japan Foundation, New Delhi)",
   "desc": "What do Japanese people believe in? Shinto is like a quiet river flowing through their hearts. Join us to explore how this ancient spirit shapes the way Japan welcomes the New Year, from sacred rituals to lucky dishes and the wishes behind them. Find out what families do, like visiting shrines and listening to temple bells, and discover why they eat osechi, the traditional New Year dishes. You don’t need to know anything about Japan! You can have fun learning through lots of quizzes, photos, and videos.",
-  "img": "images/schedule/shinto-new-year-t.webp",
-  "full": "images/schedule/shinto-new-year.webp",
+  "img": "images/schedule/shinto-aoki-sensei-t.webp",
+  "full": "images/schedule/shinto-aoki-sensei.webp",
   "size": [
-   750,
-   1000
+   1000,
+   667
   ]
  },
  {
@@ -1108,16 +1108,6 @@ window.JH_SCHEDULE = [
   ]
  },
  {
-  "day": "sat",
-  "stage": "panel",
-  "start": "19:20",
-  "end": "20:05",
-  "title": "How Anime and Manga Inspires Us to Create",
-  "badge": "Fan Panel",
-  "who": "Vaishnavi Phogat",
-  "desc": "Anime and manga is something more than an entertainment media for the fans. They have been a huge inspiration and drive for people to create, and not only consume. In the discussion, we will be talking about our personal journey as creators, something that i am sure you will relate to as well :)"
- },
- {
   "day": "sun",
   "stage": "panel",
   "start": "10:30",
@@ -1125,11 +1115,11 @@ window.JH_SCHEDULE = [
   "title": "Speak Japanese! Your First Steps into the Japanese Language",
   "who": "Aoki Sayaka (The Japan Foundation, New Delhi)",
   "desc": "Ever wanted to speak Japanese? Here’s your chance! Join us for a fun and interactive introduction to the Japanese language. Learn simple greetings and everyday expressions and try speaking Japanese yourself. Discover what makes Japanese unique, from its fascinating writing systems, including kanji, to the sounds and rhythms of the language. Through easy examples, you’ll get a taste of Japanese and discover that learning a new language can be exciting and enjoyable. No prior knowledge of Japanese is needed—just bring your curiosity and be ready to say your first words in Japanese!",
-  "img": "images/schedule/speak-japanese-t.webp",
-  "full": "images/schedule/speak-japanese.webp",
+  "img": "images/schedule/speak-japanese-kana-t.webp",
+  "full": "images/schedule/speak-japanese-kana.webp",
   "size": [
-   1000,
-   780
+   750,
+   1000
   ]
  },
  {
