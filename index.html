@@ -101,6 +101,38 @@
     .hololive-meet { display: flex; align-items: center; gap: .6rem; padding-top: .5rem; font-size: .75rem; }
     .hololive-meet img { height: 2.25rem; width: auto; }
     .talent-credit { font-size: .7rem; opacity: .75; }
+    /* Featured in-booth workshop callout inside #stages */
+    .booth-workshop-card {
+      margin-top: 2rem; background: #FFFDF8; color: #2A3354;
+      border: 2px solid var(--gold); border-radius: 1rem;
+      padding: 1.25rem 1.35rem; box-shadow: 0 18px 40px -22px rgba(0, 0, 0, .55);
+      display: flex; flex-direction: column; gap: 1rem;
+    }
+    @media (min-width: 640px) {
+      .booth-workshop-card { flex-direction: row; align-items: center; justify-content: space-between; padding: 1.35rem 1.65rem; }
+    }
+    .booth-workshop-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .85rem; min-width: 0; }
+    @media (min-width: 640px) { .booth-workshop-meta { flex-direction: row; align-items: center; gap: 1rem; } }
+    .booth-workshop-logo {
+      flex: none; background: #fff; border: 1px solid rgba(219, 177, 88, .55);
+      border-radius: .7rem; padding: .5rem .75rem; display: flex; align-items: center; justify-content: center;
+    }
+    .booth-workshop-logo img { height: 1.9rem; width: auto; object-fit: contain; display: block; }
+    .booth-workshop-kicker {
+      font-family: var(--font-display); font-weight: 700; font-size: .68rem;
+      letter-spacing: .16em; text-transform: uppercase; color: var(--brick);
+    }
+    .booth-workshop-title {
+      margin: .2rem 0 0; font-family: var(--font-display); font-weight: 800;
+      font-size: 1.05rem; line-height: 1.25; color: var(--ink);
+    }
+    .booth-workshop-desc { margin: .25rem 0 0; font-size: .84rem; line-height: 1.5; color: #4A5274; }
+    .booth-workshop-cta {
+      flex: none; background: var(--ink); color: var(--gold-light);
+      align-self: flex-start;
+    }
+    @media (min-width: 640px) { .booth-workshop-cta { align-self: center; } }
+    .booth-workshop-cta:hover { background: var(--navy); }
   </style>
   <script>
     if (location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname)) {
@@ -307,6 +339,21 @@
           <img src="images/konfhub/about-04.webp" alt="35+ authentic Japanese food court, 40+ Artist Alley, Hobby Area" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
           <img src="images/konfhub/about-05.webp" alt="The Versus Festival: India's largest esports event" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
       </div>
+      <!-- Featured in-booth workshop interest signup -->
+      <aside class="booth-workshop-card" aria-label="Mini Paludarium Workshop by Still Water Aquatics (ADA India)">
+        <div class="booth-workshop-meta">
+          <div class="booth-workshop-logo">
+            <img src="images/workshops/swa-icon.webp" alt="Still Water Aquatics icon" loading="lazy" style="height:1.9rem;width:1.9rem;margin-right:.45rem;border-radius:.3rem">
+            <img src="images/sponsors/2027/ada.webp" alt="Aqua Design Amano logo" loading="lazy">
+          </div>
+          <div>
+            <div class="booth-workshop-kicker">In-Booth Workshop &middot; &#8377;8,250 &middot; Every 30 min (Jan 9&ndash;10)</div>
+            <h3 class="booth-workshop-title">Mini Paludarium Workshop &mdash; Still Water Aquatics (ADA / DOOA)</h3>
+            <p class="booth-workshop-desc">Build and take home a DOOA Glass Pot MARU 95 mini paludarium (2&ndash;3 people per batch, beginner-friendly). Register your interest to book a slot.</p>
+          </div>
+        </div>
+        <a href="./ada-workshop/" class="jh-btn booth-workshop-cta !py-2.5 !px-5 !text-xs">Register Interest &rarr;</a>
+      </aside>
     </div>
   </section>
 
