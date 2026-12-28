@@ -101,31 +101,30 @@
     .hololive-meet { display: flex; align-items: center; gap: .6rem; padding-top: .5rem; font-size: .75rem; }
     .hololive-meet img { height: 2.25rem; width: auto; }
     .talent-credit { font-size: .7rem; opacity: .75; }
-    /* Compact in-booth workshop callout strip */
-    .booth-workshop-card {
-      margin-top: 1.25rem; background: rgba(255, 255, 255, .055); color: var(--on-dark);
-      border: 1px solid rgba(219, 177, 88, .35); border-radius: .8rem;
-      padding: .65rem .95rem;
-      display: flex; flex-direction: column; gap: .6rem;
+    /* "More" separately-ticketed workshop row matching .jh-tickets */
+    .jh-more-row {
+      display: flex; flex-direction: column; gap: .85rem; padding: 1rem 1.15rem;
+      color: var(--ink);
     }
     @media (min-width: 640px) {
-      .booth-workshop-card { flex-direction: row; align-items: center; justify-content: space-between; gap: 1rem; padding: .6rem 1rem; }
+      .jh-more-row { flex-direction: row; align-items: center; justify-content: space-between; gap: 1.25rem; padding: 1rem 1.25rem; }
     }
-    .booth-workshop-meta { display: flex; flex-direction: column; align-items: flex-start; gap: .45rem; min-width: 0; }
-    @media (min-width: 640px) { .booth-workshop-meta { flex-direction: row; align-items: center; gap: .7rem; } }
-    .booth-workshop-logo {
-      flex: none; background: #FFFDF8; border-radius: .45rem; padding: .22rem .42rem;
-      display: inline-flex; align-items: center; gap: .32rem;
+    .jh-more-info { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; min-width: 0; }
+    @media (min-width: 640px) { .jh-more-info { flex-direction: row; align-items: center; gap: .85rem; } }
+    .jh-more-logos {
+      flex: none; display: inline-flex; align-items: center; gap: .3rem;
+      background: #fff; border: 1px solid rgba(219, 177, 88, .55); border-radius: .55rem; padding: .3rem .45rem;
     }
-    .booth-workshop-logo img { height: 1.15rem; width: auto; object-fit: contain; display: block; }
-    .booth-workshop-copy { font-size: .82rem; line-height: 1.4; color: var(--on-dark-2); }
-    .booth-workshop-copy strong { color: #fff; font-weight: 600; }
-    .booth-workshop-cta {
-      flex: none; font-family: var(--font-display); font-weight: 700; font-size: .74rem;
-      letter-spacing: .06em; text-transform: uppercase; color: var(--gold-light);
-      white-space: nowrap; transition: color .15s;
+    .jh-more-logos img { height: 1.25rem; width: auto; object-fit: contain; display: block; }
+    .jh-more-title {
+      font-family: var(--font-display); font-weight: 700;
+      font-size: clamp(.88rem, .8rem + .3vw, 1rem); line-height: 1.25; color: var(--ink);
     }
-    .booth-workshop-cta:hover { color: #fff; }
+    .jh-more-desc { margin-top: .2rem; font-size: .78rem; line-height: 1.45; color: #5B6383; }
+    .jh-more-action { display: flex; align-items: center; gap: .75rem; flex: none; }
+    .jh-more-price { font-family: var(--font-display); font-weight: 800; font-size: .95rem; color: var(--ink); white-space: nowrap; }
+    .jh-more-btn { background: var(--ink); color: var(--gold-light); }
+    .jh-more-btn:hover { background: var(--navy); }
   </style>
   <script>
     if (location.protocol === 'file:' || ['localhost', '127.0.0.1', '[::1]', ''].includes(location.hostname)) {
@@ -332,19 +331,6 @@
           <img src="images/konfhub/about-04.webp" alt="35+ authentic Japanese food court, 40+ Artist Alley, Hobby Area" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
           <img src="images/konfhub/about-05.webp" alt="The Versus Festival: India's largest esports event" loading="lazy" class="w-64 sm:w-72 shrink-0 rounded-xl border border-gray-100">
       </div>
-      <!-- Compact in-booth workshop callout -->
-      <aside class="booth-workshop-card" aria-label="Mini Paludarium Workshop by Still Water Aquatics (ADA India)">
-        <div class="booth-workshop-meta">
-          <div class="booth-workshop-logo">
-            <img src="images/workshops/swa-icon.webp" alt="Still Water Aquatics icon" loading="lazy">
-            <img src="images/sponsors/2027/ada.webp" alt="Aqua Design Amano logo" loading="lazy">
-          </div>
-          <p class="booth-workshop-copy">
-            <strong>Mini Paludarium Workshop</strong> by Still Water Aquatics (ADA / DOOA) &middot; &#8377;8,250 &middot; 30-min booth slots on Jan 9&ndash;10 (2&ndash;3 people/slot)
-          </p>
-        </div>
-        <a href="https://pages.razorpay.com/pl_LqFURQP0kD8iYX/view" target="_blank" rel="noopener" class="booth-workshop-cta">Book Slot &rarr;</a>
-      </aside>
     </div>
   </section>
 
@@ -790,6 +776,28 @@
       </div>
       <div class="mt-8 text-center">
         <a href="https://konfhub.com/japan-habba-2027" target="_blank" rel="noopener" class="jh-btn jh-btn-gold">Get Tickets on KonfHub</a>
+      </div>
+
+      <!-- Separately ticketed in-booth workshops -->
+      <h2 id="more" class="mt-16 jh-title text-center mb-2">More</h2>
+      <p class="text-sm text-gray-500 text-center">Separately ticketed booth workshops (festival entry ticket required)</p>
+      <div class="jh-tickets mt-8">
+        <div class="jh-more-row">
+          <div class="jh-more-info">
+            <div class="jh-more-logos">
+              <img src="images/workshops/swa-icon.webp" alt="Still Water Aquatics icon" loading="lazy">
+              <img src="images/sponsors/2027/ada.webp" alt="Aqua Design Amano logo" loading="lazy">
+            </div>
+            <div>
+              <div class="jh-more-title">Mini Paludarium Workshop</div>
+              <div class="jh-more-desc">Still Water Aquatics (ADA / DOOA) &middot; Every 30 min on Jan 9&ndash;10 &middot; 2&ndash;3 people per slot</div>
+            </div>
+          </div>
+          <div class="jh-more-action">
+            <span class="jh-more-price">&#8377;8,250</span>
+            <a href="https://pages.razorpay.com/pl_LqFURQP0kD8iYX/view" target="_blank" rel="noopener" class="jh-btn jh-more-btn !py-2 !px-4 !text-xs">Book &rarr;</a>
+          </div>
+        </div>
       </div>
 
       <h2 id="faq" class="mt-16 jh-title text-center mb-6">Frequently Asked Questions</h2>
