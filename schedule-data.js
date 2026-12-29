@@ -1277,7 +1277,13 @@ window.JH_SCHEDULE = [
   "title": "Live Manga Challenge",
   "badge": "Fan Panel",
   "who": "Sumandeep Singh",
-  "desc": "Sumandeep Singh creator behind one of India's biggest self-published webcomic the biologist with over 2.3+ million views, build a story live with the audience and takes you along his journey of making storyboards for manga and webtoon ."
+  "desc": "Sumandeep Singh creator behind one of India's biggest self-published webcomic the biologist with over 2.3+ million views, build a story live with the audience and takes you along his journey of making storyboards for manga and webtoon .",
+  "img": "images/schedule/live-manga-challenge-t.webp",
+  "full": "images/schedule/live-manga-challenge.webp",
+  "size": [
+   1000,
+   667
+  ]
  },
  {
   "day": "sat",

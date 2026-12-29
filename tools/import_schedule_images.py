@@ -21,10 +21,12 @@ CREAM = "#F4E7CF"
 # (text in the source file name, slug, [(day, stage, text in the session title)], options)
 # options: "contain" = letterbox the thumbnail instead of cropping (banners, logos, text);
 #          "center" = crop around the centre instead of the top (portrait shots, default for landscape);
+#          "west" = crop from the left edge (the person is on the left of a wide shot);
 #          "split:F" = the source is two photos side by side meeting at F of the width: the
 #          thumbnail shows each one cropped into half of the square.
 # Left out on purpose: the Shidenryu thumbnails (too small, the site's tile is used) and
-# "Live Manga challenge.jpeg" (byte-identical to the Anime Matchmaker picture, probably the wrong file).
+# (An earlier "Live Manga challenge.jpeg" was byte-identical to the Anime Matchmaker picture; the
+# replacement "18.50_Live Manga challenge.jpeg" is used below.)
 MAP = [
     # Butai
     ("Sat_10_30_Wadaiko", "wadaiko", [("sat", "butai", "Wadaiko"), ("sun", "butai", "Wadaiko")], ""),
@@ -70,6 +72,7 @@ MAP = [
     ("Build Your First Gunpla.jpeg", "gunpla", [("sun", "panel", "Build Your First Gunpla")], "contain"),
     ("Gion Bells", "gion-bells", [("sun", "panel", "Gion Bells")], ""),
     ("Japan Travel 101", "japan-travel-101", [("sun", "panel", "Japan Travel 101")], ""),
+    ("18.50_Live Manga challenge", "live-manga-challenge", [("sun", "panel", "Live Manga Challenge")], "west"),
     ("Otaku Mantra", "otaku-mantra-awards", [("sun", "panel", "Otaku Mantra Anime Awards")], ""),
     ("Builders Cup Winner", "plamo-winner", [("sun", "panel", "Winner Announcement")], "contain"),
 ]
@@ -122,7 +125,7 @@ def main():
             thumb = ["-thumbnail", "240x240", "-background", CREAM, "-gravity", "center", "-extent", "240x240"]
         else:
             # landscape images read best cropped around the centre, portraits around the top (faces)
-            gravity = "center"
+            gravity = "west" if opt == "west" else "center"
             if opt == "":
                 w, h = map(int, subprocess.check_output(["magick", "identify", "-format", "%w %h", src]).split())
                 gravity = "center" if w >= h else "north"
