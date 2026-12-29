@@ -20,20 +20,25 @@ CREAM = "#F4E7CF"
 
 # (text in the source file name, slug, [(day, stage, text in the session title)], options)
 # options: "contain" = letterbox the thumbnail instead of cropping (banners, logos, text);
-#          "center" = crop around the centre instead of the top (portrait shots, default for landscape).
+#          "center" = crop around the centre instead of the top (portrait shots, default for landscape);
+#          "split:F" = the source is two photos side by side meeting at F of the width: the
+#          thumbnail shows each one cropped into half of the square.
 # Left out on purpose: the Shidenryu thumbnails (too small, the site's tile is used) and
 # "Live Manga challenge.jpeg" (byte-identical to the Anime Matchmaker picture, probably the wrong file).
 MAP = [
     # Butai
     ("Sat_10_30_Wadaiko", "wadaiko", [("sat", "butai", "Wadaiko"), ("sun", "butai", "Wadaiko")], ""),
     ("Sat_12_15_Kagami", "kagami-no-melody", [("sat", "butai", "Kagami no Melody")], ""),
-    ("Sat_12_30_Song & Sword", "song-and-sword", [("sat", "butai", "Song and Sword"), ("sun", "butai", "Song and Sword")], ""),
+    ("Sat_16_35_Song&Sword", "song-and-sword", [("sat", "butai", "Song and Sword")], "split:0.635"),
+    ("Sat_12_45_J-Hind", "j-hind", [("sat", "butai", "J-Hind")], "center"),
     ("Sat_12_50_Catch the wave", "catch-the-wave", [("sat", "butai", "Catch the Wave")], ""),
+    ("Sat_15_10_Para Para", "para-para", [("sat", "butai", "Para Para"), ("sun", "butai", "Para Para")], "contain"),
     ("Sat_15_40_Kyokushin Karate", "kyokushin-karate", [("sat", "butai", "Kyokushin Karate"), ("sun", "butai", "Kyokushin Karate")], ""),
     ("Sat_16_45_Bangalore Kei On Bu", "bangalore-kei-on-bu", [("sat", "butai", "Bangalore Kei-on Bu"), ("sun", "butai", "Bangalore Kei-on Bu")], ""),
     ("Sat_17_10_Harima", "harima-duo", [("sat", "butai", "Harima Duo")], ""),
     ("Sat_17_40_Kyoukai", "kyoukai-no-shometsu", [("sat", "butai", "Kyoukai No Shometsu"), ("sun", "butai", "Kyoukai No Shometsu")], "center"),
     ("Sat_18_15_J-pop", "j-pop-unplugged", [("sat", "butai", "J-Pop Unplugged"), ("sun", "butai", "J-Pop Unplugged")], ""),
+    ("Sat_18_40_SNRC Drama", "snrc-drama", [("sat", "butai", "SNRC Drama")], "contain"),
     ("Sat_18_35_Retro", "japanizic-boy", [("sat", "butai", "Japanizic Boy"), ("sun", "butai", "Japanizic Boy")], ""),
     ("Sun_12_50_Japanese song covers", "qubila", [("sun", "butai", "Qubila")], ""),
     ("Sun_17_15_Yuusha", "yuusha-mixed-nuts", [("sun", "butai", "Yuusha Mixed Nuts")], ""),
@@ -99,6 +104,20 @@ def main():
             continue
         base = ["-auto-orient", "-strip", "-colorspace", "sRGB"]
         magick(src, *base, "-resize", "1000x1000>", "-quality", "78", OUT / f"{slug}.webp")
+        if opt.startswith("split:"):
+            w, h = map(int, subprocess.check_output(["magick", "identify", "-format", "%w %h", src]).split())
+            cut = round(w * float(opt[6:]))
+            halves = []
+            for i, (x, cw) in enumerate(((0, cut), (cut, w - cut))):
+                half = OUT / f"{slug}-half{i}.png"
+                magick(src, *base, "-crop", f"{cw}x{h}+{x}+0", "+repage", "-thumbnail", "120x240^", "-gravity", "center", "-extent", "120x240", half)
+                halves.append(half)
+            magick(*halves, "+append", "-quality", "80", OUT / f"{slug}-t.webp")
+            for half in halves:
+                half.unlink()
+            for k in keys:
+                mapping[k] = slug
+            continue
         if opt == "contain":
             thumb = ["-thumbnail", "240x240", "-background", CREAM, "-gravity", "center", "-extent", "240x240"]
         else:

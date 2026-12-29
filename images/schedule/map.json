@@ -2,8 +2,6 @@
  "sat|butai|Wadaiko (Japanese Drums)": "wadaiko",
  "sun|butai|Wadaiko (Japanese Drums)": "wadaiko",
  "sat|butai|Kagami no Melody": "kagami-no-melody",
- "sat|butai|Song and Sword: A Japanese Duet": "song-and-sword",
- "sun|butai|Song and Sword: A Japanese Duet": "song-and-sword",
  "sat|butai|Catch the Wave, Sought the Dreams": "catch-the-wave",
  "sat|butai|Kyokushin Karate": "kyokushin-karate",
  "sun|butai|Kyokushin Karate": "kyokushin-karate",
@@ -45,5 +43,10 @@
  "sun|panel|For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture": "gion-bells",
  "sun|panel|Japan Travel 101": "japan-travel-101",
  "sun|panel|Otaku Mantra Anime Awards": "otaku-mantra-awards",
- "sun|panel|Plamo India Builders Cup: Winner Announcement": "plamo-winner"
+ "sun|panel|Plamo India Builders Cup: Winner Announcement": "plamo-winner",
+ "sat|butai|Song and Sword: A Japanese Duet": "song-and-sword",
+ "sat|butai|J-Hind": "j-hind",
+ "sat|butai|Para Para": "para-para",
+ "sun|butai|Para Para": "para-para",
+ "sat|butai|SNRC Drama": "snrc-drama"
 }

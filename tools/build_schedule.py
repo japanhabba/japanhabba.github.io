@@ -70,6 +70,8 @@ BADGES = [
 ]
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
+# Same, for the performer line (regex, replacement). hololive is always written in lowercase.
+WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive")]
 
 CONCERT = ("18:00", "22:00")
 # Habba Live stage sessions, besides the concert, that need the Habba Live ticket.
@@ -201,6 +203,8 @@ def main():
                     title, badge = title[len(prefix):].strip(), label
                     break
             who = clean(r.get("F")).replace("\n", " & ")
+            for a, b in WHO_FIXES:
+                who = re.sub(a, b, who)
             desc = clean(r.get("G"))
             if desc.upper() in ("N/A", "TBD", "-"):
                 desc = ""

@@ -55,7 +55,13 @@ window.JH_SCHEDULE = [
   "start": "12:45",
   "end": "13:00",
   "title": "J-Hind",
-  "who": "Sato san"
+  "who": "Sato san",
+  "img": "images/schedule/j-hind-t.webp",
+  "full": "images/schedule/j-hind.webp",
+  "size": [
+   1000,
+   750
+  ]
  },
  {
   "day": "sat",
@@ -108,7 +114,13 @@ window.JH_SCHEDULE = [
   "stage": "butai",
   "start": "15:10",
   "end": "15:20",
-  "title": "Para Para"
+  "title": "Para Para",
+  "img": "images/schedule/para-para-t.webp",
+  "full": "images/schedule/para-para.webp",
+  "size": [
+   1000,
+   500
+  ]
  },
  {
   "day": "sat",
@@ -150,7 +162,7 @@ window.JH_SCHEDULE = [
   "full": "images/schedule/song-and-sword.webp",
   "size": [
    1000,
-   500
+   319
   ]
  },
  {
@@ -220,7 +232,13 @@ window.JH_SCHEDULE = [
   "end": "18:50",
   "title": "SNRC Drama",
   "who": "Shruti Ramprasad (8 participants)",
-  "desc": "A short drama on Japan, talking about places, their history, significance and modern day scenes"
+  "desc": "A short drama on Japan, talking about places, their history, significance and modern day scenes",
+  "img": "images/schedule/snrc-drama-t.webp",
+  "full": "images/schedule/snrc-drama.webp",
+  "size": [
+   1000,
+   500
+  ]
  },
  {
   "day": "sat",
@@ -364,7 +382,13 @@ window.JH_SCHEDULE = [
   "stage": "butai",
   "start": "14:25",
   "end": "14:35",
-  "title": "Para Para"
+  "title": "Para Para",
+  "img": "images/schedule/para-para-t.webp",
+  "full": "images/schedule/para-para.webp",
+  "size": [
+   1000,
+   500
+  ]
  },
  {
   "day": "sun",
