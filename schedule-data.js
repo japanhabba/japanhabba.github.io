@@ -52,22 +52,31 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
+  "start": "12:25",
+  "end": "12:40",
+  "title": "NVG"
+ },
+ {
+  "day": "sat",
+  "stage": "butai",
   "start": "12:45",
-  "end": "13:00",
-  "title": "J-Hind",
-  "who": "Sato san",
-  "img": "images/schedule/j-hind-t.webp",
-  "full": "images/schedule/j-hind.webp",
+  "end": "13:05",
+  "title": "Japanizic Boy",
+  "badge": "Habba Specials",
+  "who": "Simran Singh",
+  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes.",
+  "img": "images/schedule/japanizic-boy-t.webp",
+  "full": "images/schedule/japanizic-boy.webp",
   "size": [
-   1000,
-   750
+   800,
+   1000
   ]
  },
  {
   "day": "sat",
   "stage": "butai",
-  "start": "13:05",
-  "end": "13:10",
+  "start": "13:10",
+  "end": "13:15",
   "title": "Catch the Wave, Sought the Dreams",
   "who": "Sonali Singh",
   "desc": "Vocaloid is a part of my childhood, and even if I have graduated from highschool I still wanna embrace this side of mine, my vocaloid part isn't just a phrase it's a Part of me! \nAnd I wanna show my love for Vocaloid through this handmade costume and A small performance.",
@@ -81,15 +90,15 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "13:15",
-  "end": "13:35",
+  "start": "13:20",
+  "end": "13:40",
   "title": "Cosplay Showcase"
  },
  {
   "day": "sat",
   "stage": "butai",
-  "start": "13:50",
-  "end": "14:20",
+  "start": "13:55",
+  "end": "14:25",
   "title": "Drum Tao",
   "badge": "Habba Specials",
   "desc": "DRUM TAO is redefining the art of Japanese percussion for the modern world. Founded in 1993 with an ambitious dream to create the greatest taiko show on earth, this pioneering troupe has performed to acclaim in over 600 cities across the USA, Europe, India, Australia and New Zealand—with new destinations added every year—thrilling more than 10 million people over three decades.\nFrom their creative sanctuary in Oita, Japan, DRUM TAO produces their own music and stage sets from the ground up. With top artists and production talent uniting from around the world, they have created an unmatched, contemporary vision of “JAPANESE ENTERTAINMENT.”\nOn stage, raw, earth-shaking taiko rhythms collide with the lyrical beauty of the shino-bue (Japanese flute), koto (Japanese harp) and shamisen (Japanese guitar), delivering an unforgettable, next-generation experience that goes far beyond what audiences imagine.\nThis year, with the opening of their residency at the “DRUM TAO Theater in Kyoto” right in front of Kyoto Station, DRUM TAO continues to set the global standard for live entertainment from Japan.\nIt is with immense excitement and pride that we welcome such a sensational DRUM TAO, all the way from Japan, brought to you by Toyota! They are on their 2nd India tour, performing in around 21 cities over 60 days.",
@@ -100,8 +109,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "14:30",
-  "end": "15:00",
+  "start": "14:35",
+  "end": "15:05",
   "title": "Shidenryu",
   "badge": "Habba Specials",
   "desc": "Tokyo Edge Shidenryu School is a Tokyo based Sword-performance group and creative martial arts. Shidenryu School blends traditional samurai swordsmanship with theatrical choreography. Their primary focus is on Tate (choreographed sword fighting), Kenbu (Sword Dance) and Tameshigiri. They also conduct workshops like tea ceremony, kimono wearing and calligraphy showcasing the other Traditional Arts and Culture of Japan. Shidenryu School has performed across Japan and also internationally.",
@@ -112,9 +121,10 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "15:10",
-  "end": "15:20",
+  "start": "15:15",
+  "end": "15:25",
   "title": "Para Para",
+  "desc": "Para para is a dance form that was developed in the 90s in Japanese dance halls, to save space and to boost unity among party-goers. You can see in the dance that there are barely any feet movement, and it's very easy to dance along - so dance with us and feel the music!",
   "img": "images/schedule/para-para-t.webp",
   "full": "images/schedule/para-para.webp",
   "size": [
@@ -125,8 +135,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "15:25",
-  "end": "15:45",
+  "start": "15:30",
+  "end": "15:50",
   "title": "Hitomi Aizawa",
   "badge": "Habba Specials",
   "who": "Hitomi Aizawa",
@@ -138,8 +148,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "15:55",
-  "end": "16:25",
+  "start": "16:00",
+  "end": "16:30",
   "title": "Kyokushin Karate",
   "who": "Ueda san and 23 children",
   "desc": "And now, the moment you have all been waiting for — a spectacular Kyokushin Karate demonstration!\n\nToday, 22 children from Japan and India will perform for you. All of them are beginners who started training just four months ago in September. But there is no limit to what children can achieve!\n\nPlease witness their remarkable progress and hard work.\n\nTo commemorate the 75th Anniversary of Diplomatic Relations between Japan and India, our children have joined hands to present this special performance.\n\nLet's give them a big round of applause and cheer them on!",
@@ -168,8 +178,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "16:50",
-  "end": "17:05",
+  "start": "16:55",
+  "end": "17:10",
   "title": "Bangalore Kei-on Bu (Light Music Club)",
   "who": "Takehara san and group",
   "desc": "​We are Bangalore Kei On Club, a passionate music group of local Japanese residents! Playing across all genres from pop to rock, we perform live at various venues and events throughout Bangalore. We are bringing our full energy to Japan Habba 2027! Get ready for beloved Japanese anime songs and iconic J-Pop hits that everyone in Japan knows by heart. We are giving it our all to light up the stage and make this festival the most exciting one yet! Come sing, cheer, and celebrate the music with us! Are you ready to make some noise? Let's rock!",
@@ -183,8 +193,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "17:15",
-  "end": "17:30",
+  "start": "17:20",
+  "end": "17:35",
   "title": "Harima Duo and their friends",
   "who": "Yasuhito Kosugi, Erika Tsujimoto, Eriko Suzuki",
   "desc": "We are Harima duo. Let’s enjoy the music!",
@@ -198,8 +208,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "17:45",
-  "end": "18:05",
+  "start": "17:50",
+  "end": "18:10",
   "title": "Kyoukai No Shometsu",
   "who": "Harrison Joseph & band",
   "desc": "Newly-formed Bangalore-based Visual Kei band makes an explosive entrance at Japan Habba 2027! Our show, titled Kyoukai No Shometsu, means the death of boundaries - and is here to go above and beyond to bring you some of the best J-music you can think of.",
@@ -213,8 +223,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "18:15",
-  "end": "18:30",
+  "start": "18:20",
+  "end": "18:35",
   "title": "J-Pop Unplugged",
   "who": "Neerajakshi S & Jayashree",
   "desc": "A vocalist and guitarist duo performing together over the years. They cover old, nostalgic Japanese songs they've enjoyed listening to since they were schoolmates.",
@@ -228,8 +238,8 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "18:40",
-  "end": "18:50",
+  "start": "18:45",
+  "end": "18:55",
   "title": "SNRC Drama",
   "who": "Shruti Ramprasad (8 participants)",
   "desc": "A short drama on Japan, talking about places, their history, significance and modern day scenes",
@@ -243,17 +253,16 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "18:55",
+  "start": "19:00",
   "end": "19:15",
-  "title": "Japanizic Boy",
-  "badge": "Habba Specials",
-  "who": "Simran Singh",
-  "desc": "So, let's travel back into time of retro and nostalgic era of Japan. The 70's to 90's era with the Legendary Tokusatsu heroes.",
-  "img": "images/schedule/japanizic-boy-t.webp",
-  "full": "images/schedule/japanizic-boy.webp",
+  "title": "J-Hind",
+  "who": "Sato san",
+  "desc": "J-Hind is a musical unit formed by Japanese music enthusiasts working in India, including staff from The Japan Foundation, New Delhi. Invited to music festivals, Japan Festivals, and university events across India, they perform in both Hindi and Japanese to promote friendship between the two nations. Today at Japan Habba, please enjoy Indian and Japanese songs performed by Mr. Sato, Director General, and Mr. Toyomaru, Director of Japanese-Language Education, from The Japan Foundation.",
+  "img": "images/schedule/j-hind-t.webp",
+  "full": "images/schedule/j-hind.webp",
   "size": [
-   800,
-   1000
+   1000,
+   750
   ]
  },
  {
@@ -380,9 +389,17 @@ window.JH_SCHEDULE = [
  {
   "day": "sun",
   "stage": "butai",
+  "start": "14:05",
+  "end": "14:20",
+  "title": "NVG"
+ },
+ {
+  "day": "sun",
+  "stage": "butai",
   "start": "14:25",
   "end": "14:35",
   "title": "Para Para",
+  "desc": "Para para is a dance form that was developed in the 90s in Japanese dance halls, to save space and to boost unity among party-goers. You can see in the dance that there are barely any feet movement, and it's very easy to dance along - so dance with us and feel the music!",
   "img": "images/schedule/para-para-t.webp",
   "full": "images/schedule/para-para.webp",
   "size": [
