@@ -1149,6 +1149,21 @@ window.JH_SCHEDULE = [
   ]
  },
  {
+  "day": "sat",
+  "stage": "panel",
+  "start": "19:20",
+  "end": "20:05",
+  "title": "Japanese cinema in Bangalore ciné-clubs!",
+  "who": "The Parallel Cinema Club",
+  "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.",
+  "img": "images/schedule/japanese-cinema-cine-clubs-t.webp",
+  "full": "images/schedule/japanese-cinema-cine-clubs.webp",
+  "size": [
+   1000,
+   563
+  ]
+ },
+ {
   "day": "sun",
   "stage": "panel",
   "start": "10:30",

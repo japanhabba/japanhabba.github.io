@@ -64,6 +64,7 @@ MAP = [
     ("In-Betweening", "in-betweening", [("sat", "panel", "In-Betweening")], ""),
     ("The Song God Only Knows", "song-god-only-knows", [("sat", "panel", "Song God Only Knows")], ""),
     ("Anime Matchmaker", "anime-matchmaker", [("sat", "panel", "Anime Matchmaker")], ""),
+    ("Japanese cinema cine-clubs", "japanese-cinema-cine-clubs", [("sat", "panel", "Japanese cinema in Bangalore")], ""),
     ("India Card Show", "india-card-show", [("sat", "panel", "India Card Show")], ""),
     ("Speak Japanese", "speak-japanese-kana", [("sun", "panel", "Speak Japanese")], ""),
     ("My wallet", "figures-guide", [("sun", "panel", "My wallet")], ""),

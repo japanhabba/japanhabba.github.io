@@ -67,6 +67,7 @@
   "sun|live|Anime Screening: The Guy She was Interested in Wasn't a Guy at All"
  ],
  "add": [
+  {"day": "sat", "stage": "panel", "start": "19:20", "end": "20:05", "title": "Japanese cinema in Bangalore ciné-clubs!", "who": "The Parallel Cinema Club", "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.", "img": "images/schedule/japanese-cinema-cine-clubs-t.webp", "full": "images/schedule/japanese-cinema-cine-clubs.webp", "size": [1000, 563]},
   {"day": "sat", "stage": "butai", "start": "17:20", "end": "17:35", "title": "Qubila", "who": "Qubila", "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!", "img": "images/schedule/qubila-t.webp", "full": "images/schedule/qubila.webp", "size": [1000, 667]},
   {"day": "sat", "stage": "butai", "start": "12:25", "end": "12:40", "title": "NVG"},
   {"day": "sun", "stage": "butai", "start": "14:05", "end": "14:20", "title": "NVG"},
