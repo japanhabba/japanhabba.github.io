@@ -166,7 +166,7 @@ window.JH_SCHEDULE = [
   "start": "16:35",
   "end": "16:45",
   "title": "Song and Sword: A Japanese Duet",
-  "who": "Toyoda san and Akiko san",
+  "who": "Toyoda san and Felix san",
   "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship.",
   "img": "images/schedule/song-and-sword-t.webp",
   "full": "images/schedule/song-and-sword.webp",
@@ -195,14 +195,14 @@ window.JH_SCHEDULE = [
   "stage": "butai",
   "start": "17:20",
   "end": "17:35",
-  "title": "Harima Duo and their friends",
-  "who": "Yasuhito Kosugi, Erika Tsujimoto, Eriko Suzuki",
-  "desc": "We are Harima duo. Let’s enjoy the music!",
-  "img": "images/schedule/harima-duo-t.webp",
-  "full": "images/schedule/harima-duo.webp",
+  "title": "Qubila",
+  "who": "Qubila",
+  "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!",
+  "img": "images/schedule/qubila-t.webp",
+  "full": "images/schedule/qubila.webp",
   "size": [
    1000,
-   455
+   667
   ]
  },
  {

@@ -71,7 +71,8 @@ BADGES = [
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
 # Same, for the performer line (regex, replacement). hololive is always written in lowercase.
-WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive")]
+WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive"),
+             (r"Toyoda san and Akiko san", "Toyoda san and Felix san")]  # per the stage tantou sheet
 
 CONCERT = ("18:00", "22:00")
 # Habba Live stage sessions, besides the concert, that need the Habba Live ticket.

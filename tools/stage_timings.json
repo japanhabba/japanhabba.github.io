@@ -16,7 +16,7 @@
    ["16:00", "16:30", "Kyokushin Karate"],
    ["16:35", "16:45", "Song and Sword: A Japanese Duet"],
    ["16:55", "17:10", "Bangalore Kei-on Bu (Light Music Club)"],
-   ["17:20", "17:35", "Harima Duo and their friends"],
+   ["17:20", "17:35", "Qubila"],
    ["17:50", "18:10", "Kyoukai No Shometsu"],
    ["18:20", "18:35", "J-Pop Unplugged"],
    ["18:45", "18:55", "SNRC Drama"],
@@ -60,12 +60,14 @@
   ]
  },
  "drop": [
+  "sat|butai|Harima Duo and their friends",
   "sat|butai|The Versus Festival Inauguration",
   "sun|butai|Song and Sword: A Japanese Duet",
   "sat|panel|How Anime and Manga Inspires Us to Create",
   "sun|live|Anime Screening: The Guy She was Interested in Wasn't a Guy at All"
  ],
  "add": [
+  {"day": "sat", "stage": "butai", "start": "17:20", "end": "17:35", "title": "Qubila", "who": "Qubila", "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!", "img": "images/schedule/qubila-t.webp", "full": "images/schedule/qubila.webp", "size": [1000, 667]},
   {"day": "sat", "stage": "butai", "start": "12:25", "end": "12:40", "title": "NVG"},
   {"day": "sun", "stage": "butai", "start": "14:05", "end": "14:20", "title": "NVG"},
   {"day": "sun", "stage": "butai", "start": "19:20", "end": "19:30", "title": "Bangalore Kendo Club"},
