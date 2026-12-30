@@ -709,8 +709,17 @@ window.JH_SCHEDULE = [
  {
   "day": "sun",
   "stage": "live",
-  "start": "11:20",
-  "end": "12:05",
+  "start": "10:30",
+  "end": "14:10",
+  "title": "Anime Quiz: Animathon Finals",
+  "who": "Ruman Moulik",
+  "desc": "Are you a die-hard otaku or just a chill enthusiast? This is your chance to test your knowledge and prove your love for all things anime! From classic series to an ever increasing repertoire of the latest trending shows, this quiz will challenge your memory, fandom, and attention to detail. Whether you're a fan of shonen action, heartwarming slice-of-life, or mind-bending mysteries, we've got something for everyone. Let's see if you have what it takes to claim the title of Anime Master!"
+ },
+ {
+  "day": "sun",
+  "stage": "live",
+  "start": "14:15",
+  "end": "15:00",
   "title": "Studio Orange Panel",
   "badge": "Day Stage",
   "who": "Yoshihiro Watanabe, Kenji Muto (Studio Orange)",
@@ -719,15 +728,6 @@ window.JH_SCHEDULE = [
    "images/guests/2027/yoshihiro-watanabe.webp",
    "images/guests/2027/kenji-muto.webp"
   ]
- },
- {
-  "day": "sun",
-  "stage": "live",
-  "start": "12:10",
-  "end": "15:10",
-  "title": "Anime Quiz: Animathon Finals",
-  "who": "Ruman Moulik",
-  "desc": "Are you a die-hard otaku or just a chill enthusiast? This is your chance to test your knowledge and prove your love for all things anime! From classic series to an ever increasing repertoire of the latest trending shows, this quiz will challenge your memory, fandom, and attention to detail. Whether you're a fan of shonen action, heartwarming slice-of-life, or mind-bending mysteries, we've got something for everyone. Let's see if you have what it takes to claim the title of Anime Master!"
  },
  {
   "day": "sun",
