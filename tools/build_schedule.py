@@ -70,9 +70,19 @@ BADGES = [
 ]
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
+# Same, for descriptions (plain text).
+DESC_FIXES = [("performed by Mr. Sato, Director General, and Mr. Toyomaru,", "performed by Koji Sato, Director General, and Toyomaru,")]
 # Same, for the performer line (regex, replacement). hololive is always written in lowercase.
 WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive"),
-             (r"Toyoda san and Akiko san", "Toyoda san and Felix san"),
+             # Full names, no honorifics (from the stage tantou sheet and mastersheets); surname alone where that is all we have
+             (r"^Toyoda san and (Akiko|Felix) san$", "Keiichi Toyoda and Akiko Yamamura"),
+             (r"^Tanaka\ san\ and\ group$", "Keisuke Tanaka and group"),
+             (r"^Ueda\ san\ and\ 23\ children$", "Takayuki Ueda and 23 children"),
+             (r"^Takehara\ san\ and\ group$", "Tatsunori Takehara and group"),
+             (r"^Sato\ san$", "Koji Sato and Toyomaru"),
+             (r"^Ito\ san\ and\ daughter$", "Yuka Ito and daughter"),
+             (r"^Sasaki\ san\ and\ 20\ singers$", "Sasaki and 20 singers"),
+             (r"^Honma\ san$", "Honma"),
              (r"^Katniss Mae Lynn$", "Katniss Mae Lynn, Ruchir Badgujar")]  # per the stage tantou sheet
 
 CONCERT = ("18:00", "22:00")
@@ -208,6 +218,8 @@ def main():
             for a, b in WHO_FIXES:
                 who = re.sub(a, b, who)
             desc = clean(r.get("G"))
+            for a, b in DESC_FIXES:
+                desc = desc.replace(a, b)
             if desc.upper() in ("N/A", "TBD", "-"):
                 desc = ""
             desc = re.sub(r"^Public Description:\s*", "", desc)
