@@ -1183,15 +1183,15 @@ window.JH_SCHEDULE = [
   "stage": "panel",
   "start": "11:20",
   "end": "12:05",
-  "title": "My wallet can't be this empty - your ultimate guide to buying anime figures",
+  "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
   "badge": "Fan Panel",
-  "who": "Debarka Chakrabarti, Asmit Baral",
-  "desc": "Ever watched an anime so goated that you wished you had a figure to tribute its legacy, but as you search, you find yourself in this ocean of options and end up getting overwhelmed? Don't worry, we gotchu! Come join this panel as we guide you through this journey to your dream anime figure, from avoiding bootlegs and picking the right kind to importing it from Japan to India navigating shipping and customs.",
-  "img": "images/schedule/figures-guide-t.webp",
-  "full": "images/schedule/figures-guide.webp",
+  "who": "Manas B Sharma",
+  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.",
+  "img": "images/schedule/gion-bells-t.webp",
+  "full": "images/schedule/gion-bells.webp",
   "size": [
    1000,
-   495
+   530
   ]
  },
  {
@@ -1243,15 +1243,15 @@ window.JH_SCHEDULE = [
   "stage": "panel",
   "start": "14:45",
   "end": "15:30",
-  "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
+  "title": "My wallet can't be this empty - your ultimate guide to buying anime figures",
   "badge": "Fan Panel",
-  "who": "Manas B Sharma",
-  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.",
-  "img": "images/schedule/gion-bells-t.webp",
-  "full": "images/schedule/gion-bells.webp",
+  "who": "Debarka Chakrabarti, Asmit Baral",
+  "desc": "Ever watched an anime so goated that you wished you had a figure to tribute its legacy, but as you search, you find yourself in this ocean of options and end up getting overwhelmed? Don't worry, we gotchu! Come join this panel as we guide you through this journey to your dream anime figure, from avoiding bootlegs and picking the right kind to importing it from Japan to India navigating shipping and customs.",
+  "img": "images/schedule/figures-guide-t.webp",
+  "full": "images/schedule/figures-guide.webp",
   "size": [
    1000,
-   530
+   495
   ]
  },
  {
