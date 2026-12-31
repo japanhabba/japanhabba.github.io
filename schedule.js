@@ -14,7 +14,8 @@
     { id: 'panel', name: 'Panel', w: 942, tag: 'Presentations and Deep-dives' },
     { id: 'meet', name: 'Meet & Greet', w: 924, place: 'VIP zone, on the way to Versus' },
     { id: 'versus', name: 'Versus Main', tag: 'The Versus Festival: India\u2019s largest esports event', tba: true },
-    { id: 'pools', name: 'Versus Pools', tag: 'The Versus Festival tournament pools', tba: true }
+    { id: 'pools', name: 'Versus Pools', tag: 'The Versus Festival tournament pools', tba: true },
+    { id: 'pokemon', name: 'Pok\u00E9mon', tag: 'Fan-run stage for Pok\u00E9mon fans', tba: true }
   ];
   var section = document.getElementById('stages');
   var DAYS = [
@@ -60,7 +61,7 @@
   // Defaults: Saturday, Butai; on the second day of the festival open Sunday.
   var now = new Date();
   var state = { day: (now.getFullYear() === 2027 && now.getMonth() === 0 && now.getDate() === 10) ? 'sun' : 'sat', stage: 'butai' };
-  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(all|butai|live|dojo|panel|meet|versus|pools))?$/.exec(location.hash);
+  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(all|butai|live|dojo|panel|meet|versus|pools|pokemon))?$/.exec(location.hash);
   if (m) { if (m[1]) state.day = m[1]; if (m[2]) state.stage = m[2]; }
 
   function forView(day, stage) {
@@ -239,7 +240,7 @@
     wrap.appendChild(g);
     panel.appendChild(wrap);
     var tba = STAGES.filter(function (s) { return s.tba && cols.indexOf(s) < 0; }).map(function (s) { return s.name; });
-    if (tba.length) panel.appendChild(el('p', 'sch-foot', tba.join(' and ') + ': schedule to be announced.'));
+    if (tba.length) panel.appendChild(el('p', 'sch-foot', (tba.length > 1 ? tba.slice(0, -1).join(', ') + ' and ' + tba[tba.length - 1] : tba[0]) + ': schedule to be announced.'));
     panel.appendChild(el('p', 'sch-foot', 'Timings may change on the day. Check back here for the latest.'));
   }
   // From the grid to that session's card on its own stage tab, opened

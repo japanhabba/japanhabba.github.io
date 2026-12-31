@@ -192,3 +192,7 @@
   --sch-a: #2A1B4D; --sch-b: #3B1F5E; --sch-c: #4A1C5C; --sch-bar: rgba(42, 27, 77, .96);
   --sch-accent: #F6CB62; --sch-on: #111; --sch-lines: #F6CB62;
 }
+#stages[data-stage="pokemon"] {
+  --sch-a: #E32B38; --sch-b: #D9143F; --sch-c: #C90444; --sch-bar: rgba(205, 30, 55, .96);
+  --sch-accent: #FFE710; --sch-on: #111; --sch-lines: #FFD9DE;
+}
