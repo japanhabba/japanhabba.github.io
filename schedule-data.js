@@ -1261,7 +1261,7 @@ window.JH_SCHEDULE = [
   "end": "16:20",
   "title": "BL, GL, and Beyond: The Gay & Slay in AniManga",
   "badge": "Fan Panel",
-  "who": "Katniss Mae Lynn",
+  "who": "Katniss Mae Lynn, Ruchir Badgujar",
   "desc": "Come with us on a journey to explore BL, GL and beyond this genre of manga, animes, webtoons and more. Discuss your experience in this niche, play games with us to win prizes and geek about you ships. We're on a mission to paint the geek world in rainbows, so come abroad!",
   "img": "images/schedule/bl-gl-beyond-t.webp",
   "full": "images/schedule/bl-gl-beyond.webp",
