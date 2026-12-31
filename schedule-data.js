@@ -160,7 +160,7 @@ window.JH_SCHEDULE = [
   "end": "16:45",
   "title": "Song and Sword: A Japanese Duet",
   "who": "Keiichi Toyoda and Akiko Yamamura",
-  "desc": "Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship.",
+  "desc": "Two performers share the stage in a duet that pairs live Japanese karaoke singing with a Bushido-inspired Japanese swordsmanship performance. As one performer sings, the other interprets the music through precise, graceful movement of the katana.",
   "img": "images/schedule/song-and-sword-t.webp",
   "full": "images/schedule/song-and-sword.webp",
   "size": [

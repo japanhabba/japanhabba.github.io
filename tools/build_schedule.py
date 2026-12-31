@@ -71,7 +71,10 @@ BADGES = [
 # Fix typos in the sheet's titles.
 FIXES = [("Habbe Live!", "Habba Live!")]
 # Same, for descriptions (plain text).
-DESC_FIXES = [("performed by Mr. Sato, Director General, and Mr. Toyomaru,", "performed by Koji Sato, Director General, and Toyomaru,")]
+DESC_FIXES = [
+    ("Keiichi Toyoda is a Japanese martial artist holding a 4th-dan black belt in Battojutsu and a 3rd-dan black belt in Aikido. He will demonstrate Battojutsu, a form of Japanese swordsmanship.",
+     "Two performers share the stage in a duet that pairs live Japanese karaoke singing with a Bushido-inspired Japanese swordsmanship performance. As one performer sings, the other interprets the music through precise, graceful movement of the katana."),
+    ("performed by Mr. Sato, Director General, and Mr. Toyomaru,", "performed by Koji Sato, Director General, and Toyomaru,")]
 # Same, for the performer line (regex, replacement). hololive is always written in lowercase.
 WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive"),
              # Full names, no honorifics (from the stage tantou sheet and mastersheets); surname alone where that is all we have
