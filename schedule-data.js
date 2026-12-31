@@ -52,13 +52,6 @@ window.JH_SCHEDULE = [
  {
   "day": "sat",
   "stage": "butai",
-  "start": "12:25",
-  "end": "12:40",
-  "title": "NVG"
- },
- {
-  "day": "sat",
-  "stage": "butai",
   "start": "12:45",
   "end": "13:05",
   "title": "Japanizic Boy",
@@ -385,13 +378,6 @@ window.JH_SCHEDULE = [
   "img": [
    "images/guests/2027/hitomi-aizawa.webp"
   ]
- },
- {
-  "day": "sun",
-  "stage": "butai",
-  "start": "14:05",
-  "end": "14:20",
-  "title": "NVG"
  },
  {
   "day": "sun",
