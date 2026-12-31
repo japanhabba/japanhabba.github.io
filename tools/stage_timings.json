@@ -15,13 +15,13 @@
    ["15:30", "15:50", "Hitomi Aizawa"],
    ["16:00", "16:30", "Kyokushin Karate"],
    ["16:35", "16:45", "Song and Sword: A Japanese Duet"],
-   ["16:55", "17:10", "Bangalore Kei-on Bu (Light Music Club)"],
-   ["17:20", "17:35", "Qubila"],
-   ["17:50", "18:10", "Kyoukai No Shometsu"],
-   ["18:20", "18:35", "J-Pop Unplugged"],
-   ["18:45", "18:55", "SNRC Drama"],
-   ["19:00", "19:15", "J-Hind"],
-   ["19:30", "19:45", "Drum Tao Finale"]
+   ["17:00", "17:15", "Bangalore Kei-on Bu (Light Music Club)"],
+   ["17:25", "17:40", "Qubila"],
+   ["17:55", "18:15", "Kyoukai No Shometsu"],
+   ["18:25", "18:40", "J-Pop Unplugged"],
+   ["18:50", "19:00", "SNRC Drama"],
+   ["19:05", "19:20", "J-Hind"],
+   ["19:35", "19:50", "Drum Tao Finale"]
   ],
   "sun|butai": [
    ["10:30", "10:45", "Wadaiko (Japanese Drums)"],
@@ -72,7 +72,7 @@
   {"day": "sat", "stage": "panel", "start": "15:10", "end": "15:55", "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture", "badge": "Fan Panel", "who": "Manas B Sharma", "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.", "img": "images/schedule/gion-bells-t.webp", "full": "images/schedule/gion-bells.webp", "size": [1000, 530]},
   {"day": "sun", "stage": "panel", "start": "11:20", "end": "12:05", "title": "In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History", "badge": "Fan Panel", "who": "Manas B Sharma, Ila Ramachandran", "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way.", "img": "images/schedule/in-betweening-t.webp", "full": "images/schedule/in-betweening.webp", "size": [1000, 1000]},
   {"day": "sat", "stage": "panel", "start": "19:20", "end": "20:05", "title": "Japanese cinema in Bangalore ciné-clubs!", "who": "The Parallel Cinema Club (Nikhil Waiker, Anik Ghosh, Rahul Karan Diwakar)", "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.", "img": "images/schedule/japanese-cinema-cine-clubs-t.webp", "full": "images/schedule/japanese-cinema-cine-clubs.webp", "size": [1000, 563]},
-  {"day": "sat", "stage": "butai", "start": "17:20", "end": "17:35", "title": "Qubila", "who": "Qubila", "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!", "img": "images/schedule/qubila-t.webp", "full": "images/schedule/qubila.webp", "size": [1000, 667]},
+  {"day": "sat", "stage": "butai", "start": "17:25", "end": "17:40", "title": "Qubila", "who": "Qubila", "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!", "img": "images/schedule/qubila-t.webp", "full": "images/schedule/qubila.webp", "size": [1000, 667]},
   {"day": "sun", "stage": "butai", "start": "19:20", "end": "19:30", "title": "Bangalore Kendo Club"},
   {"day": "sat", "stage": "live", "start": "15:15", "end": null, "title": "Stage closes to non-ticket holders", "desc": "From 3:15 PM, only Habba Live ticket holders can be at this stage.", "notice": true},
   {"day": "sun", "stage": "live", "start": "15:15", "end": null, "title": "Stage closes to non-ticket holders", "desc": "From 3:15 PM, only Habba Live ticket holders can be at this stage.", "notice": true}
