@@ -1080,15 +1080,15 @@ window.JH_SCHEDULE = [
   "stage": "panel",
   "start": "15:10",
   "end": "15:55",
-  "title": "In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History",
+  "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
   "badge": "Fan Panel",
-  "who": "Manas B Sharma, Ila Ramachandran",
-  "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way.",
-  "img": "images/schedule/in-betweening-t.webp",
-  "full": "images/schedule/in-betweening.webp",
+  "who": "Manas B Sharma",
+  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.",
+  "img": "images/schedule/gion-bells-t.webp",
+  "full": "images/schedule/gion-bells.webp",
   "size": [
    1000,
-   1000
+   530
   ]
  },
  {
@@ -1154,7 +1154,7 @@ window.JH_SCHEDULE = [
   "start": "19:20",
   "end": "20:05",
   "title": "Japanese cinema in Bangalore ciné-clubs!",
-  "who": "The Parallel Cinema Club",
+  "who": "The Parallel Cinema Club (Nikhil Waiker, Anik Ghosh, Rahul Karan Diwakar)",
   "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.",
   "img": "images/schedule/japanese-cinema-cine-clubs-t.webp",
   "full": "images/schedule/japanese-cinema-cine-clubs.webp",
@@ -1183,15 +1183,15 @@ window.JH_SCHEDULE = [
   "stage": "panel",
   "start": "11:20",
   "end": "12:05",
-  "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
+  "title": "In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History",
   "badge": "Fan Panel",
-  "who": "Manas B Sharma",
-  "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.",
-  "img": "images/schedule/gion-bells-t.webp",
-  "full": "images/schedule/gion-bells.webp",
+  "who": "Manas B Sharma, Ila Ramachandran",
+  "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way.",
+  "img": "images/schedule/in-betweening-t.webp",
+  "full": "images/schedule/in-betweening.webp",
   "size": [
    1000,
-   530
+   1000
   ]
  },
  {

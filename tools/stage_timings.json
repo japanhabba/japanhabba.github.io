@@ -52,7 +52,6 @@
   "sun|panel": [
    ["13:15", "13:35", "Plamo India Builders Cup: Winner Announcement"],
    ["13:40", "14:40", "Otaku Mantra Anime Awards"],
-   ["11:20", "12:05", "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture"],
    ["14:45", "15:30", "My wallet can't be this empty - your ultimate guide to buying anime figures"],
    ["15:35", "16:20", "BL, GL, and Beyond: The Gay & Slay in AniManga"],
    ["16:25", "17:55", "Japan Travel 101"],
@@ -61,6 +60,8 @@
   ]
  },
  "drop": [
+  "sun|panel|For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture",
+  "sat|panel|In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History",
   "sat|butai|Harima Duo and their friends",
   "sat|butai|The Versus Festival Inauguration",
   "sun|butai|Song and Sword: A Japanese Duet",
@@ -68,7 +69,9 @@
   "sun|live|Anime Screening: The Guy She was Interested in Wasn't a Guy at All"
  ],
  "add": [
-  {"day": "sat", "stage": "panel", "start": "19:20", "end": "20:05", "title": "Japanese cinema in Bangalore ciné-clubs!", "who": "The Parallel Cinema Club", "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.", "img": "images/schedule/japanese-cinema-cine-clubs-t.webp", "full": "images/schedule/japanese-cinema-cine-clubs.webp", "size": [1000, 563]},
+  {"day": "sat", "stage": "panel", "start": "15:10", "end": "15:55", "title": "For Whom the Gion Bells Toll: The Many Manifestations of Mono no Aware in Japanese Pop Culture", "badge": "Fan Panel", "who": "Manas B Sharma", "desc": "A falling sakura petal, a sunset train journey, a high school graduation. These are tropes you have seen countless times...and sighed at the sight of, every single time. How do you describe the complex, almost melancholic feelings that these scenes fill you with? The Japanese have a nigh-untranslatable term for it: mono no aware. And it is the keystone that supports the massive edifice of Japanese pop culture. From Yasujiro Ozu to Hatsune Miku, from Kimetsu no Yaiba to K-On, it is everywhere. In this panel, you will learn why.", "img": "images/schedule/gion-bells-t.webp", "full": "images/schedule/gion-bells.webp", "size": [1000, 530]},
+  {"day": "sun", "stage": "panel", "start": "11:20", "end": "12:05", "title": "In-Betweening the Keyframes of Time: How Anime Puts the 'Story' Back in History", "badge": "Fan Panel", "who": "Manas B Sharma, Ila Ramachandran", "desc": "Historical epics or period dramas in anime are nothing like Oppenheimer or 13 Assassins. They eschew the sombre, gritty 'prestige film' aesthetic in favour of an approach that is more colourful, over the top, and often a lot looser with historical facts. You may think them to be something someone made up, rather than an objective record of history. We are here to tell you why that might actually be the more 'historically accurate' way.", "img": "images/schedule/in-betweening-t.webp", "full": "images/schedule/in-betweening.webp", "size": [1000, 1000]},
+  {"day": "sat", "stage": "panel", "start": "19:20", "end": "20:05", "title": "Japanese cinema in Bangalore ciné-clubs!", "who": "The Parallel Cinema Club (Nikhil Waiker, Anik Ghosh, Rahul Karan Diwakar)", "desc": "Some of the founders of a new generation of ciné-clubs discuss the curational decisions, contemporary thoughts, and Bangalore's interaction and reception of Japanese cinema in their clubs.", "img": "images/schedule/japanese-cinema-cine-clubs-t.webp", "full": "images/schedule/japanese-cinema-cine-clubs.webp", "size": [1000, 563]},
   {"day": "sat", "stage": "butai", "start": "17:20", "end": "17:35", "title": "Qubila", "who": "Qubila", "desc": "Let’s join Qubila to enjoy her live performance and listen to her cover some of your favourite songs and have fun!", "img": "images/schedule/qubila-t.webp", "full": "images/schedule/qubila.webp", "size": [1000, 667]},
   {"day": "sat", "stage": "butai", "start": "12:25", "end": "12:40", "title": "NVG"},
   {"day": "sun", "stage": "butai", "start": "14:05", "end": "14:20", "title": "NVG"},
