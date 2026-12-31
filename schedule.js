@@ -12,7 +12,9 @@
     { id: 'live', name: 'Habba Live', w: 836, tag: 'Event Pro Concert & Morning Celebrity Talk Shows', place: 'Maanikya Hall' },
     { id: 'dojo', name: 'Dojo', w: 632, tag: 'Hands-on Workshop Galore!', place: 'Exhibition hall' },
     { id: 'panel', name: 'Panel', w: 942, tag: 'Presentations and Deep-dives' },
-    { id: 'meet', name: 'Meet & Greet', w: 924, place: 'VIP zone, on the way to Versus' }
+    { id: 'meet', name: 'Meet & Greet', w: 924, place: 'VIP zone, on the way to Versus' },
+    { id: 'versus', name: 'Versus Main', tag: 'The Versus Festival: India\u2019s largest esports event', tba: true },
+    { id: 'pools', name: 'Versus Pools', tag: 'The Versus Festival tournament pools', tba: true }
   ];
   var section = document.getElementById('stages');
   var DAYS = [
@@ -58,7 +60,7 @@
   // Defaults: Saturday, Butai; on the second day of the festival open Sunday.
   var now = new Date();
   var state = { day: (now.getFullYear() === 2027 && now.getMonth() === 0 && now.getDate() === 10) ? 'sun' : 'sat', stage: 'butai' };
-  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(all|butai|live|dojo|panel|meet))?$/.exec(location.hash);
+  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(all|butai|live|dojo|panel|meet|versus|pools))?$/.exec(location.hash);
   if (m) { if (m[1]) state.day = m[1]; if (m[2]) state.stage = m[2]; }
 
   function forView(day, stage) {
@@ -236,6 +238,8 @@
     g.appendChild(body);
     wrap.appendChild(g);
     panel.appendChild(wrap);
+    var tba = STAGES.filter(function (s) { return s.tba && cols.indexOf(s) < 0; }).map(function (s) { return s.name; });
+    if (tba.length) panel.appendChild(el('p', 'sch-foot', tba.join(' and ') + ': schedule to be announced.'));
     panel.appendChild(el('p', 'sch-foot', 'Timings may change on the day. Check back here for the latest.'));
   }
   // From the grid to that session's card on its own stage tab, opened
@@ -254,7 +258,7 @@
       var sel = s.id === state.stage;
       tabBtns[i].setAttribute('aria-selected', String(sel));
       tabBtns[i].tabIndex = sel ? 0 : -1;
-      tabBtns[i].lastChild.textContent = sessions(forView(state.day, s.id)).length;
+      tabBtns[i].lastChild.textContent = s.tba && !forView(state.day, s.id).length ? 'TBA' : sessions(forView(state.day, s.id)).length;
     });
     var cur = tabBtns[STAGES.map(function (x) { return x.id; }).indexOf(state.stage)];
     tabs.scrollLeft = cur.offsetLeft - (tabs.clientWidth - cur.offsetWidth) / 2; // keep the chosen tab in view on narrow screens
@@ -268,8 +272,10 @@
     var stage = STAGES.filter(function (s) { return s.id === state.stage; })[0];
 
     var banner = el('div', 'sch-banner');
-    var bi = el('img'); bi.src = 'images/schedule/stages/' + stage.id + '.webp'; bi.alt = ''; bi.width = stage.w; bi.height = 164; bi.decoding = 'async';
-    banner.appendChild(bi);
+    if (stage.w) {
+      var bi = el('img'); bi.src = 'images/schedule/stages/' + stage.id + '.webp'; bi.alt = ''; bi.width = stage.w; bi.height = 164; bi.decoding = 'async';
+      banner.appendChild(bi);
+    } else banner.appendChild(el('span', 'sch-pill', stage.name)); // no designed banner yet
     panel.appendChild(banner);
     if (stage.tag) panel.appendChild(el('p', 'sch-tagline', stage.tag));
     if (stage.place) panel.appendChild(el('p', 'sch-place', stage.place));
@@ -278,7 +284,7 @@
     head.appendChild(el('h3', null, stage.name + ' \u00B7 ' + day.label));
     var timed = list.filter(function (e) { return e.start && e.end; });
     var count = sessions(list).length;
-    var meta = count + (count === 1 ? ' session' : ' sessions');
+    var meta = stage.tba && !count ? 'Schedule TBA' : count + (count === 1 ? ' session' : ' sessions');
     if (timed.length) {
       var first = timed.reduce(function (a, e) { return mins(e.start) < mins(a) ? e.start : a; }, timed[0].start);
       var last = timed.reduce(function (a, e) { return mins(e.end) > mins(a) ? e.end : a; }, timed[0].end);
@@ -288,7 +294,7 @@
     panel.appendChild(head);
 
     if (!list.length) {
-      panel.appendChild(el('p', 'sch-empty', 'Nothing scheduled here on this day.'));
+      panel.appendChild(el('p', 'sch-empty', stage.tba ? 'Schedule to be announced. Check back soon.' : 'Nothing scheduled here on this day.'));
     } else {
       var ol = el('ol', 'sch-list');
       list.forEach(function (e, i) {

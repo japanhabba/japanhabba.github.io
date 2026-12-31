@@ -181,3 +181,14 @@
   .sch-grid, .sch-gbody { grid-template-columns: 3rem repeat(var(--cols), minmax(7.25rem, 1fr)); }
   .sch-gline, .sch-gnow { left: 3rem; }
 }
+
+/* Stages without a designed banner yet (Versus): a plain pill in the accent colour */
+.sch-pill {
+  flex: none; display: inline-block; padding: .55rem 1.6rem; border-radius: 9999px; border: 3px solid #111;
+  background: var(--sch-accent); color: var(--sch-on); font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(1.3rem, 1rem + 1.5vw, 2rem); letter-spacing: .04em; text-transform: uppercase; line-height: 1.1;
+}
+#stages[data-stage="versus"], #stages[data-stage="pools"] {
+  --sch-a: #2A1B4D; --sch-b: #3B1F5E; --sch-c: #4A1C5C; --sch-bar: rgba(42, 27, 77, .96);
+  --sch-accent: #F6CB62; --sch-on: #111; --sch-lines: #F6CB62;
+}
