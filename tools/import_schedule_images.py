@@ -68,7 +68,7 @@ MAP = [
     ("India Card Show", "india-card-show", [("sat", "panel", "India Card Show")], ""),
     ("Speak Japanese", "speak-japanese-kana", [("sun", "panel", "Speak Japanese")], ""),
     ("My wallet", "figures-guide", [("sun", "panel", "My wallet")], ""),
-    ("Job-Hunting", "job-hunting", [("sun", "panel", "Job-Hunting")], "contain"),
+    # Job-Hunting (sun panel): image removed on request, AI-generated
     ("BL, GL", "bl-gl-beyond", [("sun", "panel", "BL, GL")], "contain"),
     ("Build Your First Gunpla.jpeg", "gunpla", [("sun", "panel", "Build Your First Gunpla")], "contain"),
     ("Gion Bells", "gion-bells", [("sat", "panel", "Gion Bells")], ""),

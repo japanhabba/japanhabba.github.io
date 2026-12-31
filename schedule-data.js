@@ -1187,13 +1187,7 @@ window.JH_SCHEDULE = [
   "end": "13:10",
   "title": "The Job-Hunting Pathway in Japan",
   "who": "JETRO Bengaluru",
-  "desc": "This session focuses on the practical aspects of finding and securing a job in Japan. Learn about job-search strategies, recruitment processes, and what Japanese employers look for in candidates. Through expert guidance and real-world experiences, attendees will gain valuable tips to help navigate their job-hunting journey with confidence.\nTarget Audience: Students, recent graduates, and early career professionals interested in pursuing employment opportunities in Japan and seeking practical guidance on the Japanese job-search and recruitment process.",
-  "img": "images/schedule/job-hunting-t.webp",
-  "full": "images/schedule/job-hunting.webp",
-  "size": [
-   1000,
-   500
-  ]
+  "desc": "This session focuses on the practical aspects of finding and securing a job in Japan. Learn about job-search strategies, recruitment processes, and what Japanese employers look for in candidates. Through expert guidance and real-world experiences, attendees will gain valuable tips to help navigate their job-hunting journey with confidence.\nTarget Audience: Students, recent graduates, and early career professionals interested in pursuing employment opportunities in Japan and seeking practical guidance on the Japanese job-search and recruitment process."
  },
  {
   "day": "sun",
