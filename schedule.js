@@ -7,6 +7,7 @@
   // Banner (images/schedule/stages/), tagline, place and colours follow the Canva "JH Program Guide".
   // The colours are the [data-stage] blocks in schedule.css.
   var STAGES = [
+    { id: 'all', name: 'All stages' },
     { id: 'butai', name: 'Butai', w: 956, tag: 'The all day performance stage', place: 'Main stage, beside the food court' },
     { id: 'live', name: 'Habba Live', w: 836, tag: 'Event Pro Concert & Morning Celebrity Talk Shows', place: 'Maanikya Hall' },
     { id: 'dojo', name: 'Dojo', w: 632, tag: 'Hands-on Workshop Galore!', place: 'Exhibition hall' },
@@ -57,11 +58,11 @@
   // Defaults: Saturday, Butai; on the second day of the festival open Sunday.
   var now = new Date();
   var state = { day: (now.getFullYear() === 2027 && now.getMonth() === 0 && now.getDate() === 10) ? 'sun' : 'sat', stage: 'butai' };
-  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(butai|live|dojo|panel|meet))?$/.exec(location.hash);
+  var m = /^#(?:schedule|stages)(?:-(sat|sun))?(?:-(all|butai|live|dojo|panel|meet))?$/.exec(location.hash);
   if (m) { if (m[1]) state.day = m[1]; if (m[2]) state.stage = m[2]; }
 
   function forView(day, stage) {
-    return events.filter(function (e) { return e.day === day && e.stage === stage; });
+    return events.filter(function (e) { return e.day === day && (stage === 'all' || e.stage === stage); });
   }
 
   // ----- static shell
@@ -173,6 +174,80 @@
   }
   function sessions(list) { return list.filter(function (e) { return !e.notice; }); }
 
+
+  // ----- All stages side by side: one column per stage, blocks placed by time of day
+  var PX = 2.4; // pixels per minute
+  function grid(list, day) {
+    var cols = STAGES.filter(function (s) { return s.id !== 'all' && list.some(function (e) { return e.stage === s.id; }); });
+    var timed = list.filter(function (e) { return e.start; });
+    var t0 = Math.floor(Math.min.apply(null, timed.map(function (e) { return mins(e.start); })) / 60) * 60;
+    var t1 = Math.ceil(Math.max.apply(null, timed.map(function (e) { return mins(e.end || e.start); })) / 60) * 60;
+    var head = el('div', 'sch-head');
+    head.appendChild(el('h3', null, 'All stages \u00B7 ' + day.label));
+    head.appendChild(el('span', 'sch-meta', 'Tap a session to see its details'));
+    panel.appendChild(head);
+
+    var wrap = el('div', 'sch-grid-wrap');
+    var g = el('div', 'sch-grid');
+    g.style.setProperty('--cols', cols.length);
+    g.appendChild(el('div', 'sch-gh sch-gh-time'));
+    cols.forEach(function (s) { var h = el('div', 'sch-gh', s.name); h.setAttribute('data-col', s.id); g.appendChild(h); });
+    var body = el('div', 'sch-gbody'); body.style.height = (t1 - t0) * PX + 'px';
+    var times = el('div', 'sch-gtimes');
+    for (var t = t0; t <= t1; t += 30) {
+      var y = (t - t0) * PX;
+      var line = el('div', 'sch-gline' + (t % 60 ? ' half' : '')); line.style.top = y + 'px'; body.appendChild(line);
+      if (t % 60 === 0 && t < t1) { var lab = el('span', null, fmt(Math.floor(t / 60) + ':00').replace(':00\u00A0', '\u00A0')); lab.style.top = y + 'px'; times.appendChild(lab); }
+    }
+    body.appendChild(times);
+    cols.forEach(function (s, ci) {
+      var col = el('div', 'sch-gcol'); col.setAttribute('data-col', s.id);
+      col.style.gridColumn = String(ci + 2);
+      var items = list.filter(function (e) { return e.stage === s.id; });
+      // Habba Live evening concert: one block for all the acts
+      var concert = items.filter(function (e) { return e.badge === 'Habba Live' && e.start; });
+      items = items.filter(function (e) { return concert.indexOf(e) < 0; });
+      if (concert.length) items.push({ start: concert[0].start, end: concert[0].end, stage: s.id, title: 'Habba Live concert', who: concert.map(function (e) { return e.title; }).join(', '), concert: true, first: concert[0] });
+      items.forEach(function (e, i) {
+        if (!e.start) return;
+        var end = e.end;
+        if (e.notice) { // e.g. stage closes: shade until the next session
+          var next = items.filter(function (x) { return x.start && mins(x.start) > mins(e.start); }).sort(function (a, b) { return mins(a.start) - mins(b.start); })[0];
+          end = next ? next.start : (Math.floor(t1 / 60) + ':00');
+        }
+        var top = (mins(e.start) - t0) * PX, h = Math.max((mins(end) - mins(e.start)) * PX, 14);
+        var b = el(e.notice ? 'div' : 'button', 'sch-gev' + (e.notice ? ' notice' : '') + (e.concert ? ' concert' : '') + (h < 34 ? ' tiny' : ''));
+        if (!e.notice) b.type = 'button';
+        b.style.top = top + 'px'; b.style.height = h + 'px';
+        b.title = fmt(e.start) + (e.end ? ' \u2013 ' + fmt(e.end) : '') + '  ' + e.title + (e.who && !e.concert ? ' (' + e.who + ')' : '');
+        var tl = el('span', 'sch-gev-t', fmt(e.start).replace('\u00A0AM', '').replace('\u00A0PM', ''));
+        b.appendChild(tl);
+        b.appendChild(el('span', 'sch-gev-n', e.title));
+        if (e.concert) b.appendChild(el('span', 'sch-gev-w', e.who));
+        if (!e.notice) b.addEventListener('click', function () { jump(e.first || e); });
+        col.appendChild(b);
+      });
+      body.appendChild(col);
+    });
+    // a line at the current time during the festival
+    var now = new Date(), today = now.getFullYear() === 2027 && now.getMonth() === 0 && now.getDate() === (day.id === 'sat' ? 9 : 10);
+    var nm = now.getHours() * 60 + now.getMinutes();
+    if (today && nm >= t0 && nm <= t1) { var nl = el('div', 'sch-gnow'); nl.style.top = (nm - t0) * PX + 'px'; body.appendChild(nl); }
+    g.appendChild(body);
+    wrap.appendChild(g);
+    panel.appendChild(wrap);
+    panel.appendChild(el('p', 'sch-foot', 'Timings may change on the day. Check back here for the latest.'));
+  }
+  // From the grid to that session's card on its own stage tab, opened
+  function jump(e) {
+    state.stage = e.stage; render(true);
+    var li = document.getElementById('sch-ev-' + events.indexOf(e));
+    if (!li) return;
+    var d = li.querySelector('details'); if (d) d.open = true;
+    var off = (header ? header.offsetHeight : 0) + controls.offsetHeight + 16;
+    window.scrollTo({ top: window.scrollY + li.getBoundingClientRect().top - off, behavior: 'instant' });
+  }
+
   function render(fromUser) {
     DAYS.forEach(function (d, i) { dayBtns[i].setAttribute('aria-pressed', String(d.id === state.day)); });
     STAGES.forEach(function (s, i) {
@@ -189,6 +264,7 @@
 
     var list = forView(state.day, state.stage);
     var day = DAYS.filter(function (d) { return d.id === state.day; })[0];
+    if (state.stage === 'all') { grid(list, day); if (fromUser && history.replaceState) history.replaceState(null, '', '#stages-' + state.day + '-all'); return; }
     var stage = STAGES.filter(function (s) { return s.id === state.stage; })[0];
 
     var banner = el('div', 'sch-banner');
@@ -216,7 +292,7 @@
     } else {
       var ol = el('ol', 'sch-list');
       list.forEach(function (e, i) {
-        var li = el('li', 'sch-item');
+        var li = el('li', 'sch-item'); li.id = 'sch-ev-' + events.indexOf(e);
         var t = el('div', 'sch-time');
         var prev = list[i - 1];
         if (e.badge === 'Habba Live' && prev && prev.badge === 'Habba Live') {
