@@ -1366,6 +1366,15 @@ window.JH_SCHEDULE = [
  {
   "day": "sun",
   "stage": "meet",
+  "start": "10:30",
+  "end": "12:00",
+  "title": "Shojosei Shuugou",
+  "who": "Siddhant & the Shojosei community",
+  "free": true
+ },
+ {
+  "day": "sun",
+  "stage": "meet",
   "start": "12:30",
   "end": "13:30",
   "title": "Mwk",

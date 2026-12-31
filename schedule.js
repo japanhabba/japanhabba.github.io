@@ -118,13 +118,14 @@
   function card(e, stageName) {
     var open = !!(e.desc || e.full);
     var concert = e.stage === 'live' && e.badge === 'Habba Live';
-    var wrap = el(open ? 'details' : 'div', 'sch-card' + (concert ? ' concert' : '') + (open && !e.desc ? ' photo-only' : ''));
+    var paid = concert || e.ticket || (e.stage === 'meet' && !e.free); // ticketed sessions get the full lime card
+    var wrap = el(open ? 'details' : 'div', 'sch-card' + (paid ? ' concert' : '') + (open && !e.desc ? ' photo-only' : ''));
     var head = el(open ? 'summary' : 'div', open ? null : 'sch-row');
     var text = el('div', 'sch-text');
     var tags = el('div', 'sch-tags');
     if (e.badge && e.badge !== stageName) tags.appendChild(el('span', 'sch-tag', e.badge));
     if (concert || e.ticket) tags.appendChild(el('span', 'sch-tag ticket', 'Habba Live ticket required'));
-    else if (e.stage === 'meet') tags.appendChild(el('span', 'sch-tag ticket', 'Meet & Greet ticket required'));
+    else if (e.stage === 'meet' && !e.free) tags.appendChild(el('span', 'sch-tag ticket', 'Meet & Greet ticket required'));
     else tags.appendChild(el('span', 'sch-tag free', 'Free to attend'));
     var d = e.start && e.end && !concert ? dur(e) : '';
     if (d) tags.appendChild(el('span', 'sch-tag dur', d));
@@ -219,7 +220,7 @@
           end = next ? next.start : (Math.floor(t1 / 60) + ':00');
         }
         var top = (mins(e.start) - t0) * PX, h = Math.max((mins(end) - mins(e.start)) * PX, 14);
-        var b = el(e.notice ? 'div' : 'button', 'sch-gev' + (e.notice ? ' notice' : '') + (e.concert ? ' concert' : '') + (h < 34 ? ' tiny' : ''));
+        var b = el(e.notice ? 'div' : 'button', 'sch-gev' + (e.notice ? ' notice' : '') + (e.concert || (e.stage === 'meet' && !e.free) ? ' concert' : '') + (h < 34 ? ' tiny' : ''));
         if (!e.notice) b.type = 'button';
         b.style.top = top + 'px'; b.style.height = h + 'px';
         b.title = fmt(e.start) + (e.end ? ' \u2013 ' + fmt(e.end) : '') + '  ' + e.title + (e.who && !e.concert ? ' (' + e.who + ')' : '');
