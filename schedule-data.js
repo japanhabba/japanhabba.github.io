@@ -942,7 +942,7 @@ window.JH_SCHEDULE = [
   "start": "14:55",
   "end": "15:55",
   "title": "Mochi-tsuki: A Traditional Japanese Demonstration",
-  "who": "Shingo Hoshino (Consulate-General of Japan in Bengaluru)"
+  "who": "Consulate-General of Japan in Bengaluru"
  },
  {
   "day": "sun",
