@@ -1362,8 +1362,8 @@ window.JH_SCHEDULE = [
   "stage": "meet",
   "start": "10:30",
   "end": "12:00",
-  "title": "Shojosei Shuugou",
-  "who": "Siddhant & the Shojosei community",
+  "title": "Shoujosei Shuugou",
+  "who": "Siddhant & the Shoujosei community",
   "free": true,
   "desc": "A space for Shoujo sparkle and Josei depth -- come gather, share, and celebrate the stories that move us. 🌸\n\nFrom Fruits Basket, Nana, and Maid Sama! to Paradise Kiss, Ao Haru Ride, and Strobe Edge, these series have shaped how we see love, friendship, and growing up. We’ll also touch on hidden gems like Hirunaka no Ryuusei, Nadeshiko Shichi Henge, and Oniisama e....\n\nWhether you laughed with Ouran High School Host Club, fell for Kamisama Kiss, or found quiet comfort in March Comes in Like a Lion and Kare Kano, this is your chance to connect with fellow fans who “get it.”\n\nBring your thoughts, your favorites, and your love for the shoujosei world -- because this isn’t just a talk, it’s a gathering for the shoujosei soul. 💕"
  },
