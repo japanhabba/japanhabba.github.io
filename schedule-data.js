@@ -1403,5 +1403,140 @@ window.JH_SCHEDULE = [
    "images/guests/2027/yoshihiro-watanabe.webp",
    "images/guests/2027/kenji-muto.webp"
   ]
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "10:30",
+  "end": "11:00",
+  "title": "How to Build a Competitive Team in Pokémon Champions",
+  "who": "Supernova and Kronos, moderated by Kayne"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "11:00",
+  "end": "11:30",
+  "title": "Champions Tournament: Round 1 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "11:30",
+  "end": "12:00",
+  "title": "Champions Tournament: Round 2 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "12:00",
+  "end": "12:30",
+  "title": "Champions Tournament: Round 3 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "12:30",
+  "end": "13:00",
+  "title": "Open Pokémon Quiz"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "13:30",
+  "end": "14:00",
+  "title": "Champions Exhibition Battles"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "14:10",
+  "end": "14:40",
+  "title": "Champions Tournament: Round 4 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "14:40",
+  "end": "15:00",
+  "title": "Pokémon Flash Quiz"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "15:00",
+  "end": "15:30",
+  "title": "Champions Tournament: Round 5 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "15:30",
+  "end": "16:00",
+  "title": "Champions Tournament: Round 6 (Swiss, Bo1)"
+ },
+ {
+  "day": "sat",
+  "stage": "pokemon",
+  "start": "16:00",
+  "end": "16:15",
+  "title": "Day 1 Recap and Top Cut Announcement",
+  "who": "Supernova, Kronos and Kayne"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "10:30",
+  "end": "11:00",
+  "title": "Recap of Day 1"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "11:30",
+  "end": "13:00",
+  "title": "Champions Tournament: Top Cut (Bo3)"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "13:15",
+  "end": "13:45",
+  "title": "Pokémon Flash Quiz"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "14:00",
+  "end": "16:00",
+  "title": "Champions Tournament: Semi-finals"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "15:30",
+  "end": null,
+  "title": "Pokémon Fan Activity"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "16:00",
+  "end": "16:30",
+  "title": "Champions Exhibition Matches"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "16:30",
+  "end": null,
+  "title": "Champions Tournament: Grand Finals"
+ },
+ {
+  "day": "sun",
+  "stage": "pokemon",
+  "start": "17:15",
+  "end": null,
+  "title": "Champions Tournament Winners Announcement"
  }
 ];

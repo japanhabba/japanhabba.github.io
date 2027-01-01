@@ -214,7 +214,7 @@
       if (concert.length) items.push({ start: concert[0].start, end: concert[0].end, stage: s.id, title: 'Habba Live concert', who: concert.map(function (e) { return e.title; }).join(', '), concert: true, first: concert[0] });
       items.forEach(function (e, i) {
         if (!e.start) return;
-        var end = e.end;
+        var end = e.end || e.start;
         if (e.notice) { // e.g. stage closes: shade until the next session
           var next = items.filter(function (x) { return x.start && mins(x.start) > mins(e.start); }).sort(function (a, b) { return mins(a.start) - mins(b.start); })[0];
           end = next ? next.start : (Math.floor(t1 / 60) + ':00');
@@ -310,6 +310,9 @@
         } else if (e.start && e.end) {
           t.appendChild(el('b', null, fmt(e.start)));
           t.appendChild(el('span', null, 'to ' + fmt(e.end)));
+        } else if (e.start) { // no end time given
+          t.appendChild(el('b', null, fmt(e.start)));
+          t.appendChild(el('span', null, 'onwards'));
         } else {
           t.className += ' tbc';
           t.appendChild(el('b', null, 'Time TBC'));
