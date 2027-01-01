@@ -922,7 +922,7 @@ window.JH_SCHEDULE = [
   "start": "10:30",
   "end": "13:30",
   "title": "Sadou (Tea Ceremony)",
-  "who": "Honma"
+  "who": "Omote-Senke Domon kai, Ohga Shachu"
  },
  {
   "day": "sun",

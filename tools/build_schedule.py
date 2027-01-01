@@ -85,7 +85,7 @@ WHO_FIXES = [(r"\s*\(Hololive, via Zoom\)", ""), (r"\bHololive\b", "hololive"),
              (r"^Sato\ san$", "Koji Sato and Toyomaru"),
              (r"^Ito\ san\ and\ daughter$", "Yuka Ito and daughter"),
              (r"^Sasaki\ san\ and\ 20\ singers$", "Sasaki and 20 singers"),
-             (r"^Honma\ san$", "Honma"),
+             (r"^Honma(\ san)?$", "Omote-Senke Domon kai, Ohga Shachu"),
              (r"^Katniss Mae Lynn$", "Katniss Mae Lynn, Ruchir Badgujar")]  # per the stage tantou sheet
 
 CONCERT = ("18:00", "22:00")
