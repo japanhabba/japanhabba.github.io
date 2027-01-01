@@ -84,7 +84,6 @@
   {"day": "sun", "stage": "pokemon", "start": "11:30", "end": "13:00", "title": "Champions Tournament: Top Cut (Bo3)"},
   {"day": "sun", "stage": "pokemon", "start": "13:15", "end": "13:45", "title": "Pokémon Flash Quiz"},
   {"day": "sun", "stage": "pokemon", "start": "14:00", "end": "16:00", "title": "Champions Tournament: Semi-finals"},
-  {"day": "sun", "stage": "pokemon", "start": "15:30", "end": null, "title": "Pokémon Fan Activity"},
   {"day": "sun", "stage": "pokemon", "start": "16:00", "end": "16:30", "title": "Champions Exhibition Matches"},
   {"day": "sun", "stage": "pokemon", "start": "16:30", "end": null, "title": "Champions Tournament: Grand Finals"},
   {"day": "sun", "stage": "pokemon", "start": "17:15", "end": null, "title": "Champions Tournament Winners Announcement"},

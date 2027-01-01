@@ -1514,13 +1514,6 @@ window.JH_SCHEDULE = [
  {
   "day": "sun",
   "stage": "pokemon",
-  "start": "15:30",
-  "end": null,
-  "title": "Pokémon Fan Activity"
- },
- {
-  "day": "sun",
-  "stage": "pokemon",
   "start": "16:00",
   "end": "16:30",
   "title": "Champions Exhibition Matches"
