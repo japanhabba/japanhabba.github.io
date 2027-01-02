@@ -29,6 +29,7 @@ CREAM = "#F4E7CF"
 # replacement "18.50_Live Manga challenge.jpeg" is used below.)
 MAP = [
     # Butai
+    ("Inauguration", "inauguration", [("sat", "butai", "Japan Habba Inauguration")], ""),
     ("Sat_10_30_Wadaiko", "wadaiko", [("sat", "butai", "Wadaiko"), ("sun", "butai", "Wadaiko")], ""),
     ("Sat_12_15_Kagami", "kagami-no-melody", [("sat", "butai", "Kagami no Melody")], ""),
     ("Sat_16_35_Song&Sword", "song-and-sword", [("sat", "butai", "Song and Sword")], "split:0.635"),

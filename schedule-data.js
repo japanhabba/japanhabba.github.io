@@ -32,7 +32,13 @@ window.JH_SCHEDULE = [
   "stage": "butai",
   "start": "11:25",
   "end": "12:05",
-  "title": "Japan Habba Inauguration"
+  "title": "Japan Habba Inauguration",
+  "img": "images/schedule/inauguration-t.webp",
+  "full": "images/schedule/inauguration.webp",
+  "size": [
+   1000,
+   563
+  ]
  },
  {
   "day": "sat",
